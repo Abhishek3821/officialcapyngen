@@ -10,5 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function CommunicationMediaPage() {
-  return <><Navbar /><CommunicationMediaExperience /><CleaningCta /><Footer /></>;
+  return <><Navbar /><CommunicationMediaExperience /><CleaningCta image={{ src: "/images/communication-media/generated-v1/25-media-consultation.webp", alt: "Media business leader and software architect planning a digital transformation" }} /><Footer /></>;
 }

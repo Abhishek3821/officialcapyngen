@@ -25,5 +25,5 @@ const cta: CtaContent = {
 };
 
 export default function GamingPage() {
-  return <><Navbar /><GamingExperience /><CleaningCta content={cta} /><Footer /></>;
+  return <><Navbar /><GamingExperience /><CleaningCta content={cta} image={{ src: "/images/gaming/generated/06-game-development-studio.webp", alt: "Game developers collaborating to build and launch an original game" }} /><Footer /></>;
 }

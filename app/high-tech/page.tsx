@@ -10,5 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function HighTechPage() {
-  return <><Navbar /><HighTechExperience /><CleaningCta /><Footer /></>;
+  return <><Navbar /><HighTechExperience /><CleaningCta image={{ src: "/images/high-tech/generated-v1/24-innovation-project-plan.webp", alt: "A practical high-tech software and electronics project planning desk" }} /><Footer /></>;
 }

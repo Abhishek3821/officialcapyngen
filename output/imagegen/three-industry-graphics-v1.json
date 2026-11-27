@@ -1,0 +1,268 @@
+{
+  "generator": "built-in image_gen",
+  "totalGraphics": 57,
+  "pages": [
+    {
+      "route": "/insurance",
+      "count": 11,
+      "graphicsDirectory": "public/images/insurance/generated-v1",
+      "originalsDirectory": "output/imagegen/insurance-v1",
+      "prompts": "output/imagegen/insurance-v1/prompts.json",
+      "assets": [
+        {
+          "image": "/images/insurance/generated-v1/01-insurtech-hero.webp",
+          "original": "output/imagegen/insurance-v1/01-insurtech-hero.png"
+        },
+        {
+          "image": "/images/insurance/generated-v1/02-insurance-sectors.webp",
+          "original": "output/imagegen/insurance-v1/02-insurance-sectors.png"
+        },
+        {
+          "image": "/images/insurance/generated-v1/03-policy-mobile-ux.webp",
+          "original": "output/imagegen/insurance-v1/03-policy-mobile-ux.png"
+        },
+        {
+          "image": "/images/insurance/generated-v1/04-insurance-prototyping.webp",
+          "original": "output/imagegen/insurance-v1/04-insurance-prototyping.png"
+        },
+        {
+          "image": "/images/insurance/generated-v1/05-policy-engine.webp",
+          "original": "output/imagegen/insurance-v1/05-policy-engine.png"
+        },
+        {
+          "image": "/images/insurance/generated-v1/06-claims-automation.webp",
+          "original": "output/imagegen/insurance-v1/06-claims-automation.png"
+        },
+        {
+          "image": "/images/insurance/generated-v1/07-insurance-focus.webp",
+          "original": "output/imagegen/insurance-v1/07-insurance-focus.png"
+        },
+        {
+          "image": "/images/insurance/generated-v1/08-policy-administration.webp",
+          "original": "output/imagegen/insurance-v1/08-policy-administration.png"
+        },
+        {
+          "image": "/images/insurance/generated-v1/09-fraud-compliance.webp",
+          "original": "output/imagegen/insurance-v1/09-fraud-compliance.png"
+        },
+        {
+          "image": "/images/insurance/generated-v1/10-insurance-engineering.webp",
+          "original": "output/imagegen/insurance-v1/10-insurance-engineering.png"
+        },
+        {
+          "image": "/images/insurance/generated-v1/11-insurance-consultation.webp",
+          "original": "output/imagegen/insurance-v1/11-insurance-consultation.png"
+        }
+      ]
+    },
+    {
+      "route": "/communication-media-information-services",
+      "count": 26,
+      "graphicsDirectory": "public/images/communication-media/generated-v1",
+      "originalsDirectory": "output/imagegen/communication-media-v1",
+      "prompts": "output/imagegen/communication-media-v1/prompts.json",
+      "assets": [
+        {
+          "image": "/images/communication-media/generated-v1/01-broadcast-hero.webp",
+          "original": "output/imagegen/communication-media-v1/01-broadcast-hero.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/02-personalised-audience.webp",
+          "original": "output/imagegen/communication-media-v1/02-personalised-audience.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/03-media-lead-generation.webp",
+          "original": "output/imagegen/communication-media-v1/03-media-lead-generation.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/04-cloud-cost-optimisation.webp",
+          "original": "output/imagegen/communication-media-v1/04-cloud-cost-optimisation.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/05-streaming-revenue.webp",
+          "original": "output/imagegen/communication-media-v1/05-streaming-revenue.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/06-telecom-infrastructure.webp",
+          "original": "output/imagegen/communication-media-v1/06-telecom-infrastructure.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/07-audience-analytics.webp",
+          "original": "output/imagegen/communication-media-v1/07-audience-analytics.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/08-ai-broadcast-production.webp",
+          "original": "output/imagegen/communication-media-v1/08-ai-broadcast-production.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/09-intelligent-media-ecosystem.webp",
+          "original": "output/imagegen/communication-media-v1/09-intelligent-media-ecosystem.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/10-ott-streaming-platform.webp",
+          "original": "output/imagegen/communication-media-v1/10-ott-streaming-platform.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/11-editorial-cms.webp",
+          "original": "output/imagegen/communication-media-v1/11-editorial-cms.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/12-media-web-engineering.webp",
+          "original": "output/imagegen/communication-media-v1/12-media-web-engineering.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/13-telecom-api-integration.webp",
+          "original": "output/imagegen/communication-media-v1/13-telecom-api-integration.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/14-digital-media-commerce.webp",
+          "original": "output/imagegen/communication-media-v1/14-digital-media-commerce.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/15-media-personalisation-ai.webp",
+          "original": "output/imagegen/communication-media-v1/15-media-personalisation-ai.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/16-live-broadcast-app.webp",
+          "original": "output/imagegen/communication-media-v1/16-live-broadcast-app.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/17-subscription-paywall.webp",
+          "original": "output/imagegen/communication-media-v1/17-subscription-paywall.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/18-content-workflow-system.webp",
+          "original": "output/imagegen/communication-media-v1/18-content-workflow-system.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/19-media-domain-expertise.webp",
+          "original": "output/imagegen/communication-media-v1/19-media-domain-expertise.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/20-immersive-media-technology.webp",
+          "original": "output/imagegen/communication-media-v1/20-immersive-media-technology.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/21-cross-device-experience.webp",
+          "original": "output/imagegen/communication-media-v1/21-cross-device-experience.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/22-media-platform-scale.webp",
+          "original": "output/imagegen/communication-media-v1/22-media-platform-scale.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/23-media-solutions-mini.webp",
+          "original": "output/imagegen/communication-media-v1/23-media-solutions-mini.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/24-platform-growth-mini.webp",
+          "original": "output/imagegen/communication-media-v1/24-platform-growth-mini.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/25-media-consultation.webp",
+          "original": "output/imagegen/communication-media-v1/25-media-consultation.png"
+        },
+        {
+          "image": "/images/communication-media/generated-v1/26-live-stream-encoding.webp",
+          "original": "output/imagegen/communication-media-v1/26-live-stream-encoding.png"
+        }
+      ]
+    },
+    {
+      "route": "/real-estate",
+      "count": 20,
+      "graphicsDirectory": "public/images/real-estate/generated-v1",
+      "originalsDirectory": "output/imagegen/real-estate-v1",
+      "prompts": "output/imagegen/real-estate-v1/prompts.json",
+      "assets": [
+        {
+          "image": "/images/real-estate/generated-v1/01-property-websites.webp",
+          "original": "output/imagegen/real-estate-v1/01-property-websites.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/02-mls-idx-data.webp",
+          "original": "output/imagegen/real-estate-v1/02-mls-idx-data.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/03-virtual-tours-hero.webp",
+          "original": "output/imagegen/real-estate-v1/03-virtual-tours-hero.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/04-property-crm.webp",
+          "original": "output/imagegen/real-estate-v1/04-property-crm.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/05-property-local-seo.webp",
+          "original": "output/imagegen/real-estate-v1/05-property-local-seo.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/06-buyer-lead-ads.webp",
+          "original": "output/imagegen/real-estate-v1/06-buyer-lead-ads.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/07-secure-property-cloud.webp",
+          "original": "output/imagegen/real-estate-v1/07-secure-property-cloud.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/08-property-virtual-walkthrough.webp",
+          "original": "output/imagegen/real-estate-v1/08-property-virtual-walkthrough.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/09-local-search-marketing.webp",
+          "original": "output/imagegen/real-estate-v1/09-local-search-marketing.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/10-property-social-media.webp",
+          "original": "output/imagegen/real-estate-v1/10-property-social-media.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/11-qualified-buyer-campaigns.webp",
+          "original": "output/imagegen/real-estate-v1/11-qualified-buyer-campaigns.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/12-automated-property-followup.webp",
+          "original": "output/imagegen/real-estate-v1/12-automated-property-followup.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/13-property-video-content.webp",
+          "original": "output/imagegen/real-estate-v1/13-property-video-content.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/14-buyer-discovery-to-closing.webp",
+          "original": "output/imagegen/real-estate-v1/14-buyer-discovery-to-closing.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/15-agency-broker-portal.webp",
+          "original": "output/imagegen/real-estate-v1/15-agency-broker-portal.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/16-developer-inventory.webp",
+          "original": "output/imagegen/real-estate-v1/16-developer-inventory.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/17-property-listing-engine.webp",
+          "original": "output/imagegen/real-estate-v1/17-property-listing-engine.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/18-digital-rental-management.webp",
+          "original": "output/imagegen/real-estate-v1/18-digital-rental-management.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/19-luxury-property-brand.webp",
+          "original": "output/imagegen/real-estate-v1/19-luxury-property-brand.png"
+        },
+        {
+          "image": "/images/real-estate/generated-v1/20-property-project-consultation.webp",
+          "original": "output/imagegen/real-estate-v1/20-property-project-consultation.png"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "visibleContentPreserved": true,
+    "layoutClassesPreserved": true,
+    "stylesheetsUnchanged": true,
+    "noRepeatedGraphicHashes": true,
+    "all57OriginalAndOptimizedImageUrlsLoad": true
+  }
+}

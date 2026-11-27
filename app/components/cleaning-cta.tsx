@@ -31,7 +31,7 @@ const defaultContent: CtaContent = {
   visualNote: "Discover simple ways to modernise your business.",
 };
 
-export default function CleaningCta({ content = defaultContent }: { content?: CtaContent }) {
+export default function CleaningCta({ content = defaultContent, image }: { content?: CtaContent; image?: { src: string; alt: string } }) {
   const c = content;
   const scene = useRef<HTMLDivElement>(null);
   function move(event: PointerEvent<HTMLElement>) {
@@ -60,7 +60,7 @@ export default function CleaningCta({ content = defaultContent }: { content?: Ct
         <div className={s.scene} ref={scene}>
           <div className={s.orbit} aria-hidden="true" /><div className={s.backPlate} aria-hidden="true" />
           <div className={s.limePlate} aria-hidden="true"><span>{c.plate}</span><span>↗</span></div>
-          <div className={s.photoFrame}><div className={s.photo}><Image src="/images/cleaning-cta.webp" alt="A person vacuuming a bright living room in front of a yellow sofa" fill sizes="(max-width: 700px) 85vw, (max-width: 1100px) 50vw, 48vw" /><span className={s.photoShade} /></div><div className={s.photoCaption}><span><span /> {c.captionLeft}</span><span>{c.captionRight}</span></div></div>
+          <div className={s.photoFrame}><div className={s.photo}><Image src={image?.src ?? "/images/cleaning-cta.webp"} alt={image?.alt ?? "A person vacuuming a bright living room in front of a yellow sofa"} fill sizes="(max-width: 700px) 85vw, (max-width: 1100px) 50vw, 48vw" /><span className={s.photoShade} /></div><div className={s.photoCaption}><span><span /> {c.captionLeft}</span><span>{c.captionRight}</span></div></div>
           <div className={s.glassCard}><span className={s.glassIcon}><Leaf /></span><span><strong>{c.cardTitle}</strong><small>{c.cardText}</small></span><span className={s.glassArrow} aria-hidden="true">↗</span></div>
           <div className={s.seal}><Leaf /><span>{c.seal}</span><span className={s.sealStar} aria-hidden="true">✧</span></div>
           <div className={s.bottle} aria-hidden="true"><span className={s.bottlePump} /><span className={s.bottleNeck} /><span className={s.bottleBody}><span className={s.bottleLabel}><Leaf /><strong>{c.bottleTitle}</strong><small>{c.bottleText}</small></span></span></div>

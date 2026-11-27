@@ -40,7 +40,7 @@ export function AiGrowthChart() {
 export function AiProcessCase() {
   return (
     <section id="ai-managed-services" aria-labelledby="ai-case-process-heading" className="relative overflow-hidden bg-[#d3e5f0] text-[#11345c]">
-      <Image src="/images/custom-ai/blue-glass-office.webp" alt="Modern glass business campus" fill sizes="100vw" className="object-cover object-[70%_center]" />
+      <Image src="/CUSTOM AI SOLUTIONS/09.png" alt="Integrated AI managed services and continuous optimisation" fill sizes="100vw" className="object-cover object-[70%_center]" />
       <div className="absolute inset-0 bg-gradient-to-r from-[#d3e5f0] via-[#d3e5f0]/95 to-[#d3e5f0]/15" />
       <div className="relative mx-auto flex min-h-[630px] max-w-[1500px] flex-col justify-between gap-10 px-5 py-16 sm:px-8 lg:px-12 lg:py-20">
         <div className="max-w-[610px]"><p className="text-[11px] font-bold tracking-[.2em] text-[#1b70bc] uppercase">Strategy to continuous optimisation</p><h2 id="ai-case-process-heading" className="mt-3 text-[clamp(42px,4.6vw,70px)] leading-[1] font-semibold tracking-[-.065em]">End-to-End AI Managed Services That Change Everything</h2><p className="mt-5 max-w-[510px] text-base leading-[1.65] text-[#5d748b]">We care about the little things in everything that we do, from strategy to continuous optimisation:</p></div>
@@ -53,7 +53,7 @@ export function AiProcessCase() {
 export function AiCommerceCase() {
   return (
     <section id="ai-get-started" aria-labelledby="ai-case-commerce-heading" className="relative overflow-hidden bg-[#eadac4] text-[#11345c]">
-      <Image src="/images/custom-ai/analytics-laptop.webp" alt="Laptop displaying a blue analytics dashboard" fill sizes="100vw" className="object-cover object-[70%_center]" />
+      <Image src="/CUSTOM AI SOLUTIONS/09.png" alt="Laptop displaying a blue analytics dashboard" fill sizes="100vw" className="object-cover object-[70%_center]" />
       <div className="absolute inset-0 bg-gradient-to-r from-[#eadac4] via-[#eadac4]/95 to-[#eadac4]/10" />
       <div className="relative mx-auto flex min-h-[610px] max-w-[1500px] flex-col justify-between gap-9 px-5 py-16 sm:px-8 lg:px-12 lg:py-20">
         <div className="max-w-[590px]"><p className="text-[11px] font-bold tracking-[.2em] text-[#1b70bc] uppercase">Join us in creating something smart.</p><h2 id="ai-case-commerce-heading" className="mt-3 text-[clamp(42px,4.5vw,68px)] leading-[1] font-semibold tracking-[-.065em]">Interested in Improving Your Business with AI?</h2><p className="mt-5 max-w-[500px] text-base leading-[1.65] text-[#5d748b]">AI Development Solutions: We build solutions that are scalable, robust, and future-ready with Beyond Key&apos;s AI development experts, no matter if you are planning to implement a new product or boost an existing solution.</p></div>
