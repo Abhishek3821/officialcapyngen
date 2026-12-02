@@ -49,7 +49,7 @@ export function AiReimagined() {
           <p className="mt-4 max-w-[520px] text-base leading-[1.7] text-[#60758c]">What sets our custom AI software development apart: we start from the problem that slows you down, then build the AI that removes it.</p>
 
           <div className="relative mt-8 flex min-h-[220px] flex-1 flex-col justify-end overflow-hidden rounded-[22px] bg-[#073d79] p-6 text-white shadow-[0_22px_55px_#0a35602e] sm:p-8 lg:mt-10 lg:min-h-0">
-            <Image src="/images/custom-ai/blue-glass-office.webp" alt="" fill sizes="(max-width: 1023px) 100vw, 42vw" className="object-cover object-[70%_center] opacity-35" />
+            <Image src="/CUSTOM AI SOLUTIONS/04.png" alt="" fill sizes="(max-width: 1023px) 100vw, 42vw" className="object-cover object-[70%_center] opacity-35" />
             <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[#062f5e] via-[#073d79]/80 to-[#073d79]/20" />
             <div className="relative">
               <span aria-hidden="true" className="block h-px w-9 bg-[#c1e8ff]" />
@@ -87,13 +87,6 @@ const services = [
   { number: "04", title: "Enterprise AI Solutions & Support", description: "AI development partner. We integrate the solution into your stack and support it as you grow.", type: "building" },
 ];
 
-function ServiceVisual({ type }: { type: string }) {
-  if (type === "bars") return <svg viewBox="0 0 220 120" fill="none" className="h-full w-full" aria-hidden="true"><path d="M20 104h180" stroke="#c8eaff" strokeWidth="3" /><rect x="38" y="65" width="30" height="39" rx="3" fill="#1e7bd0" /><rect x="82" y="43" width="30" height="61" rx="3" fill="#45a7ec" /><rect x="126" y="22" width="30" height="82" rx="3" fill="#0d5eb4" /><rect x="170" y="8" width="30" height="96" rx="3" fill="#8ccdf5" /></svg>;
-  if (type === "target") return <svg viewBox="0 0 220 120" fill="none" className="h-full w-full" aria-hidden="true"><circle cx="110" cy="60" r="49" stroke="#8bc9f0" strokeWidth="8" /><circle cx="110" cy="60" r="32" stroke="#348fdb" strokeWidth="8" /><circle cx="110" cy="60" r="15" fill="#0d5eb4" /><path d="m110 60 70-42-15 33" stroke="#123c7a" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" /></svg>;
-  if (type === "gear") return <svg viewBox="0 0 220 120" fill="none" className="h-full w-full" aria-hidden="true"><circle cx="109" cy="60" r="44" fill="#2784ce" /><circle cx="109" cy="60" r="25" fill="#cee9fa" /><circle cx="109" cy="60" r="10" fill="#0c4d97" /><path d="M109 5v17m0 76v17M54 60h-17m145 0h-17M70 20l12 14m56 52 12 14M150 20l-12 14M82 86l-12 14" stroke="#0b5aa9" strokeWidth="12" strokeLinecap="round" /></svg>;
-  return <svg viewBox="0 0 220 120" fill="none" className="h-full w-full" aria-hidden="true"><path d="M20 108V46l42-20 37 18v64M99 108V22l48-16 53 20v82" fill="#d1ebfa" stroke="#156bb8" strokeWidth="4" /><path d="M33 63h13m-13 18h13m21-28h13m-13 25h13m34-43h18m-18 23h18m-18 23h18m14-48h18m-18 23h18m-18 23h18" stroke="#2a92d9" strokeWidth="6" strokeLinecap="round" /></svg>;
-}
-
 export function AiServices() {
   return (
     <section id="ai-services" aria-labelledby="ai-services-heading" className="bg-white text-[#15395f]">
@@ -102,7 +95,7 @@ export function AiServices() {
         <h2 id="ai-services-heading" className="mt-2 text-[clamp(42px,4.5vw,68px)] leading-none font-semibold tracking-[-.06em]">Our Role as a Custom AI Services Provider</h2>
         <p className="mt-3 text-base text-[#6b8094]">We are a top custom AI solutions company in India; we deliver capability, not just code. Here&apos;s what that means.</p>
         <div className="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-3 xl:gap-5">
-          {services.map((service) => <article key={service.number} className="overflow-hidden rounded-[18px] border border-[#dbe7f2] bg-white shadow-[0_13px_35px_#155da70c]"><div className="h-[155px] bg-[linear-gradient(125deg,#d9efff,#75b7e8,#e7f5ff)] p-3"><ServiceVisual type={service.type} /></div><div className="p-6"><span className="text-xs font-bold text-[#297cc1]">{service.number}</span><h3 className="mt-3 text-xl leading-tight font-semibold tracking-[-.03em]">{service.title}</h3><p className="mt-3 text-sm leading-[1.65] text-[#6b7f93]">{service.description}</p></div></article>)}
+          {services.map((service, index) => <article key={service.number} className="overflow-hidden rounded-[18px] border border-[#dbe7f2] bg-white shadow-[0_13px_35px_#155da70c]"><div className="relative h-[155px] bg-[linear-gradient(125deg,#d9efff,#75b7e8,#e7f5ff)]"><Image src={`/CUSTOM AI SOLUTIONS/0${index + 5}.png`} alt={service.title} fill sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 25vw" className="object-contain" /></div><div className="p-6"><span className="text-xs font-bold text-[#297cc1]">{service.number}</span><h3 className="mt-3 text-xl leading-tight font-semibold tracking-[-.03em]">{service.title}</h3><p className="mt-3 text-sm leading-[1.65] text-[#6b7f93]">{service.description}</p></div></article>)}
         </div>
       </div>
     </section>

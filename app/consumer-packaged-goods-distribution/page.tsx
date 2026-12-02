@@ -10,5 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function ConsumerGoodsPage() {
-  return <><Navbar /><ConsumerGoodsExperience /><CleaningCta /><Footer /></>;
+  return <><Navbar /><ConsumerGoodsExperience /><CleaningCta image={{ src: "/images/consumer-goods/generated-v1/16-distribution-project-planning.webp", alt: "A practical consumer goods distribution software planning desk" }} /><Footer /></>;
 }

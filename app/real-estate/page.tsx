@@ -25,5 +25,5 @@ const cta: CtaContent = {
 };
 
 export default function RealEstatePage() {
-  return <><Navbar /><RealEstateExperience /><CleaningCta content={cta} /><Footer /></>;
+  return <><Navbar /><RealEstateExperience /><CleaningCta content={cta} image={{ src: "/images/real-estate/generated-v1/20-property-project-consultation.webp", alt: "Real estate owner and technology consultant planning a custom property portal" }} /><Footer /></>;
 }

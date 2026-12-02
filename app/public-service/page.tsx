@@ -10,5 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function PublicServicePage() {
-  return <><Navbar /><PublicServiceExperience /><CleaningCta /><Footer /></>;
+  return <><Navbar /><PublicServiceExperience /><CleaningCta image={{ src: "/images/public-service/generated-v1/17-civic-project-planning.webp", alt: "Public service coordinator and software consultant planning a citizen portal rollout" }} /><Footer /></>;
 }

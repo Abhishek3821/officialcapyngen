@@ -10,5 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function ECommercePage() {
-  return <><Navbar /><ECommerceExperience /><CleaningCta /><Footer /></>;
+  return <><Navbar /><ECommerceExperience /><CleaningCta image={{ src: "/images/e-commerce/generated-v1/36-commerce-planning.webp", alt: "B2B commerce platform planning with storefront wireframes and order workflows" }} /><Footer /></>;
 }

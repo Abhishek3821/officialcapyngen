@@ -8,8 +8,6 @@ function Photo({ name, alt, className = "", position = "object-center" }: { name
   return <div className={`${className.includes("absolute") ? "" : "relative"} overflow-hidden bg-[#e9f4fc] ${className}`}><Image unoptimized src={`${base}/${name}.jpg`} alt={alt} fill sizes="(max-width: 1023px) 100vw, 55vw" className={`object-cover ${position}`} /></div>;
 }
 
-
-
 function SectionTitle({ eyebrow, title, id }: { eyebrow: string; title: string; id: string }) {
   return <><p className="text-xs font-bold tracking-[.18em] text-[#3b8cc9] uppercase">{eyebrow}</p><h2 id={id} className="mt-3 text-[clamp(43px,5vw,78px)] leading-[1.02] font-bold tracking-[-.065em] text-[#103c70]">{title}</h2></>;
 }
@@ -29,7 +27,7 @@ export function MedicalHero() {
     <div aria-hidden="true" className="absolute -top-40 left-[38%] size-[480px] rounded-full border-[80px] border-[#eaf5fd]" />
     <div className="relative mx-auto grid min-h-[630px] max-w-[1500px] items-start gap-8 px-5 pt-10 pb-12 sm:px-8 lg:min-h-[calc(100svh_-_var(--site-header-height))] lg:grid-cols-[1fr_1.05fr] lg:px-12">
       <div className="relative z-10"><p className="mb-5 flex items-center gap-2 text-xs font-semibold tracking-[.12em] text-[#54718d] uppercase"><span className="size-2 bg-[#f1b438]" /><span className="size-2 bg-[#4aa4e5]" /> With Best Ecommerce Solutions Company in India</p><h1 id="ecommerce-hero-title" className="text-[clamp(56px,6vw,102px)] leading-[.94] font-extrabold tracking-[-.07em]">Stores That Convert,<br /><span className="text-[#145bad]">Not Just Load</span></h1><p className="mt-6 text-lg font-medium text-[#496983]">Sharp strategy. Tangible revenue.</p><p className="mt-4 max-w-[510px] text-base leading-[1.7] text-[#6e8498]">International Ecommerce Software Development for shopkeepers quick-lane strategies that combine actual and internet store.</p><Link href="/contact-us" className="mt-10 inline-flex rounded-full bg-[#d7efff] px-6 py-3 text-sm font-semibold text-[#145bad] hover:bg-[#bfe4ff] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#145bad]">Apply For Services ↗</Link></div>
-      <div className="relative min-h-[390px] sm:min-h-[500px] lg:min-h-[620px]"><Photo name="1" alt="Ecommerce solutions" className="absolute inset-0 rounded-[40%_4%_28%_12%]" position="object-[58%_center]" /></div>
+      <div className="relative min-h-[390px] sm:min-h-[500px] lg:min-h-[620px]"><Photo name="1" alt="Ecommerce storefront and digital shopping platform" className="absolute inset-0 rounded-[40%_4%_28%_12%]" position="object-[58%_center]" /></div>
     </div>
   </section>;
 }
@@ -37,7 +35,7 @@ export function MedicalHero() {
 export function MedicalAbout() {
   return <section id="ecommerce-about" aria-labelledby="ecommerce-about-title" className="overflow-hidden bg-[#f3f9fe]">
     <div className="mx-auto grid min-h-[610px] max-w-[1500px] items-center gap-10 px-5 py-16 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:px-12">
-      <div className="relative order-2 min-h-[360px] lg:order-1 lg:min-h-[500px]"><Photo name="2" alt="Ecommerce solutions" className="absolute inset-0 rounded-[40%_25%_34%_12%] shadow-[0_20px_50px_#155f9d18]" position="object-[center_35%]" /></div>
+      <div className="relative order-2 min-h-[360px] lg:order-1 lg:min-h-[500px]"><Photo name="2" alt="Scalable ecommerce storefront across desktop and mobile" className="absolute inset-0 rounded-[40%_25%_34%_12%] shadow-[0_20px_50px_#155f9d18]" position="object-[center_35%]" /></div>
       <div className="order-1 max-w-[570px] lg:order-2"><SectionTitle eyebrow="Live 99.99% of the time" title="Building Commerce That Outlasts Traffic Spikes" id="ecommerce-about-title" /><p className="mt-7 text-lg leading-[1.75] text-[#5e7890]">Capyngen creates the core of your retail business. As a Best Ecommerce Solutions company in India, all of our solutions stay live 99.99% of the time, even during peak sales. Our cloud-native, headless architecture delivers you the freedom you need, while our data modelling personalises every customer journey.</p><div className="mt-9 flex items-start gap-4 rounded-[24px] border border-[#d7eaf8] bg-white/75 p-5"><div className="space-y-3"><p className="text-base leading-[1.65] text-[#416a8f]">We cater to both B2B Ecommerce Solutions and B2C Ecommerce Solutions, starting from Online Store Development to Custom Ecommerce Development.</p><p className="text-base leading-[1.65] text-[#416a8f]">Best Ecommerce Solutions Company in India. Top Ecommerce Solutions Company in India: Technical execution combined with our &apos;real retail&apos; thinking.</p></div></div></div>
     </div>
   </section>;
@@ -52,7 +50,7 @@ export function MedicalMission() {
   ];
   return <section id="ecommerce-custom" aria-labelledby="ecommerce-custom-title" className="overflow-hidden bg-white">
     <div className="mx-auto grid min-h-[610px] max-w-[1500px] items-center gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[1.15fr_.85fr] lg:gap-16 lg:px-12">
-      <div className="relative min-h-[330px] sm:min-h-[430px] lg:min-h-[500px]"><Photo name="3" alt="Ecommerce solutions" className="absolute inset-0 rounded-[28%_45%_24%_8%]" /></div>
+      <div className="relative min-h-[330px] sm:min-h-[430px] lg:min-h-[500px]"><Photo name="3" alt="Custom ecommerce platform with secure payments and connected services" className="absolute inset-0 rounded-[28%_45%_24%_8%]" /></div>
       <div className="max-w-[540px]"><SectionTitle eyebrow="Custom Ecommerce Development" title="Where Custom Ecommerce Development Actually Pays Off" id="ecommerce-custom-title" /><PlusList items={items} /><div className="mt-9 h-1 w-24 rounded-full bg-[#1c77c7]" /></div>
     </div>
   </section>;
@@ -68,7 +66,7 @@ export function MedicalVision() {
   return <section id="ecommerce-strategy" aria-labelledby="ecommerce-strategy-title" className="overflow-hidden bg-[#f3f9fe]">
     <div className="mx-auto grid min-h-[610px] max-w-[1500px] items-center gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[.85fr_1.15fr] lg:gap-16 lg:px-12">
       <div className="max-w-[520px]"><SectionTitle eyebrow="Sharp strategy" title="Strategy That Keeps Commerce Moving" id="ecommerce-strategy-title" /><PlusList items={items} /></div>
-      <div className="relative min-h-[340px] sm:min-h-[430px] lg:min-h-[500px]"><Photo name="4" alt="Ecommerce solutions" className="absolute inset-0 rounded-[43%_10%_34%_27%]" position="object-[center_70%]" /></div>
+      <div className="relative min-h-[340px] sm:min-h-[430px] lg:min-h-[500px]"><Photo name="4" alt="Commerce strategy with analytics, automation and security" className="absolute inset-0 rounded-[43%_10%_34%_27%]" position="object-[center_70%]" /></div>
     </div>
   </section>;
 }
@@ -83,7 +81,7 @@ export function MedicalWhatWeDo() {
   return <section id="ecommerce-marketplace" aria-labelledby="ecommerce-marketplace-title" className="overflow-hidden bg-white">
     <div className="mx-auto grid min-h-[610px] max-w-[1500px] items-center gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[.9fr_1.1fr] lg:gap-14 lg:px-12">
       <div className="max-w-[560px]"><SectionTitle eyebrow="Marketplace Development" title="Marketplace Development Built to Scale" id="ecommerce-marketplace-title" /><PlusList items={items} /></div>
-      <div className="relative min-h-[340px] sm:min-h-[430px] lg:min-h-[500px]"><Photo name="5" alt="Ecommerce solutions" className="absolute inset-0 rounded-[36%_28%_15%_34%]" position="object-[center_35%]" /></div>
+      <div className="relative min-h-[340px] sm:min-h-[430px] lg:min-h-[500px]"><Photo name="5" alt="Multi-vendor ecommerce marketplace and inventory management" className="absolute inset-0 rounded-[36%_28%_15%_34%]" position="object-[center_35%]" /></div>
     </div>
   </section>;
 }
@@ -98,7 +96,7 @@ export function MedicalConnections() {
   return <section id="ecommerce-why-capyngen" aria-labelledby="ecommerce-why-title" className="overflow-hidden bg-[#f2f9fe]">
     <div className="mx-auto grid min-h-[610px] max-w-[1500px] items-center gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[.86fr_1.14fr] lg:gap-16 lg:px-12">
       <div className="max-w-[540px]"><SectionTitle eyebrow="Ecommerce Development Company" title="Why Capyngen Wins on Ecommerce Website Development in India" id="ecommerce-why-title" /><Lead>A trusted Ecommerce Development Company delivering Custom Ecommerce Development globally.</Lead><PlusList items={items} /></div>
-      <div className="relative min-h-[360px] sm:min-h-[440px] lg:min-h-[510px] lg:translate-x-8 xl:translate-x-14"><Photo name="6" alt="Ecommerce solutions" className="absolute inset-0 rounded-[38%_30%_28%_12%]" position="object-[center_40%]" /></div>
+      <div className="relative min-h-[360px] sm:min-h-[440px] lg:min-h-[510px] lg:translate-x-8 xl:translate-x-14"><Photo name="6" alt="Global ecommerce storefront and delivery integrations" className="absolute inset-0 rounded-[38%_30%_28%_12%]" position="object-[center_40%]" /></div>
     </div>
   </section>;
 }
@@ -106,7 +104,7 @@ export function MedicalConnections() {
 export function MedicalCampaigns() {
   return <section id="ecommerce-b2b-b2c" aria-labelledby="ecommerce-b2b-title" className="overflow-hidden bg-white">
     <div className="mx-auto flex min-h-[610px] max-w-[1500px] flex-col justify-center gap-9 px-5 py-16 sm:px-8 lg:px-12">
-      <div className="relative h-[290px] sm:h-[370px] lg:h-[430px]"><Photo name="7" alt="Ecommerce solutions" className="absolute inset-0 rounded-[28%_26%_17%_14%]" position="object-[center_44%]" /></div>
+      <div className="relative h-[290px] sm:h-[370px] lg:h-[430px]"><Photo name="7" alt="Connected B2B and B2C retail and online shopping experiences" className="absolute inset-0 rounded-[28%_26%_17%_14%]" position="object-[center_44%]" /></div>
       <div className="grid gap-5 lg:grid-cols-[.8fr_1.2fr] lg:items-end"><div><SectionTitle eyebrow="Designed for growth. Evaluated for proof." title="B2B, B2C, and Everything Between" id="ecommerce-b2b-title" /></div><p className="max-w-[690px] text-lg leading-[1.75] text-[#5f7890]">A wholesale portal with tiered pricing and quote approvals isn&apos;t the same as a D2C brand selling impulse buys on Instagram. We build both, and we build them differently, because the buyer is different. Our commerce engines scale to your model, instead of requiring you to scale to them.</p></div>
     </div>
   </section>;
@@ -117,7 +115,7 @@ export function MedicalImpact() {
   return <section id="ecommerce-apply" aria-labelledby="ecommerce-apply-title" className="overflow-hidden bg-[#f1f8fe]">
     <div className="mx-auto grid min-h-[610px] max-w-[1500px] items-center gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[.82fr_1.18fr] lg:gap-16 lg:px-12">
       <div className="max-w-[560px]"><SectionTitle eyebrow="Post-delivery assistance" title="Apply For Services" id="ecommerce-apply-title" /><ul className="mt-9 space-y-5">{points.map((item) => <li key={item} className="flex items-start gap-4 text-base leading-[1.6] text-[#5f7890]"><span className="mt-2 size-2 shrink-0 rounded-full bg-[#1c77c7]" />{item}</li>)}</ul><Link href="/contact-us" className="mt-10 inline-flex rounded-full bg-[#155eac] px-6 py-3 text-sm font-semibold text-white hover:bg-[#0c4f98] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#155eac]">Schedule a call ↗</Link></div>
-      <div className="relative min-h-[350px] sm:min-h-[430px] lg:min-h-[510px]"><Photo name="8" alt="Ecommerce solutions" className="absolute inset-0 rounded-[40%_15%_28%_23%]" position="object-[center_65%]" /></div>
+      <div className="relative min-h-[350px] sm:min-h-[430px] lg:min-h-[510px]"><Photo name="8" alt="Ecommerce customer support and connected shopping platform" className="absolute inset-0 rounded-[40%_15%_28%_23%]" position="object-[center_65%]" /></div>
     </div>
   </section>;
 }

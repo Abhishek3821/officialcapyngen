@@ -16,7 +16,7 @@ const advantages = [
 export function AiHero() {
   return (
     <section id="ai-home" aria-labelledby="ai-hero-heading" className="relative overflow-hidden bg-[#eff6fd] text-[#0d2b50]">
-      <Image src="/images/custom-ai/blue-glass-office.webp" alt="Blue glass office tower reflecting the sky" fill priority sizes="100vw" className="object-cover object-[72%_center]" />
+      <Image src="/CUSTOM AI SOLUTIONS/banner1.png" alt="Custom AI platform for business automation and analytics" fill preload sizes="100vw" className="object-cover object-[72%_center]" />
       <div className="absolute inset-0 bg-gradient-to-r from-[#f9fcff] via-[#f9fcff]/95 to-[#f9fcff]/25 lg:via-[#f9fcff]/85 lg:to-transparent" />
       <div className="relative mx-auto grid min-h-[640px] max-w-[1600px] items-center gap-10 px-5 py-20 sm:px-8 lg:min-h-[calc(100svh_-_var(--site-header-height))] lg:grid-cols-[minmax(0,1.45fr)_minmax(0,.55fr)] lg:px-12 lg:py-10">
         <div className="max-w-[820px]">
@@ -49,7 +49,7 @@ export function AiAbout() {
             {[{ icon: "▥", value: "01", label: "Identify the true cause of Breakage" }, { icon: "♧", value: "02", label: "Collaborate with the users of the Product." }, { icon: "◇", value: "03", label: "Measure What Changed, Not Just What Was Delivered." }].map((item) => <div key={item.value} className="px-3 first:pl-0 sm:px-5"><span aria-hidden="true" className="text-2xl text-[#1975c3]">{item.icon}</span><p className="mt-3 text-[clamp(30px,3vw,47px)] leading-none font-bold text-[#175fae]">{item.value}</p><p className="mt-2 text-[11px] leading-[1.45] text-[#60758c] sm:text-sm">{item.label}</p></div>)}
           </div>
         </div>
-        <div className="relative min-h-[350px] overflow-hidden rounded-[24px] bg-[#d7e9f8] sm:min-h-[480px] lg:min-h-[520px]"><Image src="/images/custom-ai/blue-glass-office.webp" alt="Modern blue glass building" fill sizes="(max-width: 1023px) 100vw, 52vw" className="object-cover object-[68%_center]" /><div className="absolute inset-0 bg-gradient-to-r from-[#f9fbfe]/50 to-transparent" /></div>
+        <div className="relative min-h-[350px] overflow-hidden rounded-[24px] bg-[#d7e9f8] sm:min-h-[480px] lg:min-h-[520px]"><Image src="/CUSTOM AI SOLUTIONS/02.png" alt="Team planning how to turn an AI demonstration into a working system" fill sizes="(max-width: 1023px) 100vw, 52vw" className="object-cover object-[68%_center]" /><div className="absolute inset-0 bg-gradient-to-r from-[#f9fbfe]/50 to-transparent" /></div>
       </div>
     </section>
   );
@@ -67,6 +67,8 @@ export function AiContents() {
           <p className="mt-4 max-w-[500px] text-base leading-[1.7] text-[#667b90]">Custom AI software offers 10 key benefits: built around your workflow, your data and the results you actually need.</p>
 
           <div className="relative mt-8 flex min-h-[220px] flex-1 flex-col justify-between overflow-hidden rounded-[22px] bg-[#073d79] p-6 text-white shadow-[0_22px_55px_#0a35602e] sm:p-8 lg:mt-10 lg:min-h-0">
+            <Image src="/CUSTOM AI SOLUTIONS/03.png" alt="Engineer developing a custom AI solution" fill sizes="(max-width: 1023px) 100vw, 42vw" className="object-cover object-center" />
+            <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[#062f5e] via-[#073d79]/70 to-[#073d79]/20" />
             <div aria-hidden="true" className="absolute -top-24 -right-24 size-[260px] rounded-full border-[40px] border-[#45a7ec]/20" />
             <div aria-hidden="true" className="absolute -right-6 -bottom-16 size-[180px] rounded-full border-[28px] border-[#c1e8ff]/10" />
             <span aria-hidden="true" className="relative block h-px w-9 bg-[#c1e8ff]" />

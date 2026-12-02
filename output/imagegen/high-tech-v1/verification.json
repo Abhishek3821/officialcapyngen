@@ -1,0 +1,11 @@
+{
+  "uniqueGraphics": 24,
+  "peopleScenes": 9,
+  "visibleContentUnchanged": true,
+  "layoutClassesUnchanged": true,
+  "cssUnchanged": true,
+  "typescript": "passed",
+  "eslint": "passed",
+  "pageRender": "passed",
+  "allImagesLoad": true
+}

@@ -10,5 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function InsurancePage() {
-  return <><Navbar /><InsuranceExperience /><CleaningCta /><Footer /></>;
+  return <><Navbar /><InsuranceExperience /><CleaningCta image={{ src: "/images/insurance/generated-v1/11-insurance-consultation.webp", alt: "Insurance executive and architect planning a digital insurance platform" }} /><Footer /></>;
 }

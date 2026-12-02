@@ -10,5 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function ManufacturingPage() {
-  return <><Navbar /><ManufacturingExperience /><CleaningCta /><Footer /></>;
+  return <><Navbar /><ManufacturingExperience /><CleaningCta image={{ src: "/images/manufacturing/generated-v1/15-production-project-plan.webp", alt: "Manufacturing engineer and technology consultant planning ERP and predictive maintenance" }} /><Footer /></>;
 }

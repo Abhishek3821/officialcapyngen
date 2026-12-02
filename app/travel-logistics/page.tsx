@@ -10,5 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function TravelLogisticsPage() {
-  return <><Navbar /><TravelLogisticsExperience /><CleaningCta /><Footer /></>;
+  return <><Navbar /><TravelLogisticsExperience /><CleaningCta image={{ src: "/images/travel-logistics/generated-v1/15-travel-platform-consultation.webp", alt: "A travel operator and software consultant planning a connected booking and dispatch platform" }} /><Footer /></>;
 }

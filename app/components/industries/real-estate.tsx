@@ -5,26 +5,14 @@ import Link from "next/link";
 import { useState, type CSSProperties } from "react";
 import s from "./real-estate.module.css";
 
-const photos = {
-  neon: "/images/real-estate/neon-portrait.jpg",
-  lights: "/images/real-estate/neon-lights.jpg",
-  diver: "/images/real-estate/diver.jpg",
-  whale: "/images/real-estate/whale.jpg",
-  seoul: "/images/real-estate/seoul.jpg",
-  forest: "/images/public-service/forest.jpg",
-  lake: "/images/consulting/alpine-lake.jpg",
-  yacht: "/images/communication-media/yacht.jpg",
-  ocean: "/images/application-solutions/ocean.webp",
-  mountain: "/images/high-tech/sunset-mountains.jpg",
-};
 const scenes = [
-  { name: "PROPERTY WEBSITES", label: "Listings that look good", pattern: "aurora", image: "" },
-  { name: "MLS/IDX INTEGRATION", label: "Always up to date", pattern: "", image: photos.neon },
-  { name: "3D VIRTUAL TOURS", label: "Walk in from anywhere", pattern: "waves", image: "" },
-  { name: "CRM INTEGRATION", label: "Every lead in one place", pattern: "", image: photos.lights },
-  { name: "LOCAL SEO", label: "Be found nearby", pattern: "", image: photos.ocean },
-  { name: "LEAD GEN ADS", label: "Reach real buyers", pattern: "", image: photos.mountain },
-  { name: "CLOUD & SUPPORT", label: "Always on, always safe", pattern: "glow", image: "" },
+  { name: "PROPERTY WEBSITES", label: "Listings that look good", pattern: "aurora", image: "/images/real-estate/generated-v1/01-property-websites.webp" },
+  { name: "MLS/IDX INTEGRATION", label: "Always up to date", pattern: "", image: "/images/real-estate/generated-v1/02-mls-idx-data.webp" },
+  { name: "3D VIRTUAL TOURS", label: "Walk in from anywhere", pattern: "waves", image: "/images/real-estate/generated-v1/03-virtual-tours-hero.webp" },
+  { name: "CRM INTEGRATION", label: "Every lead in one place", pattern: "", image: "/images/real-estate/generated-v1/04-property-crm.webp" },
+  { name: "LOCAL SEO", label: "Be found nearby", pattern: "", image: "/images/real-estate/generated-v1/05-property-local-seo.webp" },
+  { name: "LEAD GEN ADS", label: "Reach real buyers", pattern: "", image: "/images/real-estate/generated-v1/06-buyer-lead-ads.webp" },
+  { name: "CLOUD & SUPPORT", label: "Always on, always safe", pattern: "glow", image: "/images/real-estate/generated-v1/07-secure-property-cloud.webp" },
 ];
 const services = [
   { icon: "screen", name: "Websites & Apps", text: "Easy property sites with search, filters, and contact forms." },
@@ -33,11 +21,11 @@ const services = [
   { icon: "chart", name: "Digital Marketing", text: "Get in front of buyers, tenants, and investors." },
 ];
 const online = [
-  { name: "Local SEO", image: photos.diver, text: "" },
-  { name: "Social media", image: photos.whale, text: "" },
-  { name: "Lead gen ads", image: photos.ocean, text: "" },
-  { name: "Email follow-ups", image: photos.yacht, text: "" },
-  { name: "Content & Video", image: photos.lake, text: "Blogs, reels, and walkthroughs that build trust before the first call." },
+  { name: "Local SEO", image: "/images/real-estate/generated-v1/09-local-search-marketing.webp", text: "" },
+  { name: "Social media", image: "/images/real-estate/generated-v1/10-property-social-media.webp", text: "" },
+  { name: "Lead gen ads", image: "/images/real-estate/generated-v1/11-qualified-buyer-campaigns.webp", text: "" },
+  { name: "Email follow-ups", image: "/images/real-estate/generated-v1/12-automated-property-followup.webp", text: "" },
+  { name: "Content & Video", image: "/images/real-estate/generated-v1/13-property-video-content.webp", text: "Blogs, reels, and walkthroughs that build trust before the first call." },
 ];
 const reach = [
   { name: "Local buyers", colour: "#6bd2f3", dash: "" },
@@ -61,11 +49,11 @@ const details = [
   { icon: "chart", name: "ANALYTICS", text: "See what’s working and what isn’t." },
 ];
 const industries = [
-  { name: "Agencies & Brokers", text: "Broker portals, lead routing, and commission tracking.", image: photos.lake },
-  { name: "Developers & Builders", text: "Project showcases and unit inventory tools.", image: photos.mountain },
-  { name: "Listing Portals", text: "Big listing engines with smart search filters.", image: photos.forest },
-  { name: "Rental & Leasing", text: "Digital leases, payments, and maintenance requests.", image: photos.ocean },
-  { name: "Luxury Real Estate Brands", text: "", image: photos.yacht },
+  { name: "Agencies & Brokers", text: "Broker portals, lead routing, and commission tracking.", image: "/images/real-estate/generated-v1/15-agency-broker-portal.webp" },
+  { name: "Developers & Builders", text: "Project showcases and unit inventory tools.", image: "/images/real-estate/generated-v1/16-developer-inventory.webp" },
+  { name: "Listing Portals", text: "Big listing engines with smart search filters.", image: "/images/real-estate/generated-v1/17-property-listing-engine.webp" },
+  { name: "Rental & Leasing", text: "Digital leases, payments, and maintenance requests.", image: "/images/real-estate/generated-v1/18-digital-rental-management.webp" },
+  { name: "Luxury Real Estate Brands", text: "", image: "/images/real-estate/generated-v1/19-luxury-property-brand.webp" },
 ];
 const faqs = [
   { q: "What are real estate software development services?", a: "These are custom-built tools for property businesses. Think listing websites, CRM systems, property management software, and mobile apps. We build them around how your team actually works." },
@@ -104,13 +92,13 @@ export default function RealEstateExperience() {
 
     <section className={s.farm} aria-labelledby="real-estate-farm-title"><header><div><span className={s.eyebrow}>What We Do</span><h2 id="real-estate-farm-title">IT Solutions for Every<br />Real Estate Business</h2></div><p>“From listings to closings, we build the tools that help you work faster and sell smarter.”</p></header><div className={s.farmGrid}>{services.map(item => <article key={item.name}><span className={s.farmIcon}><Icon name={item.icon} /></span><h3>{item.name}</h3><p>{item.text}</p><Link href="/contact-us" aria-label={`Contact us about ${item.name}`}>↗</Link></article>)}</div></section>
 
-    <section className={s.dive} aria-labelledby="real-estate-dive-title"><div className={s.divePhoto}><Image src={photos.diver} alt="A scuba diver moving through clear blue water beneath the sunlit surface" fill sizes="(max-width: 700px) 90vw, 45vw" /><span className={s.shell} aria-hidden="true">◌</span><span className={s.star} aria-hidden="true">✧</span></div><div className={s.diveCopy}><span className={s.eyebrow}>About the experience</span><h2 id="real-estate-dive-title">Walk Through Every Property</h2><p>Buyers don’t always have time to visit. With 3D tours and AR/VR, they can step inside from their sofa.</p><p>It saves your team time too. You meet serious buyers, and fewer people waste a trip.</p><Link className={s.scriptButton} href="/contact-us">Take a Virtual Tour <span aria-hidden="true">↗</span></Link></div></section>
+    <section className={s.dive} aria-labelledby="real-estate-dive-title"><div className={s.divePhoto}><Image src="/images/real-estate/generated-v1/08-property-virtual-walkthrough.webp" alt="Buyers taking a virtual apartment tour on a tablet" fill sizes="(max-width: 700px) 90vw, 45vw" /><span className={s.shell} aria-hidden="true">◌</span><span className={s.star} aria-hidden="true">✧</span></div><div className={s.diveCopy}><span className={s.eyebrow}>About the experience</span><h2 id="real-estate-dive-title">Walk Through Every Property</h2><p>Buyers don’t always have time to visit. With 3D tours and AR/VR, they can step inside from their sofa.</p><p>It saves your team time too. You meet serious buyers, and fewer people waste a trip.</p><Link className={s.scriptButton} href="/contact-us">Take a Virtual Tour <span aria-hidden="true">↗</span></Link></div></section>
 
     <section className={s.ocean} aria-labelledby="real-estate-ocean-title"><header><span className={s.eyebrow}>Beyond the listing</span><h2 id="real-estate-ocean-title">What else can your property<br />business do online?</h2></header><div className={s.oceanPanels}>{online.map((item, index) => <button key={item.name} type="button" className={panel === index ? s.openOcean : ""} aria-expanded={panel === index} aria-controls={`online-caption-${index}`} aria-label={item.name} onClick={() => setPanel(index)}><span className={s.oceanPhoto}><Image src={item.image} alt="" fill sizes="(max-width: 600px) 85vw, 50vw" /></span><span id={`online-caption-${index}`} className={s.oceanCaption} hidden={panel !== index}><strong>{item.name}</strong>{item.text && <span>{item.text}</span>}</span><span className={s.verticalLabel} aria-hidden="true">{item.name}</span></button>)}</div></section>
 
     <section className={s.connections} aria-labelledby="real-estate-connections-title"><div className={s.connectionCopy}><span className={s.eyebrow}>Global reach</span><h2 id="real-estate-connections-title">Reaching buyers<br />wherever they are.</h2><p>Start with your local area or go much bigger. Our solutions grow with you, from one small brokerage to a large listing network.</p><div className={s.routeControls} role="group" aria-label="Reach">{reach.map((item, index) => <button type="button" key={item.name} aria-pressed={route === index} onClick={() => setRoute(index)}><svg viewBox="0 0 60 8" aria-hidden="true"><path d="M0 4H60" stroke={item.colour} strokeWidth="2" strokeDasharray={item.dash} /></svg>{item.name}</button>)}</div><p className={s.routeDescription}>One setup that scales as you grow.</p></div><div className={s.map}><svg viewBox="0 0 900 420" role="img" aria-label="Illustrated map showing reach from local buyers to global networks"><g className={s.landMass}><path d="m86 98 37-47 53-13 12 30 40 7 16-31 50-24 13 40 59 6 27-21 66 4 37-24 70 25 74-7 62 32 71-2 36 31 35 13-19 38-45 18-29 45-45-10-35 31-22 63-36 6-9-41-33-25-11 43-34 5-24-30-43-7-18-47-49-2-20-35-30-1-19 23-37-8-13-32-39 4-29-24-23 14-41-33-31 2-11-39Z" /><path d="m229 192 48-13 50 13 22 37 31 9 17 52-33 66-28 31-31-32-13-44-32-24-29-59-31-14 29-22Z" /><path d="m727 332 48-21 46 19 24 42-17 32-47-11-33 10-41-32 20-39Z" /><path d="m77 40 24-24 20 15-8 39-23 10-13-40Zm80 36 10-23 13 5 4 39-15 10-12-31Zm606 149 15-35 14 7-4 37-18 17-7-26Z" /></g><g fill="none" stroke={reach[route].colour} strokeWidth="2" strokeDasharray={reach[route].dash} className={s.mapRoutes}><path d={route === 0 ? "M267 125Q340 275 442 242T755 172" : route === 1 ? "M267 125Q470 35 755 172M267 125Q410 165 442 242Q620 320 755 172" : "M267 125Q470-55 755 172M267 125Q650 325 755 172M442 242Q520 20 755 172"} /><path d="M267 125Q422 65 545 154T755 172M442 242Q590 90 755 172" opacity=".4" /></g></svg>{pins.map(pin => <span key={pin.name} className={s.mapPin} style={{ left: `${pin.x / 9}%`, top: `${pin.y / 4.2}%` }}><span /><strong>{pin.name}</strong></span>)}</div></section>
 
-    <section className={s.itinerary} aria-labelledby="real-estate-itinerary-title"><header><span /><h2 id="real-estate-itinerary-title" className={s.journeyTitle}>THREE STEPS. ONE CLEAR PATH.</h2><span /></header><div className={s.itineraryBody}><div className={s.itineraryCopy}><span className={s.eyebrow}>The buyer journey</span><p>Think of a buyer’s path from first search to final signature. We help you support them at every step.</p><div className={s.seoulPhoto}><Image src={photos.seoul} alt="The courtyard and traditional architecture of Gyeongbokgung Palace in Seoul" fill sizes="(max-width: 700px) 90vw, 35vw" /></div><p>Your market, your pace, your next deal. Bring your idea and we’ll help you build it.</p><Link className={s.outlineButton} href="/contact-us">Plan Your Project <span aria-hidden="true">↗</span></Link></div><div className={s.timeline}>{steps.map(item => <div key={item.name}><span className={s.timelineDot} /><span className={s.timelineDays}>{item.step}</span><span className={s.timelineCard}><span><Icon name={item.icon} /></span><span><strong>{item.name}</strong><small>{item.text}</small></span></span></div>)}</div></div></section>
+    <section className={s.itinerary} aria-labelledby="real-estate-itinerary-title"><header><span /><h2 id="real-estate-itinerary-title" className={s.journeyTitle}>THREE STEPS. ONE CLEAR PATH.</h2><span /></header><div className={s.itineraryBody}><div className={s.itineraryCopy}><span className={s.eyebrow}>The buyer journey</span><p>Think of a buyer’s path from first search to final signature. We help you support them at every step.</p><div className={s.seoulPhoto}><Image src="/images/real-estate/generated-v1/14-buyer-discovery-to-closing.webp" alt="Property search, viewing appointments and digital signing in one buyer journey" fill sizes="(max-width: 700px) 90vw, 35vw" /></div><p>Your market, your pace, your next deal. Bring your idea and we’ll help you build it.</p><Link className={s.outlineButton} href="/contact-us">Plan Your Project <span aria-hidden="true">↗</span></Link></div><div className={s.timeline}>{steps.map(item => <div key={item.name}><span className={s.timelineDot} /><span className={s.timelineDays}>{item.step}</span><span className={s.timelineCard}><span><Icon name={item.icon} /></span><span><strong>{item.name}</strong><small>{item.text}</small></span></span></div>)}</div></div></section>
 
     <section className={s.inclusions} aria-labelledby="real-estate-inclusions-title"><header><h2 id="real-estate-inclusions-title">The Details That Matter</h2><span /></header><div className={s.inclusionGrid}>{details.map(item => <div key={item.name}><h3><Icon name={item.icon} />{item.name}</h3><p>{item.text}</p></div>)}</div></section>
 
