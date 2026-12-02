@@ -108,7 +108,7 @@ export default function BankingCreativeProjects() {
         <Link href="/contact-us" draggable={false} tabIndex={copy === 1 ? 0 : -1} className={styles.imageButton}
           onFocus={(event) => { if (copy === 1 && pitch.current && event.currentTarget.matches(":focus-visible")) { window.cancelAnimationFrame(frame.current); paint(index * pitch.current); } }}
           aria-label={`Contact us about ${project.title}`}>
-          <span className={styles.image} style={{ backgroundPosition: `${project.scene * 50}% 50%` }} role="img" aria-label={project.title} />
+          <span className={styles.image} style={{ backgroundImage: `url(/Banking/${index+10}.png)`, backgroundSize: "cover", backgroundPosition: "center" }} role="img" aria-label={project.title} />
           <span className={styles.badges}><span>{project.type}</span><span>Banking platform</span></span>
           <span className={styles.view}>View <span aria-hidden="true">↗</span></span>
         </Link>

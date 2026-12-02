@@ -34,20 +34,7 @@ export default function CompanyClientPortfolio() {
           </div>
         </div>
 
-        <div className="relative z-20 h-[360px] min-w-0 sm:h-[470px] lg:h-[min(76vh,650px)] lg:min-h-[530px]">
-          <div className="absolute top-0 right-[6%] h-[47%] w-[53%] overflow-hidden rounded-[18px] border-[5px] border-[#252a30] bg-[#d9e5e9] shadow-[0_18px_45px_#0005]">
-            <Image src="/images/inside-stories/careers.webp" alt="Teams using Orinite business management solutions" fill sizes="(max-width: 1023px) 50vw, 30vw" className="object-cover object-center" />
-          </div>
-          <div className="absolute top-[23%] left-0 h-[52%] w-[65%] overflow-hidden rounded-[18px] border-[5px] border-[#252a30] bg-[#d9e5e9] shadow-[0_18px_45px_#0007]">
-            <Image src="/images/company-about-office.webp" alt="Orinite HRMS supporting HR operations" fill sizes="(max-width: 1023px) 60vw, 35vw" className="object-cover object-[center_42%]" />
-          </div>
-          <div className="absolute right-0 bottom-0 h-[44%] w-[54%] overflow-hidden rounded-[18px] border-[5px] border-[#252a30] bg-[#d9e5e9] shadow-[0_18px_45px_#0007]">
-            <Image src="/images/company-overview-meeting.webp" alt="Orinite CRM supporting customer relationships" fill sizes="(max-width: 1023px) 50vw, 30vw" className="object-cover object-[center_46%]" />
-          </div>
-          <div className="absolute right-[47%] bottom-[10%] flex size-12 items-center justify-center rounded-full border border-white/20 bg-[#238fb8] shadow-lg sm:size-14" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" className="size-6"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
-          </div>
-        </div>
+        <div className="relative z-20 h-[360px] min-w-0 sm:h-[470px] lg:h-[min(76vh,650px)] lg:min-h-[530px]"><Image unoptimized src="/ABOUT%20US/6.png" alt="About Capyngen" fill sizes="(max-width: 1023px) 100vw, 60vw" className="object-contain object-center" /></div>
       </div>
     </section>
   );

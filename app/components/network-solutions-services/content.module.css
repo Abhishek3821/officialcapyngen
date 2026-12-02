@@ -349,3 +349,7 @@
   .hero h1 { font-size: clamp(38px, 5vw, 72px); }
   .heroMosaic { margin-top: 25px; }
 }
+
+.packageVisual{background:url("/Network%20solution/3.png") center/contain no-repeat}.packageVisual .photo{visibility:hidden}.destinationGrid{background:url("/Network%20solution/5.png") center/contain no-repeat}.destinationCard{background:transparent}.aboutVisual{background:url("/Network%20solution/7.png") center/contain no-repeat}.aboutVisual .photo{background:transparent}
+
+.islandsVisual{background:url("/Network%20solution/Frame%201.png") center/contain no-repeat}.islandsVisual .photo{background:transparent}

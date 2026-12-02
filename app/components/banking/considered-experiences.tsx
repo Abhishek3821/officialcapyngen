@@ -14,7 +14,7 @@ export default function BankingConsideredExperiences() {
       <Link href="/contact-us" className={styles.peachButton}>Contact Us <span aria-hidden="true">↗</span></Link>
     </div>
     <div className={styles.portrait}>
-      <Image src="/images/banking/lounge-chair.png" alt="Good design makes for better banking" fill sizes="(max-width: 640px) 100vw, (max-width: 1000px) 45vw, 28vw" className={styles.photo} />
+      <Image unoptimized src="/Banking/8.png" alt="Good design makes for better banking" fill sizes="(max-width: 640px) 100vw, (max-width: 1000px) 45vw, 28vw" className={styles.photo} />
     </div>
     <article className={styles.card} aria-labelledby="everyday-title">
       <div className={styles.cardTop}>
@@ -22,7 +22,7 @@ export default function BankingConsideredExperiences() {
         <span className={styles.seal} aria-hidden="true">↟</span>
       </div>
       <div className={styles.cardBottom}>
-        <Image src="/images/banking/lounge-chair.png" alt="" fill sizes="(max-width: 640px) 100vw, 28vw" className={styles.cardPhoto} />
+        <Image unoptimized src="/Banking/9.png" alt="" fill sizes="(max-width: 640px) 100vw, 28vw" className={styles.cardPhoto} />
         <div className={styles.cardContent}><p className={styles.eyebrow}>Feel Rights</p><h3 id="everyday-title">Make every interaction <br />feel obvious.</h3><p>Remove the guesswork from digital banking — from login to loan approval. <br />Clearer screens. Smarter defaults. Better outcomes.</p><Link href="#banking-solutions" className={styles.darkButton}>Contact Us <span aria-hidden="true">↗</span></Link></div>
       </div>
     </article>

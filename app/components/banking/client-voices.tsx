@@ -30,7 +30,7 @@ export default function BankingClientVoices() {
   return <section className={styles.section} aria-labelledby="client-voices-title">
     <div className={styles.heading}><p className={styles.eyebrow}><span aria-hidden="true">✦</span> Why Capyngen</p><h2 id="client-voices-title">Why Banks <span>Choose <br />Capyngen</span></h2></div>
     <div className={styles.testimonial}>
-      <div className={styles.photo}><Image src="/images/banking/site-team.png" alt="Why banks choose Capyngen" fill sizes="(max-width: 760px) 100vw, 40vw" className={styles.image} /></div>
+      <div className={styles.photo}><Image unoptimized src="/Banking/16.png" alt="Why banks choose Capyngen" fill sizes="(max-width: 760px) 100vw, 40vw" className={styles.image} /></div>
       <div className={styles.story}>
         <div className={styles.ratingRow}><div className={styles.rating}><span className={styles.score}>04</span><div><span className={styles.stars}>Outcomes</span><p>That matter</p></div></div><p className={styles.summary}>As a Banking Software Development Company, we focus on the outcomes that matter: reliability, compliance, and customer trust.</p></div>
         <ul className={styles.reasons}>{reasons.map(item => <li key={item.title}><strong>{item.title}</strong><span>{item.text}</span></li>)}</ul>

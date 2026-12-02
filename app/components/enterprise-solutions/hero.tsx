@@ -6,12 +6,12 @@ import { useEffect, useRef, useState } from "react";
 import styles from "./hero.module.css";
 
 const places = [
-  { title: "Enterprise Network & IT Solutions", subtitle: "Resilient IT backbones", image: "/images/destinations/swiss-alps.webp", background: "/images/enterprise-solutions/alpine-lake.webp" },
-  { title: "Enterprise Cloud Solutions", subtitle: "Innovative cloud ecosystems", image: "/images/application-solutions/lake-cabin.webp", background: "/images/application-solutions/lake-cabin.webp" },
-  { title: "Enterprise Application Solutions", subtitle: "Custom-built applications", image: "/images/destinations/los-lances.webp", background: "/images/destinations/los-lances.webp" },
-  { title: "Enterprise Security Solutions", subtitle: "Zero-Trust Enterprise Security", image: "/images/destinations/merzouga.webp", background: "/images/destinations/merzouga.webp" },
-  { title: "Enterprise Consulting Services", subtitle: "Strategic architecture planning", image: "/images/destinations/yosemite.webp", background: "/images/destinations/yosemite.webp" },
-  { title: "Enterprise Data & Analytics Solutions", subtitle: "Intelligent analytics", image: "/images/network-solutions/islands.webp", background: "/images/network-solutions/islands.webp" },
+  { title: "Enterprise Network & IT Solutions", subtitle: "Resilient IT backbones", image: "/ENTERPRISE%20SOLUTIONS/ENTERPRISE%20SOLUTIONS%201.png", background: "/ENTERPRISE%20SOLUTIONS/ENTERPRISE%20SOLUTIONS%201.png" },
+  { title: "Enterprise Cloud Solutions", subtitle: "Innovative cloud ecosystems", image: "/ENTERPRISE%20SOLUTIONS/2.png", background: "/ENTERPRISE%20SOLUTIONS/2.png" },
+  { title: "Enterprise Application Solutions", subtitle: "Custom-built applications", image: "/ENTERPRISE%20SOLUTIONS/3.png", background: "/ENTERPRISE%20SOLUTIONS/3.png" },
+  { title: "Enterprise Security Solutions", subtitle: "Zero-Trust Enterprise Security", image: "/ENTERPRISE%20SOLUTIONS/4.png", background: "/ENTERPRISE%20SOLUTIONS/4.png" },
+  { title: "Enterprise Consulting Services", subtitle: "Strategic architecture planning", image: "/ENTERPRISE%20SOLUTIONS/5.png", background: "/ENTERPRISE%20SOLUTIONS/5.png" },
+  { title: "Enterprise Data & Analytics Solutions", subtitle: "Intelligent analytics", image: "/ENTERPRISE%20SOLUTIONS/6.png", background: "/ENTERPRISE%20SOLUTIONS/6.png" },
 ];
 
 export default function EnterpriseHero() {
@@ -64,7 +64,7 @@ export default function EnterpriseHero() {
   }, []);
 
   return <section id="enterprise-hero" className={styles.hero} aria-labelledby="enterprise-heading">
-    <Image key={places[active].background} src={places[active].background} alt="" fill preload sizes="100vw" className={styles.background} />
+    {places[active].background ? <Image unoptimized key={places[active].background} src={places[active].background} alt="" fill preload sizes="100vw" className={styles.background} /> : null}
     <div className={styles.shade} />
     <svg className={styles.orbits} viewBox="0 0 650 650" fill="none" aria-hidden="true"><circle cx="325" cy="325" r="290" stroke="currentColor" strokeWidth="1.5" strokeDasharray="17 27" /><circle cx="325" cy="325" r="220" stroke="currentColor" strokeOpacity=".22" /></svg>
     <div className={styles.stage}>
@@ -80,7 +80,7 @@ export default function EnterpriseHero() {
           onPointerCancel={event => { drag.current = null; dragged.current = false; event.currentTarget.dataset.dragging = "false"; }}
           onLostPointerCapture={event => { drag.current = null; event.currentTarget.dataset.dragging = "false"; }}
           onClickCapture={event => { if (dragged.current) { event.preventDefault(); event.stopPropagation(); dragged.current = false; } }}>
-          {places.map((place, index) => <button type="button" key={place.title} ref={element => { cards.current[index] = element; }} className={styles.card} aria-pressed={active === index} aria-label={`Show ${place.title}`} onClick={() => select(index)}><span className={styles.cardTitle}>{place.title}</span><span className={styles.cardArrow} aria-hidden="true">&#8599;</span><span className={styles.cardPhoto}><Image src={place.image} alt="" fill sizes="(max-width: 600px) 65vw, 22vw" className={styles.cardImage} draggable={false} /></span><span className={styles.cardSubtitle}>{place.subtitle}</span></button>)}
+          {places.map((place, index) => <button type="button" key={place.title} ref={element => { cards.current[index] = element; }} className={styles.card} aria-pressed={active === index} aria-label={`Show ${place.title}`} onClick={() => select(index)}><span className={styles.cardTitle}>{place.title}</span><span className={styles.cardArrow} aria-hidden="true">&#8599;</span><span className={styles.cardPhoto}>{place.image ? <Image unoptimized src={place.image} alt="" fill sizes="(max-width: 600px) 65vw, 22vw" className={styles.cardImage} draggable={false} /> : null}</span><span className={styles.cardSubtitle}>{place.subtitle}</span></button>)}
         </div>
         <div className={styles.galleryBottom}><span>Drag to discover <span aria-hidden="true">&#8596;</span></span><span aria-live="polite" aria-atomic="true">{String(active + 1).padStart(2, "0")} <span className={styles.countDivider}>/</span> {String(places.length).padStart(2, "0")}</span></div>
       </div></div>

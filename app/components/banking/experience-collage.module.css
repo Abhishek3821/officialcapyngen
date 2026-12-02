@@ -1,7 +1,7 @@
 .section { display: grid; grid-template-columns: minmax(0, 2.15fr) minmax(0, 1fr); background: #f2f3f5; color: #3d4148; padding: 60px 7vw 0; gap: 4vw; }
 .editorial { min-width: 0; }
 .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-.photo { background-image: url('/images/banking/product-scenes.png'); background-size: 300% 300%; background-repeat: no-repeat; aspect-ratio: 1.5; background-color: #dedfe2; }
+.photo { background-image: none; background-size: 300% 300%; background-repeat: no-repeat; aspect-ratio: 1.5; background-color: #dedfe2; }
 .gallery .photo { border-radius: 3px; }
 .middle { display: grid; grid-template-columns: 1fr 1.25fr; gap: 30px; align-items: center; margin: 42px 0; }
 .eyebrow { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px; font-weight: 600; }
@@ -40,3 +40,5 @@
 @media(min-width: 1700px) { .section { padding-top: 85px; } .middle { margin: 55px 0; } .copy > p:not(.eyebrow), .sidebarCopy > p:not(.eyebrow) { font-size: 16px; } .eyebrow { font-size: 12px; } .textLink { font-size: 14px; } .board { max-width: 420px; padding: 30px; } .productGrid { gap: 18px 12px; } .sidebarCopy { margin-bottom: 50px; } }
 @media(max-width: 1000px) { .section { padding: 40px 5vw 0; gap: 28px; grid-template-columns: 1.8fr 1fr; } .gallery { gap: 9px; } .middle { grid-template-columns: 1fr; gap: 20px; margin: 25px 0; } .copy { max-width: 360px; } .sofa { order: -1; } .bottom { margin-left: -5vw; margin-right: 0; grid-template-columns: 1fr; } .darkFeature { padding-left: 5vw; } .detailFeature { min-height: 180px; } .board { padding: 18px 12px; } .productGrid { gap: 8px 6px; } .button { padding: 14px 18px; font-size: 14px; gap: 10px; } }
 @media(max-width: 640px) { .section { grid-template-columns: 1fr; gap: 32px; padding: 30px 22px 0; } .gallery { gap: 8px; } .middle { grid-template-columns: 1fr; } .copy h2 { font-size: 27px; } .copy > p:not(.eyebrow), .sidebarCopy > p:not(.eyebrow) { font-size: 16px; } .eyebrow { font-size: 12px; } .textLink { font-size: 14px; } .pills span { font-size: 12px; } .bottom { margin: 30px -22px 0; grid-template-columns: 1fr; } .darkFeature { padding: 18px 12px 18px 22px; } .detailFeature { padding: 26px 22px; } .sidebar { padding-bottom: 36px; } .sidebarCopy { margin-bottom: 26px; } .sidebarCopy h3 { font-size: 25px; } .board { padding: 24px; } .productGrid { gap: 12px; } .boardLabel { font-size: 12px; } .button { font-size: 14px; padding: 16px 24px; margin-top: 28px; } }
+
+.photo{background-image:none;background-size:cover!important;background-position:center!important}.featureImages{background:url("/Banking/6.png") center/contain no-repeat;min-height:160px}.featureImages>.photo{visibility:hidden}.productGrid .photo{background-image:none!important}

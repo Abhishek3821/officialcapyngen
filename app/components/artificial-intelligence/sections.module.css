@@ -218,3 +218,5 @@
   .faqList summary { padding: 16px 17px; font-size: 13px; }
   .faqList p { padding: 0 17px 17px; font-size: 11px; }
 }
+
+.consultingVisual{background:url("/AI/4.png") center/contain no-repeat}.consultingPhotoOne,.consultingPhotoTwo{background:transparent}.cutout,.phoneImage{object-fit:contain}

@@ -11,7 +11,7 @@ export default function CompanyVisionStatement() {
       <div className="mx-auto flex max-w-[1570px] flex-col justify-center px-5 py-14 sm:px-8 lg:min-h-[calc(100svh_-_var(--site-header-height))] lg:px-12 lg:py-12 2xl:px-16">
         <div className="grid items-center gap-8 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,.95fr)] lg:gap-14">
           <div className="relative order-2 h-[290px] overflow-hidden rounded-[22px] bg-[#dce8ef] sm:h-[370px] lg:order-1 lg:h-[min(52vh,470px)] lg:min-h-[360px]">
-            <Image src="/images/company-vision-statement.webp" alt="Capyngen vision for innovative and practical digital solutions" fill sizes="(max-width: 1023px) 100vw, 53vw" className="object-cover object-[center_45%]" />
+            <Image unoptimized src="/ABOUT%20US/8.png" alt="About Capyngen" fill sizes="(max-width: 1023px) 100vw, 60vw" className="object-contain object-center" />
           </div>
           <div className="order-1 lg:order-2 lg:pb-12">
             <p className="mb-4 flex items-center gap-3 text-[11px] font-bold tracking-[.2em] text-[#258fb9] uppercase"><span className="h-px w-8 bg-[#258fb9]" aria-hidden="true" /> Our vision &amp; mission</p>

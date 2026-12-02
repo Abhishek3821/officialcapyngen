@@ -1,6 +1,6 @@
 "use client";
 
-import AtlasPhoto from "./atlas-photo";
+import AtlasPhoto from "./uploaded-photo";
 import useInfiniteCarousel from "./use-infinite-carousel";
 import s from "./education-showcase.module.css";
 
@@ -18,7 +18,7 @@ export default function EducationShowcase({ places }: { places: Challenge[] }) {
       <div className={s.rail} ref={rail}>
         {[0, 1, 2].flatMap(copy => places.map((place, index) => <article className={s.card} key={`${copy}-${place.city}`} aria-hidden={copy !== 1 ? true : undefined}>
           <a href="/contact-us" draggable={false} tabIndex={copy === 1 ? 0 : -1} aria-label={`Contact us about ${place.city}`} onFocus={event => { if (copy === 1 && event.currentTarget.matches(":focus-visible")) focusCard(index); }}>
-            <AtlasPhoto image="/images/industries/education.png" scene={place.scene} label={place.city} className={s.photo} />
+            <AtlasPhoto image={`/Education/${index+4}.png`} label={place.city} className={s.photo} />
             <span className={s.caption}><strong>{place.city}</strong><span>{place.name}</span><span>{place.type} / Challenge 0{index + 1}</span></span>
             <span className={s.open} aria-hidden="true">↗</span>
           </a>

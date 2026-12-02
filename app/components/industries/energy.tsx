@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import AtlasPhoto from "./atlas-photo";
+import AtlasPhoto from "./uploaded-photo";
 import EnergySections from "./energy-sections";
 import useInfiniteCarousel from "./use-infinite-carousel";
 import s from "./energy.module.css";
@@ -45,7 +45,7 @@ export default function EnergyExperience() {
   return <div className={s.page}><main id="main-content" tabIndex={-1}>
     <section className={s.hero} data-navbar-hero data-industry-hero aria-labelledby="energy-title">
       <div className={s.heroCopy}><p className={s.eyebrow}>Energy, resources & utilities</p><h1 id="energy-title" className={s.longTitle}>Reshape <span>Energy <br/>Operations</span> with <br/>Energy Software <br/>Development</h1><p>Digital excellence is going to turn waste reduction into a safe practice and consistent throughput through increased quality.</p><div className={s.heroIcons} aria-label="Our focus"><span title="Energy">ϟ</span><span title="Utilities">↗</span><span title="Renewables">✳</span></div></div>
-      <div className={s.heroVisual}><Image src="/images/industries/energy-hiker.png" alt="Energy software development for energy, resources and utilities" fill preload sizes="(max-width:640px) 100vw, 60vw" className={s.heroPhoto}/><a href="#energy-sectors" className={s.heroButton}>Explore solutions <span aria-hidden="true">↗</span></a></div>
+      <div className={s.heroVisual}><Image unoptimized src="/ENERGY/1.png" alt="Energy software development for energy, resources and utilities" fill preload sizes="(max-width:640px) 100vw, 60vw" className={s.heroPhoto}/><a href="#energy-sectors" className={s.heroButton}>Explore solutions <span aria-hidden="true">↗</span></a></div>
     </section>
 
     <section id="energy-sectors" className={s.sectors} aria-label="Energy software solutions">
@@ -56,12 +56,12 @@ export default function EnergyExperience() {
     <section id="energy-possibilities" className={s.offers} aria-labelledby="energy-offers-title">
       <div className={s.offersIntro}><p>{segmentsText}</p><Link href="/contact-us" className={s.outlineButton}>Contact Us <span aria-hidden="true">↗</span></Link></div>
       <div className={s.offerContent}><header className={s.offerHeading}><h2 id="energy-offers-title">Segments We Serve</h2><div className={s.arrows}><button type="button" disabled={!carouselReady} onClick={()=>moveCarousel(-1)} aria-label="Previous segments"><Arrow previous/></button><button type="button" disabled={!carouselReady} onClick={()=>moveCarousel(1)} aria-label="Next segments"><Arrow/></button></div></header>
-        <div className={s.viewport} ref={carouselViewport} {...carouselHandlers} role="region" aria-roledescription="carousel" aria-label="Segments we serve" tabIndex={0}><div className={s.rail} ref={carouselRail}>{[0,1,2,3,4].flatMap(copy=>segments.map((item,index)=><article key={`${copy}-${item.title}`} className={s.offerCard} aria-hidden={copy!==1?true:undefined}><Link href="/contact-us" draggable={false} tabIndex={copy===1?0:-1} onFocus={event=>{if(copy===1&&event.currentTarget.matches(":focus-visible"))focusCard(index);}} aria-label={`Contact us about ${item.title}`}><AtlasPhoto image="/images/industries/energy-destinations.png" scene={item.scene} label={item.title} className={s.offerPhoto}/><div><h3>{item.title}</h3><p>{item.text}</p></div></Link></article>))}</div></div>
+        <div className={s.viewport} ref={carouselViewport} {...carouselHandlers} role="region" aria-roledescription="carousel" aria-label="Segments we serve" tabIndex={0}><div className={s.rail} ref={carouselRail}>{[0,1,2,3,4].flatMap(copy=>segments.map((item,index)=><article key={`${copy}-${item.title}`} className={s.offerCard} aria-hidden={copy!==1?true:undefined}><Link href="/contact-us" draggable={false} tabIndex={copy===1?0:-1} onFocus={event=>{if(copy===1&&event.currentTarget.matches(":focus-visible"))focusCard(index);}} aria-label={`Contact us about ${item.title}`}><AtlasPhoto image={index===3?"/ENERGY/5-1.png":`/ENERGY/${index+2}.png`} label={item.title} className={s.offerPhoto}/><div><h3>{item.title}</h3><p>{item.text}</p></div></Link></article>))}</div></div>
         <div className={s.offerFoot}><span>From extraction to distribution of energy.</span><span aria-hidden="true">01 — 04</span></div>
       </div>
     </section>
 
-    <section className={s.outlook} aria-labelledby="energy-outlook-title"><div className={s.coastPhoto}><Image src="/images/industries/energy-coast.png" alt="Major challenges in the energy and utilities sector" fill sizes="(max-width:700px) 100vw, 50vw" className={s.coastImage}/></div><div className={s.outlookCopy}><h2 id="energy-outlook-title">Addressing Major <span>Challenges</span><br/>in the Energy &amp; Utilities Sector</h2><p>{challengeText}</p><p>These problems require technological solutions that are real, scalable, and designed for long-term operational sustainability.</p><p>Energy and Utilities face significant challenges:</p><Link href="/contact-us" className={s.primaryButton}>Contact Us <span aria-hidden="true">↗</span></Link></div></section>
+    <section className={s.outlook} aria-labelledby="energy-outlook-title"><div className={s.coastPhoto}><Image unoptimized src="/ENERGY/5.png" alt="Major challenges in the energy and utilities sector" fill sizes="(max-width:700px) 100vw, 50vw" className={s.coastImage}/></div><div className={s.outlookCopy}><h2 id="energy-outlook-title">Addressing Major <span>Challenges</span><br/>in the Energy &amp; Utilities Sector</h2><p>{challengeText}</p><p>These problems require technological solutions that are real, scalable, and designed for long-term operational sustainability.</p><p>Energy and Utilities face significant challenges:</p><Link href="/contact-us" className={s.primaryButton}>Contact Us <span aria-hidden="true">↗</span></Link></div></section>
 
     <section className={s.features} aria-label="Energy and Utilities face significant challenges">{challenges.map(item=><Link href="/contact-us" key={item}><span>{item}</span><span className={s.featureArrow} aria-hidden="true">↗</span></Link>)}</section>
 

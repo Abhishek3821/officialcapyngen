@@ -14,15 +14,7 @@ export default function CompanyProductsServices() {
       </div>
 
       <div className="mx-auto grid max-w-[1500px] gap-10 px-5 py-12 sm:px-8 lg:min-h-[calc(100svh_-_var(--site-header-height)_-_90px)] lg:grid-cols-[minmax(0,.85fr)_minmax(0,1.15fr)] lg:items-center lg:gap-14 lg:px-12 lg:py-14 2xl:gap-20">
-        <div className="relative h-[330px] min-w-0 sm:h-[430px] lg:h-[min(58vh,530px)] lg:min-h-[390px]">
-          <div className="absolute top-0 left-0 h-[79%] w-[74%] overflow-hidden rounded-[22px] border-[5px] border-[#20272d] bg-[#dce8ec] shadow-[0_20px_45px_#0005]">
-            <Image src="/images/company-about-office-v2.webp" alt="Capyngen proprietary software products" fill sizes="(max-width: 1023px) 65vw, 31vw" className="object-cover object-[center_43%]" />
-          </div>
-          <div className="absolute right-0 bottom-0 h-[67%] w-[70%] overflow-hidden rounded-[22px] border-[5px] border-[#20272d] bg-[#dce8ec] shadow-[0_22px_50px_#0007]">
-            <Image src="/images/company-overview-meeting.webp" alt="Capyngen technology platforms" fill sizes="(max-width: 1023px) 65vw, 30vw" className="object-cover object-[center_42%]" />
-          </div>
-          <div className="absolute right-[7%] bottom-[7%] z-10 rounded-full border border-white/30 bg-[#1c6f92]/85 px-4 py-2 text-[10px] font-semibold tracking-[.14em] uppercase backdrop-blur-md sm:text-xs">Usability · Functionality</div>
-        </div>
+        <div className="relative h-[330px] min-w-0 sm:h-[430px] lg:h-[min(58vh,530px)] lg:min-h-[390px]"><Image unoptimized src="/ABOUT%20US/5.png" alt="About Capyngen" fill sizes="(max-width: 1023px) 100vw, 60vw" className="object-contain object-center" /></div>
 
         <div className="grid gap-y-7 sm:gap-y-8">
           {offerings.map((offering) => (

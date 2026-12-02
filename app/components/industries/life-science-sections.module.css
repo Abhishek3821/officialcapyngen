@@ -22,3 +22,5 @@
 .root .faqList p{padding:0 23px 21px}
 .faqList summary:focus-visible{outline:2px solid var(--life-accent);outline-offset:3px}
 @media(max-width:700px){.missionCards.fourCards{grid-template-columns:1fr 1fr}.faq{padding:50px 20px 60px}.faqList summary{padding:16px 17px;font-size:14px}.root .faqList p{padding:0 17px 17px;font-size:13px}}
+
+.missionCards{background:url("/Life%20science/14.png") center/contain no-repeat}.missionCard>img{visibility:hidden}.missionCard{background:transparent}.discoveryCollage{background:url("/Life%20science/15.png") center/contain no-repeat}.discoveryCollage img{visibility:hidden}.hikerPhoto,.couplePhoto{background:transparent}

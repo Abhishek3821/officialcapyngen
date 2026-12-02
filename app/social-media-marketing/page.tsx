@@ -11,5 +11,5 @@ export const metadata: Metadata = {
 };
 
 export default function SocialMediaMarketingPage() {
-  return <><Navbar /><main id="main-content" tabIndex={-1} className="w-full min-w-0 max-w-full overflow-x-clip outline-none"><SocialMediaHero /><SocialMediaSections /></main><CleaningCta /><Footer /></>;
+  return <><Navbar /><main id="main-content" tabIndex={-1} className="w-full min-w-0 max-w-full overflow-x-clip outline-none"><SocialMediaHero /><SocialMediaSections /></main><CleaningCta showPhoto={false} /><Footer /></>;
 }

@@ -50,16 +50,8 @@ export default function CompanyBusinessOverview() {
         </div>
 
         <div className="grid min-w-0 gap-5 sm:grid-cols-2 lg:grid-cols-1">
-          <div className="relative h-[250px] overflow-hidden rounded-[22px] bg-[#34434c] sm:h-[270px] lg:h-[min(33vh,310px)] lg:min-h-[220px]">
-            <Image src="/images/company-about-office.webp" alt="Colleagues planning a software product" fill sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 29vw" className="object-cover object-[center_40%]" />
-            <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#101820a8] to-transparent" aria-hidden="true" />
-            <span className="absolute bottom-4 left-5 text-[11px] font-semibold tracking-[.16em] uppercase">Software Development</span>
-          </div>
-          <div className="relative h-[250px] overflow-hidden rounded-[22px] bg-[#34434c] sm:h-[270px] lg:h-[min(33vh,310px)] lg:min-h-[220px]">
-            <Image src="/images/company-overview-meeting.webp" alt="Team members building SaaS and enterprise applications" fill sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 29vw" className="object-cover object-[center_52%]" />
-            <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#101820a8] to-transparent" aria-hidden="true" />
-            <span className="absolute bottom-4 left-5 text-[11px] font-semibold tracking-[.16em] uppercase">SaaS &amp; Enterprise</span>
-          </div>
+          <div className="relative h-[500px] sm:col-span-2 lg:col-span-1"><Image unoptimized src="/ABOUT%20US/4.png" alt="Capyngen business overview" fill sizes="50vw" className="object-contain" /></div>
+
         </div>
 
         <div className="min-w-0 border-t border-white/20 pt-6">

@@ -17,3 +17,9 @@
 @media(max-width:800px){.faq{padding-top:40px;padding-bottom:50px}}
 @media(max-width:600px){.faq{padding:35px 6% 45px}.faqList summary{padding:17px 18px}.faqList summary strong{font-size:14px}.faqList details>p{padding:0 18px 19px}}
 @media(prefers-reduced-motion:reduce){.faqList summary b{transition:none}}
+
+/* Fill the featured story column to match the adjacent story list. */
+@media (min-width: 601px) {
+  .featureStory { display: flex; flex-direction: column; min-width: 0; }
+  .featurePhoto { flex: 1; height: auto; min-height: 300px; }
+}

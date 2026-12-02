@@ -10,5 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function EnergyPage() {
-  return <><Navbar /><EnergyExperience /><CleaningCta /><Footer /></>;
+  return <><Navbar /><EnergyExperience /><CleaningCta showPhoto={false} /><Footer /></>;
 }

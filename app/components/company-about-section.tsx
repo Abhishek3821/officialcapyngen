@@ -29,7 +29,7 @@ export default function CompanyAboutSection() {
           </div>
 
           <div className="relative min-h-[430px] overflow-hidden rounded-[24px] bg-[#dde9ee] shadow-[0_24px_70px_#1c425321] md:min-h-[560px] lg:min-h-[610px] xl:h-[min(73vh,700px)] xl:min-h-[560px]">
-            <Image src="/images/company-about-office-v2.webp" alt="Capyngen team building innovative software products" fill sizes="(max-width: 767px) 100vw, (max-width: 1279px) 55vw, 38vw" className="object-cover object-center" />
+            <Image unoptimized src="/ABOUT%20US/2.png" alt="About Capyngen" fill sizes="(max-width: 1023px) 100vw, 60vw" className="object-contain object-center" />
             <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-[35%] bg-gradient-to-t from-[#102733a8] to-transparent" />
             <div className="absolute bottom-5 left-5 rounded-full border border-white/35 bg-white/20 px-4 py-2 text-[11px] font-semibold tracking-[.08em] text-white uppercase backdrop-blur-md sm:bottom-7 sm:left-7">Software · SaaS · Enterprise</div>
           </div>

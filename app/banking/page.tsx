@@ -18,5 +18,5 @@ export const metadata: Metadata = {
 };
 
 export default function BankingPage() {
-  return <><div className={styles.page}><Navbar /><main id="main-content" tabIndex={-1} className="outline-none"><BankingHero /><BankingExperienceCollage /><BankingConsideredExperiences /><BankingCreativeProjects /><BankingInteriorPavilion /><BankingClientVoices /><BankingVillaPlans /><BankingSolutions /></main></div><CleaningCta /><Footer /></>;
+  return <><div className={styles.page}><Navbar /><main id="main-content" tabIndex={-1} className="outline-none"><BankingHero /><BankingExperienceCollage /><BankingConsideredExperiences /><BankingCreativeProjects /><BankingInteriorPavilion /><BankingClientVoices /><BankingVillaPlans /><BankingSolutions /></main></div><CleaningCta showPhoto={false} /><Footer /></>;
 }

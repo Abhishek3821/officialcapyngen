@@ -18,3 +18,5 @@
 @media(max-width:600px){.serviceCards{grid-template-columns:1fr;gap:13px}.conferenceHeading h2{font-size:28px}.faqList summary{padding:17px 18px}.faqList summary strong{font-size:14px}.faqList details>p{padding:0 18px 19px}.photoLabel{font-size:9px;padding:4px 8px;left:6px;bottom:6px}}
 @media(prefers-reduced-motion:reduce){.faqList summary b{transition:none}}
 .staysTop .staysIntro{margin-top:20px}
+
+.atmosphereRight{background:url("/consulting/6.png") center/contain no-repeat}.sunset{visibility:hidden}.eventCollage{background:url("/consulting/10.png") center/contain no-repeat}.eventCollage .photo{visibility:hidden}.shoppingCollage{background:url("/consulting/11.png") center/contain no-repeat}.shoppingCollage .photo{background:transparent}

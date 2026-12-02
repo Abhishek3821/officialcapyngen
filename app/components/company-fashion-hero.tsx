@@ -5,10 +5,10 @@ import Image from "next/image";
 import Link from "next/link";
 
 const looks = [
-  { src: "/images/brands-shine/floral.webp", alt: "Capyngen software products" },
-  { src: "/images/brands-shine/green.webp", alt: "Capyngen SaaS platforms" },
-  { src: "/images/brands-shine/coral.webp", alt: "Capyngen enterprise applications" },
-  { src: "/images/brands-shine/blue.webp", alt: "Capyngen digital business solutions" },
+  { src: "", alt: "Capyngen software products" },
+  { src: "", alt: "Capyngen SaaS platforms" },
+  { src: "", alt: "Capyngen enterprise applications" },
+  { src: "", alt: "Capyngen digital business solutions" },
 ];
 
 export default function CompanyFashionHero() {
@@ -28,34 +28,7 @@ export default function CompanyFashionHero() {
           </h1>
         </div>
 
-        <div className="relative mx-auto mt-7 grid h-[360px] w-full max-w-[1180px] grid-cols-[1fr_1.45fr_1fr] items-center gap-2 sm:h-[430px] sm:gap-4 md:grid-cols-[1fr_1fr_1.45fr_1fr_1fr] lg:mt-2 lg:min-h-0 lg:flex-1 lg:gap-5">
-          <Link href="#about-company" aria-label="Read about Capyngen" className="absolute top-3 left-0 z-10 hidden size-[76px] items-center justify-center rounded-full border border-[#a6cddc] bg-white/90 text-[9px] font-bold tracking-[.13em] text-[#2c6d85] uppercase transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#299ecc] md:flex lg:top-[6%] lg:left-[4%]">
-            <span className="text-center leading-3">About<br />Company <span className="block pt-1 text-sm">▶</span></span>
-          </Link>
-
-          <div className="relative col-start-1 hidden h-[42%] self-center overflow-hidden rounded-[12px] bg-[#dcebf1] shadow-[0_12px_36px_#101f2918] sm:h-[48%] md:block lg:translate-y-[16%]">
-            <Image src={visibleLooks[0].src} alt={visibleLooks[0].alt} fill sizes="(max-width: 640px) 18vw, 16vw" className="object-cover" />
-          </div>
-
-          <div className="relative col-start-1 h-[62%] self-center overflow-hidden rounded-[12px] bg-[#dcebf1] shadow-[0_12px_36px_#101f2918] md:col-start-2 lg:-translate-y-[7%]">
-            <Image src={visibleLooks[1].src} alt={visibleLooks[1].alt} fill sizes="(max-width: 640px) 18vw, 16vw" className="object-cover" />
-            <span className="absolute top-2 left-2 rounded-full bg-white px-2 py-1 text-[8px] font-bold tracking-[.08em] text-[#176d94] uppercase sm:text-[10px]">Innovative</span>
-          </div>
-
-          <div className="relative z-[1] col-start-2 h-[84%] self-center overflow-hidden rounded-[14px] bg-[#17538c] shadow-[0_19px_48px_#11314b35] sm:h-[92%] md:col-start-3">
-            <Image src="/images/company-fashion-hero.webp" alt="About Capyngen Private Limited" fill priority sizes="(max-width: 640px) 30vw, 24vw" className="object-cover object-center" />
-          </div>
-
-          <div className="relative col-start-3 h-[66%] self-center overflow-hidden rounded-[12px] bg-[#dcebf1] shadow-[0_12px_36px_#101f2918] md:col-start-4 lg:-translate-y-[2%]">
-            <Image src={visibleLooks[2].src} alt={visibleLooks[2].alt} fill sizes="(max-width: 640px) 18vw, 16vw" className="object-cover" />
-          </div>
-
-          <div className="relative col-start-5 hidden h-[45%] self-center overflow-hidden rounded-[12px] bg-[#dcebf1] shadow-[0_12px_36px_#101f2918] md:block lg:translate-y-[12%]">
-            <Image src={visibleLooks[3].src} alt={visibleLooks[3].alt} fill sizes="(max-width: 640px) 18vw, 16vw" className="object-cover" />
-          </div>
-
-          <p className="absolute top-3 right-0 hidden max-w-[120px] text-[10px] leading-[1.2] font-bold tracking-[-.025em] uppercase md:block lg:top-[7%] lg:right-[1%]">Software products, SaaS platforms &amp; enterprise applications</p>
-        </div>
+        <div className="relative mx-auto mt-7 grid h-[360px] w-full max-w-[1180px] grid-cols-[1fr_1.45fr_1fr] items-center gap-2 sm:h-[430px] sm:gap-4 md:grid-cols-[1fr_1fr_1.45fr_1fr_1fr] lg:mt-2 lg:min-h-0 lg:flex-1 lg:gap-5"><Image unoptimized src="/ABOUT%20US/1.png" alt="About Capyngen" fill sizes="(max-width: 1023px) 100vw, 60vw" className="object-contain object-center" /></div>
 
         <div className="relative z-10 mt-5 grid items-end gap-5 sm:grid-cols-[1fr_auto_1fr] lg:mt-2">
           <div className="flex items-start gap-3 sm:justify-self-start">

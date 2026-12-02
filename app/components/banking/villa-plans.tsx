@@ -14,7 +14,7 @@ export default function BankingVillaPlans() {
   return <section className={styles.section} aria-labelledby="villa-plans-title">
     <header className={styles.heading}><div><p className={styles.eyebrow}>Core strategic advantages</p><h2 id="villa-plans-title">Making Banks Digitally Fit</h2><p className={styles.intro}>Core strategic advantages are realised when financial institutions modernise their platforms with Capyngen.</p></div><Link href="/contact-us" className={styles.viewAll}>Contact Us <span aria-hidden="true">→</span></Link></header>
     <div className={styles.cards}>{advantages.map((item, index) => <article className={styles.card} key={item.name}>
-      <div className={styles.imageButton}><span role="img" aria-label={item.name} className={styles.image} style={{ backgroundPosition: `50% ${item.scene * 50}%` }} /></div>
+      <div className={styles.imageButton}><span role="img" aria-label={item.name} className={styles.image} style={{ backgroundImage: `url(/Banking/${index+17}.png)`, backgroundSize: "cover", backgroundPosition: "center" }} /></div>
       <div className={styles.cardBody}><h3>{item.name}</h3><p className={styles.text}>{item.text}</p><div className={styles.priceRow}><p><span>Advantage</span> 0{index + 1}</p><Link href="/contact-us" className={styles.arrow} aria-label={`Contact us about ${item.name}`}>→</Link></div></div>
     </article>)}</div>
   </section>;

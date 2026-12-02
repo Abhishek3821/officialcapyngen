@@ -23,7 +23,7 @@ export default function ECommerceSolutionsPage() {
       <MedicalImpact />
       <EcommerceFaq />
     </main>
-    <CleaningCta />
+    <CleaningCta showPhoto={false} />
     <Footer />
   </>;
 }

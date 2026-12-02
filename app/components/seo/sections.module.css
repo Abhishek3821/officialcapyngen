@@ -300,3 +300,5 @@
   .communityCopy h2 { font-size: 37px; }
   .communityCopy > p:not(:first-child) { font-size: 12px; }
 }
+
+.travelGrid{background:url("/seo/5.png") center/contain no-repeat}.travelCardOne,.travelCardTwo,.travelCardThree{background:transparent}

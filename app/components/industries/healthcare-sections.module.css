@@ -21,3 +21,11 @@
 .faqList p{padding:0 23px 21px;margin:0}
 .faqList summary:focus-visible{outline:2px solid var(--health-accent);outline-offset:3px}
 @media(max-width:700px){.faq{padding:50px 20px 60px}.faqList summary{padding:16px 17px;font-size:14px}.faqList p{padding:0 17px 17px;font-size:13px}}
+
+.worldMap{background:url("/Healthcare%20care/11.png") center/contain no-repeat}.worldMap>svg{visibility:hidden}
+
+/* Remove the fixed page cap while retaining responsive card layouts. */
+.root { width: 100%; max-width: none; min-width: 0; }
+.tours, .explore, .club, .memberships, .faq { width: 100%; max-width: none; margin-inline: 0; padding-inline: var(--health-gutter); }
+.faqList { width: 100%; max-width: none; margin-inline: 0; }
+.exploreBody > *, .clubTop > *, .clubBottom > * { min-width: 0; }

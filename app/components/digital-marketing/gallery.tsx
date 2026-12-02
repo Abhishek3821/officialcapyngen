@@ -5,16 +5,16 @@ import { useEffect, useRef, useState, type PointerEvent } from "react";
 import styles from "./hero.module.css";
 
 const images = [
-  { src: "/images/web-development/chair.webp", alt: "Contemporary furniture design", treatment: "" },
-  { src: "/images/project-showcase/infinity-green.webp", alt: "Modern architectural interior", treatment: "" },
-  { src: "/images/adventure/open-road.webp", alt: "An open-road travel scene", treatment: "" },
-  { src: "/images/crm-infinity.webp", alt: "An iridescent sculptural ribbon on pink", treatment: "ribbon" },
-  { src: "/images/destinations/merzouga.webp", alt: "Warm desert dunes", treatment: "desert" },
-  { src: "/images/agenda/photo-1486406146926-c627a92ad1ab.jpg", alt: "City skyscrapers", treatment: "city" },
-  { src: "/images/app-development/resort-pool.webp", alt: "A tranquil tropical pool", treatment: "" },
-  { src: "/images/crm-infinity.webp", alt: "A chrome ribbon against bright pink", treatment: "pinkRibbon" },
-  { src: "/images/blockchain-development/botanical.webp", alt: "Botanical creative direction", treatment: "" },
-  { src: "/images/brands-shine/floral.webp", alt: "A colorful fashion editorial", treatment: "" },
+  { src: "/digital%20marketing/1.jpg", alt: "Digital marketing services", treatment: "" },
+  { src: "/digital%20marketing/2.jpg", alt: "Digital marketing services", treatment: "" },
+  { src: "/digital%20marketing/3.jpg", alt: "Digital marketing services", treatment: "" },
+  { src: "/digital%20marketing/4.jpg", alt: "Digital marketing services", treatment: "" },
+  { src: "/digital%20marketing/5.jpg", alt: "Digital marketing services", treatment: "" },
+  { src: "/digital%20marketing/6.jpg", alt: "Digital marketing services", treatment: "" },
+  { src: "/digital%20marketing/7.jpg", alt: "Digital marketing services", treatment: "" },
+  { src: "/digital%20marketing/8.jpg", alt: "Digital marketing services", treatment: "" },
+  { src: "/digital%20marketing/9.jpg", alt: "Digital marketing services", treatment: "" },
+  { src: "/digital%20marketing/10.jpg", alt: "Digital marketing services", treatment: "" },
 ];
 
 export default function MarketingGallery() {
@@ -77,7 +77,7 @@ export default function MarketingGallery() {
     <p id="marketing-gallery-help" className={styles.srOnly}>Scroll over the cards, drag horizontally, swipe, or use the left and right arrow keys to browse.</p>
     {images.map((item, index) => {
       const slot = (index - offset + images.length) % images.length;
-      return <div key={item.alt} className={`${styles.card} ${styles[`card${slot + 1}`]} ${item.treatment ? styles[item.treatment] : ""}`}><Image src={item.src} alt={item.alt} fill draggable={false} loading="eager" sizes="(max-width: 600px) 23vw, (max-width: 1000px) 16vw, 200px" className={styles.cardImage} /></div>;
+      return <div key={item.src} className={`${styles.card} ${styles[`card${slot + 1}`]} ${item.treatment ? styles[item.treatment] : ""}`}><Image unoptimized src={item.src} alt={item.alt} fill draggable={false} loading="eager" sizes="(max-width: 600px) 23vw, (max-width: 1000px) 16vw, 200px" className={styles.cardImage} /></div>;
     })}
     <div className={styles.galleryControls}><button type="button" onClick={() => move(-1)} aria-label="Previous gallery image">←</button><span aria-live="polite" aria-atomic="true">{String(offset + 1).padStart(2, "0")} <span aria-hidden="true">/</span> <span className={styles.srOnly}>of</span> {images.length}</span><button type="button" onClick={() => move(1)} aria-label="Next gallery image">→</button></div>
   </div>;

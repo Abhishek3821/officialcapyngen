@@ -17,7 +17,7 @@
 .project { flex: 0 0 var(--project-width); }
 .project[data-staggered="true"] { padding-top: 32px; }
 .imageButton { display: block; position: relative; width: 100%; aspect-ratio: .82; overflow: hidden; border-radius: 19px; text-align: left; background: #dddeda; }
-.image, .dialogImage { background-image: url('/images/banking/creative-interiors.png'); background-size: 300% 100%; background-repeat: no-repeat; }
+.image, .dialogImage { background-image: none; background-size: 300% 100%; background-repeat: no-repeat; }
 .image { position: absolute; inset: 0; transition: transform .5s; }
 .imageButton:hover .image { transform: scale(1.035); }
 .badges { position: absolute; top: 20px; left: 18px; right: 12px; display: flex; flex-wrap: wrap; gap: 7px; }

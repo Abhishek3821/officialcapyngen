@@ -26,5 +26,5 @@ const cta: CtaContent = {
 };
 
 export default function ConsultingPage() {
-  return <><Navbar /><main id="main-content" tabIndex={-1} className="min-w-0 outline-none"><ConsultingHero /><ConsultingSections /></main><CleaningCta content={cta} /><Footer /></>;
+  return <><Navbar /><main id="main-content" tabIndex={-1} className="min-w-0 outline-none"><ConsultingHero /><ConsultingSections /></main><CleaningCta showPhoto={false} content={cta} /><Footer /></>;
 }

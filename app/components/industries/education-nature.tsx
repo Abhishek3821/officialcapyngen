@@ -13,19 +13,19 @@ const pairs=[
 ];
 
 export default function EducationNature(){return <section className={s.section} aria-labelledby="education-nature-title">
-  <div className={s.banner}><Image src="/images/industries/education-river.png" alt="Benefits of choosing Capyngen" fill sizes="100vw" className={s.bannerImage}/><div className={s.bannerShade}/><h2 id="education-nature-title">Benefits of <br/>Choosing Capyngen</h2></div>
+  <div className={s.banner}><Image unoptimized src="/Education/9.png" alt="Benefits of choosing Capyngen" fill sizes="100vw" className={s.bannerImage}/><div className={s.bannerShade}/><h2 id="education-nature-title">Benefits of <br/>Choosing Capyngen</h2></div>
   <div className={s.topGrid}>
     <article className={s.poetic}><h3>An additional layer <br/>of excellence.</h3><p>With Capyngen, you integrate an additional layer of excellence into your academic institution through resilient digital infrastructure:</p></article>
     <div className={s.principles} aria-label="Benefits"><p><strong>Improved</strong><span>and interactive <br/>learning.</span></p><p><strong>On-hand</strong><span>information and intelligence <br/>to make decisions.</span></p></div>
     <article className={s.minimal}><NaturePattern className={s.topPattern}/><h3>Better <br/>administration.</h3><p>Better administration and decreased paperwork.</p></article>
   </div>
   <div className={s.bottomGrid}>
-    <article className={s.pine}><Image src="/images/industries/education-pine.png" alt="Secure, scalable and cloud-based IT infrastructure" fill sizes="(max-width:640px) 100vw, 33vw" className={s.pineImage}/><div className={s.pineShade}/><h3>Secure, scalable <br/>and cloud-based.</h3></article>
+    <article className={s.pine}><Image unoptimized src="/Education/10.png" alt="Secure, scalable and cloud-based IT infrastructure" fill sizes="(max-width:640px) 100vw, 33vw" className={s.pineImage}/><div className={s.pineShade}/><h3>Secure, scalable <br/>and cloud-based.</h3></article>
     <article className={s.guardians}><NaturePattern className={s.lowerPattern}/><h3>Higher-level <br/>security.</h3><p>The security measures for sensitive data are at a higher level.</p></article>
     <article className={s.perspective}><NaturePattern className={s.sidePattern}/><h3>Ease of <br/>integration.</h3><p>{integrationText}</p></article>
   </div>
   <article className={s.botanical} aria-labelledby="education-botanical-title">
-    <div className={s.botanicalVisual}><header><NaturePattern className={s.berryHeaderPattern}/><h3 id="education-botanical-title">Common Challenges <br/>and Solutions</h3></header><div className={s.berryPhoto}><Image src="/images/industries/education-blueberries.png" alt="Common challenges and solutions" fill sizes="(max-width:760px) 100vw, 45vw" className={s.berryImage}/></div></div>
+    <div className={s.botanicalVisual}><header><NaturePattern className={s.berryHeaderPattern}/><h3 id="education-botanical-title">Common Challenges <br/>and Solutions</h3></header><div className={s.berryPhoto}><Image unoptimized src="/Education/11.png" alt="Common challenges and solutions" fill sizes="(max-width:760px) 100vw, 45vw" className={s.berryImage}/></div></div>
     <div className={s.botanicalCopy}><NaturePattern className={s.berryTopPattern}/><NaturePattern className={s.berryBottomPattern}/><dl><div><dt>Overview</dt><dd>Even the strongest education programs encounter hurdles. Here are a few common pitfalls and solutions:</dd></div>{pairs.map((item,i)=><div key={item.challenge}><dt>0{i+1}</dt><dd><strong>Challenge:</strong> {item.challenge}<br/><strong>Solution:</strong> {item.solution}</dd></div>)}</dl></div>
   </article>
 </section>;}

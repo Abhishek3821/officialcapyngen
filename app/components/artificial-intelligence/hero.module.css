@@ -62,3 +62,7 @@
   .features p { max-width: 310px; font-size: 11px; }
 }
 @media (prefers-reduced-motion: reduce) { .cta { transition: none; } }
+
+.gallery{background:url("/AI/1.png") center/contain no-repeat}.gallery .portrait{visibility:hidden}
+
+.gallery{display:block;width:min(1800px,100%);background:none}

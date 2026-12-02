@@ -21,7 +21,7 @@ export default function BankingHero() {
         </div>
       </div>
       <div className={styles.visual}>
-        <Image src="/images/banking/living-room.png" alt="Banking software development services" fill preload sizes="(max-width: 760px) 100vw, 69vw" className={styles.photo} />
+        <Image unoptimized src="/Banking/1.png" alt="Banking software development services" fill preload sizes="(max-width: 760px) 100vw, 69vw" className={styles.photo} />
         <div className={styles.imageNote}><span className={styles.dot} /> Less like infrastructure.<br /><span>More like an advantage.</span></div>
         <div className={styles.imageBottom}>
           <p>Intuitive to customers.<br />Dependable to operations.</p>

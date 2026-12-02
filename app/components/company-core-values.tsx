@@ -17,7 +17,7 @@ export default function CompanyCoreValues() {
           </h2>
           <div className="relative mt-8 pb-14 sm:mt-10 sm:pb-16">
             <div className="relative h-[300px] overflow-hidden rounded-[24px] bg-[#dce8ed] sm:h-[430px] lg:h-[min(51vh,500px)] lg:min-h-[340px]">
-              <Image src="/images/company-overview-meeting.webp" alt="Capyngen team discussing new ideas and technologies" fill sizes="(max-width: 1023px) 100vw, 50vw" className="object-cover object-[center_46%]" />
+              <Image unoptimized src="/ABOUT%20US/3.png" alt="About Capyngen" fill sizes="(max-width: 1023px) 100vw, 60vw" className="object-contain object-center" />
             </div>
             <div className="absolute right-4 bottom-0 left-4 grid grid-cols-2 gap-3 sm:right-8 sm:left-8 sm:gap-5">
               <article className="min-h-[112px] rounded-[18px] bg-[#202a30] px-4 py-4 text-white shadow-[0_14px_30px_#14242d26] sm:min-h-[130px] sm:px-6 sm:py-5">

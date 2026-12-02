@@ -350,3 +350,5 @@
   .burgerPhoto, .ingredientsPhoto { border-radius: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { .container * { transition: none !important; } }
+
+.solarPhotos{background:url("/SMM/13.png") center/contain no-repeat}.solarPhotos .photo{background:transparent}

@@ -10,5 +10,5 @@ export const metadata: Metadata = {
 };
 
 export default function DataAnalyticsPage() {
-  return <><Navbar /><main id="main-content" tabIndex={-1} className="w-full min-w-0 overflow-x-clip outline-none"><DataAnalyticsSections /></main><CleaningCta /><Footer /></>;
+  return <><Navbar /><main id="main-content" tabIndex={-1} className="w-full min-w-0 overflow-x-clip outline-none"><DataAnalyticsSections /></main><CleaningCta showPhoto={false} /><Footer /></>;
 }

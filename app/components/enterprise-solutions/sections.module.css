@@ -339,3 +339,9 @@
   .faqList p { padding: 0 17px 17px; font-size: 11px; }
 }
 .galleryHeader > a { white-space: nowrap; }
+
+.cultureGrid{background:url("/ENTERPRISE%20SOLUTIONS/10.png") center/contain no-repeat}.cultureGrid img{visibility:hidden}.galleryCard{background:transparent}
+
+.phones{position:relative;display:block;background:none}
+
+.phones{aspect-ratio:835/528;min-height:240px}

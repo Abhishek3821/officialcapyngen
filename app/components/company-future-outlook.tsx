@@ -17,7 +17,7 @@ export default function CompanyFutureOutlook() {
           </div>
 
           <div className="relative h-[300px] overflow-hidden rounded-[20px] bg-[#d9e4e9] shadow-[0_24px_60px_#0005] sm:h-[390px] lg:h-[min(55vh,500px)] lg:min-h-[350px]">
-            <Image src="/images/company-future-outlook.webp" alt="Capyngen team building technology for the future" fill sizes="(max-width: 1023px) 100vw, 56vw" className="object-cover object-center" />
+            <Image unoptimized src="/ABOUT%20US/7.png" alt="About Capyngen" fill sizes="(max-width: 1023px) 100vw, 60vw" className="object-contain object-center" />
             <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#101a22a8] to-transparent" aria-hidden="true" />
             <span className="absolute bottom-5 left-6 text-[11px] font-semibold tracking-[.15em] text-white uppercase">An ongoing journey of development</span>
           </div>
