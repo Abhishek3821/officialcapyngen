@@ -1,32 +1,6 @@
 import Image from "next/image";
 import styles from "./sections.module.css";
 
-export default function PodcastPhoto({
-  index,
-  className = "",
-  alt,
-  sizes = "(max-width: 600px) 100vw, 35vw",
-}: {
-  index?: number;
-  className?: string;
-  alt: string;
-  sizes?: string;
-}) {
-  return (
-    <div className={`${styles.photo} ${className}`}>
-      <div
-        className={styles.cropFrame}
-        style={index === undefined ? undefined : { width: "300%", left: `${index * -100}%` }}
-      >
-        <Image
-          src="/images/website-design/podcast-studio.webp"
-          alt={alt}
-          fill
-          sizes={sizes}
-          className={styles.image}
-          style={index === undefined ? undefined : { objectPosition: "center 38%" }}
-        />
-      </div>
-    </div>
-  );
+export default function PodcastPhoto({ index = 0, src, className = "", alt, sizes = "(max-width: 600px) 100vw, 35vw" }: { index?: number; src?: string; className?: string; alt: string; sizes?: string }) {
+  return <div className={`${styles.photo} ${className}`}><Image src={src ?? ["/Website%20Design/5.jpg", "/Website%20Design/6.jpg", "/Website%20Design/7.jpg"][index]} alt={alt} fill unoptimized sizes={sizes} className={styles.image} style={{ objectFit: src && Number(src.split("/").pop()?.split(".")[0]) >= 11 ? "contain" : "cover", backgroundColor: "#fff" }} /></div>;
 }

@@ -24,8 +24,8 @@ function Arrow({ diagonal = false }: { diagonal?: boolean }) {
 }
 
 function Photo({ name, alt, className = "", sizes = "(max-width: 767px) 100vw, 40vw" }: { name: string; alt: string; className?: string; sizes?: string }) {
-  const src = name === "strategy" ? "/images/contact-hero-portrait.webp" : `/images/ui-ux-design/${name}.jpg`;
-  return <div className={`${styles.photo} ${className}`}><Image src={src} alt={alt} fill sizes={sizes} className={styles.image} /></div>;
+  const src = `/ux%20design/${({ campus: 2, classroom: 3, sports: 4, strategy: 5, inset: 6, research: 7, designer: 8 } as Record<string, number>)[name]}.jpg`;
+  return <div className={`${styles.photo} ${className}`}><Image unoptimized src={src} alt={alt} fill sizes={sizes} className={styles.image} style={{ objectFit: ["campus", "classroom", "sports", "strategy", "inset"].includes(name) ? "contain" : "cover", backgroundColor: "#fff" }} /></div>;
 }
 
 const techStats: { value: string; label: string; icon: IconName }[] = [
@@ -53,9 +53,9 @@ const purpose: { title: string; text: string; icon: IconName; theme: string }[] 
 const offerings = ["Custom UI/UX Design Services", "Mobile & Web App UI Design", "User-Centered Design Solutions", "Usability Testing & Research", "Wireframing & Prototyping", "UI/UX Consulting & Strategy"];
 
 const team = [
-  { title: "UI/UX Designers", text: "We have a complete team of UI & UX designers who are visually talented to produce engaging & intuitive designs. Besides, we have professional illustrators, animators & other creative minds in our studio.", image: "research", alt: "Team collaborating on a digital project", tag: "UI/UX", color: "purple" },
-  { title: "Brand Designers", text: "The personaL of different & businesses can't be fawazed, but our brand specialists and inventive directors make design tales an instant. Our real-time specialists acquire a number of design structures and aids to cater to every consumer's needs.", image: "designer", alt: "Portrait of a creative professional", tag: "Brand", color: "purple" },
-  { title: "Product Designers", text: "You need industry experts to create digital products that should perform well in the marketplace. And we've got such industry specialists who specialise in delivering design services to a wide range of industries.", image: "office", alt: "Modern light-filled office interior", tag: "Product", color: "green" },
+  { title: "UI/UX Designers", text: "We have a complete team of UI & UX designers who are visually talented to produce engaging & intuitive designs. Besides, we have professional illustrators, animators & other creative minds in our studio.", image: "research", alt: "UI/UX designer workspace", tag: "UI/UX", color: "purple" },
+  { title: "Brand Designers", text: "The personaL of different & businesses can't be fawazed, but our brand specialists and inventive directors make design tales an instant. Our real-time specialists acquire a number of design structures and aids to cater to every consumer's needs.", image: "designer", alt: "Brand design workstation", tag: "Brand", color: "purple" },
+  { title: "Product Designers", text: "You need industry experts to create digital products that should perform well in the marketplace. And we've got such industry specialists who specialise in delivering design services to a wide range of industries.", image: "office", alt: "Product design tools and colour palette", tag: "Product", color: "green" },
 ];
 
 const reasons = [
@@ -91,14 +91,14 @@ export default function UiUxSections() {
             <p>Our designers and developers use the most current design and development tools to deliver groundbreaking solutions to high-performance interfaces.</p>
             <a href="#academics" className={styles.goldButton}>Why Invest in UI/UX Design Services? <Arrow /></a>
           </div>
-          <Photo name="campus" alt="Campus surrounded by trees and open green space" className={styles.campus} />
+          <Photo name="campus" alt="UI/UX interface design and creative tools" className={styles.campus} />
           <div className={styles.schoolHighlights}>
             <div className={styles.schoolHighlight}>
-              <Photo name="classroom" alt="People learning together in a bright room" />
+              <Photo name="classroom" alt="UI/UX interface design and creative tools" />
               <div><h3>Tools</h3><p>Adobe XD · Sketch<br />· Figma</p></div>
             </div>
             <div className={styles.schoolHighlight}>
-              <Photo name="sports" alt="Green football field" />
+              <Photo name="sports" alt="UI/UX interface design and creative tools" />
               <div><h3>Frameworks</h3><p>React · Vue.js · Angular<br />· Bootstrap</p></div>
             </div>
           </div>
@@ -134,9 +134,9 @@ export default function UiUxSections() {
         <div className={styles.strategyGrid}>
           <div className={styles.strategyCopy}><h2 id="strategy-heading">UI/UX Design<br />Services We Offer</h2><h3>A well-known UI/UX design company</h3><p>As a well-known UI/UX design company, Capyngen specialises in creating visually attractive and high-performing web and mobile user interfaces that enable users to interact effectively and boost conversions.</p><ul className="mt-4 space-y-2 text-[14px] leading-[1.5] text-[#333835]">{offerings.map(item => <li key={item} className="flex gap-2"><span aria-hidden="true" className="text-[#7c61ef]">↗</span>{item}</li>)}</ul><a href="#growth" className={styles.caseLink}><Arrow diagonal /> UX Team That Thinks, Innovates, &amp; Creates</a></div>
           <div className={styles.strategyVisual}>
-            <Photo name="strategy" alt="Woman using her phone" className={styles.strategyPortrait} />
+            <Photo name="strategy" alt="UI/UX interface design and creative tools" className={styles.strategyPortrait} />
             <div className={styles.metric}><strong>UI/UX</strong><p>Visually attractive and high-performing web and mobile user interfaces</p><span>Boost conversions</span></div>
-            <div className={styles.portraitInset}><Photo name="strategy" alt="" /><span aria-hidden="true">↗</span></div>
+            <div className={styles.portraitInset}><Photo name="inset" alt="" /><span aria-hidden="true">↗</span></div>
           </div>
         </div>
       </div>
@@ -148,7 +148,7 @@ export default function UiUxSections() {
         <div className={styles.growthGrid}>
           <div className={styles.growthIntro}><h2 id="growth-heading">UX Team That Thinks, Innovates, &amp; Creates</h2><p>Our creative Team is composed of a lot of talented people from around the world, handpicked from unique demographics. Our every single design resources are qualified SM person who know the need for the client and offers high quality of design standards.</p><a href="#implementation" aria-label="Why Choose Capyngen for UI/UX Design" className={styles.largeArrow}><Arrow diagonal /></a></div>
           <div className={styles.growthCards}>{team.map((item, i) => <article className={styles.growthCard} key={item.title}>
-            {item.image === "office" ? <div className={styles.photo}><Image src="/images/company-about-office-v2.webp" alt={item.alt} fill sizes="(max-width: 600px) 100vw, 25vw" className={styles.image} /></div> : <Photo name={item.image} alt={item.alt} sizes="(max-width: 600px) 100vw, 25vw" />}
+            {item.image === "office" ? <div className={styles.photo}><Image unoptimized src="/ux%20design/9.jpg" alt={item.alt} fill sizes="(max-width: 600px) 100vw, 25vw" className={styles.image} /></div> : <Photo name={item.image} alt={item.alt} sizes="(max-width: 600px) 100vw, 25vw" />}
             <span className={styles.cardNumber}>{i + 1}</span><div className={styles.growthCardCopy}><h3>{item.title}</h3><p>{item.text}</p><a href={`#implementation-${i + 1}`} className={`${styles.cardTag} ${item.color === "green" ? styles.greenTag : ""}`}>{item.tag}<span aria-hidden="true">↘</span></a></div>
           </article>)}</div>
         </div>

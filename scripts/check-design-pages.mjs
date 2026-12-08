@@ -57,12 +57,12 @@ for (const image of [
   "/images/cms-design/coast.jpg",
   "/images/cms-design/food.jpg",
   "/images/cms-design/wellness.jpg",
-  "/images/ui-ux-design/campus.jpg",
-  "/images/ui-ux-design/classroom.jpg",
-  "/images/website-design/editorial-desk.webp",
-  "/images/website-design/how-we-work.webp",
-  "/images/website-design/podcast-studio.webp",
-  "/images/website-design/studio-microphone.webp",
+  "/ux%20design/2.jpg",
+  "/ux%20design/3.jpg",
+  "/Website%20Design/1.jpg",
+  "/Website%20Design/4.jpg",
+  "/Website%20Design/5.jpg",
+  "/Website%20Design/8.jpg",
 ]) {
   const response = await request(image);
   assert(response.headers.get("content-type")?.startsWith("image/"), `${image} must be an image`);

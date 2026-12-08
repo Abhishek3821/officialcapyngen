@@ -5,19 +5,19 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 
 const projects = [
   {
-    id: "futureco", title: ["Capyngen", "CRM Platform"],
+    image: "/home/42.jpg", id: "futureco", title: ["Capyngen", "CRM Platform"],
     description: "An innovative CRM platform created with a focus on scalable architecture and intelligent automation for Top IT Companies clients.",
-    alt: "A sculptural white staircase inside a light-filled contemporary building",
+    alt: "Business analytics and digital platform",
   },
   {
-    id: "infinity-green", title: ["Capyngen", "AI Analytics"],
+    image: "/home/43.jpg", id: "infinity-green", title: ["Capyngen", "AI Analytics"],
     description: "A unique analytics engine powered by machine learning, combining real-time insights with predictive modelling.",
-    alt: "A warm restaurant interior with tall windows, greenery and natural materials",
+    alt: "Business analytics and digital platform",
   },
   {
-    id: "renewasphere", title: ["Capyngen", "WebTrader"],
+    image: "/home/44.jpg", id: "renewasphere", title: ["Capyngen", "WebTrader"],
     description: "A high-performance web platform built for Top software companies standards, with real-time data and secure execution.",
-    alt: "A contemporary home surrounded by greenery and broad glass windows",
+    alt: "Business analytics and digital platform",
   },
 ];
 
@@ -105,7 +105,7 @@ export default function ProjectShowcase() {
           const featured = slot === 0;
           return (
             <article key={project.id} id={`showcase-${project.id}`} ref={(element) => { if (element) cards.current.set(projectIndex, element); else cards.current.delete(projectIndex); }} aria-label={`${project.title.join(" ")}${featured ? ", featured product" : ""}`} className={`group relative isolate flex min-h-[400px] min-w-0 flex-col justify-between overflow-hidden rounded-[28px] bg-[#6a7469] p-4 lg:min-h-0 lg:rounded-[32px] lg:p-5 ${featured ? "sm:col-span-2 sm:min-h-[460px] lg:col-span-1" : ""}`}>
-              <Image src={`/images/project-showcase/${project.id}.webp`} alt={project.alt} width={1400} height={1800} sizes={featured ? "(max-width: 1023px) 100vw, 50vw" : "(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 25vw"} className={`absolute inset-0 -z-20 h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.035] motion-reduce:transform-none motion-reduce:transition-none ${project.id === "futureco" ? "grayscale" : ""}`} />
+              <Image unoptimized src={project.image} alt={project.alt} width={1400} height={1800} sizes={featured ? "(max-width: 1023px) 100vw, 50vw" : "(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 25vw"} className={`absolute inset-0 -z-20 h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.035] motion-reduce:transform-none motion-reduce:transition-none `} />
               <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-linear-to-t from-[#0d1c13]/90 via-[#0d1c13]/10 to-transparent" />
 
               {featured ? <div className="relative z-10"><Metadata type={project.title.join(" ")} /></div> : <>

@@ -7,66 +7,52 @@ const industries = [
   {
     "label": "Banking & Capital Markets",
     "description": "From compliance and risk to lending and trading operations, financial institutions face mounting pressure to do more with less. Capyngen brings together data, design, and technology to help banks and capital markets firms simplify operations, sharpen decisions, and accelerate growth. We build secure, scalable platforms that meet regulatory standards — work that positions us among the Top IT Companies for financial services delivery.",
-    "image": "/images/agenda/photo-1486406146926-c627a92ad1ab.jpg",
-    "alt": "Glass towers rising above a financial district"
+    "image": "/home/26.jpg",
+    "alt": "Industry technology and business solutions"
   },
   {
     "label": "Retail & E-Commerce",
     "description": "Retail brands need platforms that handle high traffic, secure payments, and inventory in real time. We build e-commerce systems with mobile-first design, seamless checkout, and integrations that keep operations running smoothly. Our retail work reflects the standards of a leading IT company in India — fast, reliable, and built to scale with seasonal demand.",
-    "image": "/images/web-development/product.webp",
-    "alt": "A thoughtfully styled consumer product"
+    "image": "/home/27.jpg",
+    "alt": "Industry technology and business solutions"
   },
   {
     "label": "Fintech",
     "description": "Fintech companies operate under tight security and compliance requirements while racing to launch new products. Capyngen builds biometric-enabled mobile apps, payment systems, and account management platforms that meet these demands. Our fintech delivery is backed by the engineering depth of a Top IT Company Software team.",
-    "image": "",
-    "alt": ""
+    "image": "/home/28.jpg",
+    "alt": "Industry technology and business solutions"
   },
   {
     "label": "Healthcare",
     "description": "Hospitals, clinics, and health-tech providers need systems that protect patient data while improving care delivery. We build patient portals, appointment booking systems, records management platforms, and secure communication tools. Healthcare clients trust us as a Best IT Services Provider because we design with privacy and compliance from day one.",
-    "image": "/images/inside-stories/water.webp",
-    "alt": "A scientist working with a microscope in a laboratory"
+    "image": "/home/29.jpg",
+    "alt": "Industry technology and business solutions"
   },
   {
     "label": "Logistics & Supply Chain",
     "description": "Logistics businesses run on real-time visibility — shipments, routes, inventory, and delivery windows. Capyngen builds analytics dashboards, tracking systems, and route optimisation tools that cut reporting time and improve accuracy. Our logistics solutions are part of the complete Top IT Services and solutions we deliver across India.",
-    "image": "/images/project-showcase/renewasphere.webp",
-    "alt": "Green architecture integrating nature and modern infrastructure"
+    "image": "/home/30.jpg",
+    "alt": "Industry technology and business solutions"
   },
   {
     "label": "Manufacturing",
     "description": "Manufacturers need systems that connect production, inventory, finance, and quality control in one place. We build enterprise-grade ERP platforms, automation tools, and reporting systems that reduce manual work and improve visibility. Manufacturing clients choose Capyngen as one of the Best IT Services companies for enterprise delivery.",
-    "image": "/images/agenda/photo-1497366754035-f200968a6e72.jpg",
-    "alt": "A bright contemporary workplace"
+    "image": "/home/31.jpg",
+    "alt": "Industry technology and business solutions"
   },
   {
     "label": "Education",
     "description": "Schools, colleges, and edtech platforms need scalable learning systems that handle video delivery, assessments, and progress tracking. We build learning management systems, student portals, and content platforms designed for reliability at scale. Education clients work with us as a Top IT company in India partner for long-term platform growth.",
-    "image": "/images/moments/photographer.jpg",
-    "alt": "A photographer creating visual content outdoors"
+    "image": "/home/32.jpg",
+    "alt": "Industry technology and business solutions"
   },
   {
     "label": "Enterprise & Cybersecurity",
     "description": "Large organisations face growing security threats and compliance demands. Capyngen builds security assessment platforms with automated reporting, risk scoring, and compliance tracking. Enterprise clients rely on us for the kind of engineering rigor found at Top software companies.",
-    "image": "",
-    "alt": ""
+    "image": "/home/33.jpg",
+    "alt": "Industry technology and business solutions"
   }
 ];
-
-function TechnologyArtwork() {
-  return (
-    <svg aria-hidden="true" viewBox="0 0 320 600" preserveAspectRatio="xMidYMid slice" className="h-full w-full">
-      <defs>
-        <linearGradient id="industry-orange" x2="1" y2="1"><stop stopColor="#ff7300" /><stop offset="1" stopColor="#e74200" /></linearGradient>
-        <linearGradient id="industry-prism" x2="1" y2=".7"><stop stopColor="#ffb759" stopOpacity=".2" /><stop offset=".43" stopColor="#ffdcac" stopOpacity=".8" /><stop offset=".52" stopColor="white" /><stop offset=".63" stopColor="#a5dce6" stopOpacity=".7" /><stop offset="1" stopColor="#ff7700" stopOpacity=".1" /></linearGradient>
-      </defs>
-      <path fill="url(#industry-orange)" d="M0 0h320v600H0z" />
-      {[0, 1, 2, 3, 4, 5, 6].map((i) => <path key={i} d={`M${-100 + i * 55} -70 L${90 + i * 37} 220 L${5 + i * 52} 650 L${-40 + i * 52} 330 Z`} fill="url(#industry-prism)" stroke="#ffe9ce" strokeOpacity=".3" />)}
-      <path d="M60 50 285 480 112 298 175 555Z" fill="url(#industry-prism)" opacity=".85" />
-    </svg>
-  );
-}
 
 function OrangeArrow({ large = false }: { large?: boolean }) {
   return <svg aria-hidden="true" viewBox="0 0 16 48" className={large ? "h-12 w-4" : "h-5 w-2"}><path d="M0 0 16 24 0 48Z" fill="currentColor" /></svg>;
@@ -108,17 +94,8 @@ export default function IndustriesWeServe() {
             <p className="mt-4 max-w-[540px] text-[16px] leading-[1.42]">{industry.description}</p>
             <a href="/contact-us" className="mt-7 inline-flex items-center gap-1 text-[13px] font-bold tracking-[.045em] text-[#ff5000] hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00516b] lg:mt-auto lg:pt-8">CONTACT US <OrangeArrow /></a>
           </div>
-          <a href="/contact-us" aria-label={`${industry.label} — contact Capyngen`} className="group grid min-h-[360px] grid-cols-2 overflow-hidden rounded-[18px] bg-[#374e6b] text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00516b] sm:min-h-[440px] lg:min-h-[550px]">
-            <div className="flex min-w-0 flex-col items-start px-5 py-6 sm:px-7">
-              <span className="text-sm font-bold">Industries Capyngen Serves</span>
-              <div className="mt-auto pt-20">
-                <p className="text-[clamp(23px,2vw,32px)] leading-[1.14] font-normal tracking-[-.035em]">{industry.label}</p>
-                <span className="mt-5 block text-[#ff5700] transition-transform duration-300 group-hover:translate-x-1 motion-reduce:transform-none"><OrangeArrow large /></span>
-              </div>
-            </div>
-            <div className="relative min-h-full overflow-hidden bg-[#07618a]">
-              {industry.image ? <Image key={industry.image} src={industry.image} alt={industry.alt} fill sizes="(max-width: 1023px) 50vw, 21vw" className="object-cover transition-transform duration-700 group-hover:scale-105 motion-reduce:transform-none" /> : <TechnologyArtwork />}
-            </div>
+          <a href="/contact-us" aria-label={`${industry.label} - contact Capyngen`} className="group relative block min-h-[360px] overflow-hidden rounded-[18px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00516b] sm:min-h-[440px] lg:min-h-[550px]">
+            <Image unoptimized key={industry.image} src={industry.image} alt={industry.alt} style={{ objectPosition: active === 0 ? "85% center" : "center" }} fill sizes="(max-width: 1023px) 100vw, 42vw" className="object-cover transition-transform duration-700 group-hover:scale-105 motion-reduce:transform-none" />
           </a>
         </div>
       </div>

@@ -1,17 +1,10 @@
-const desertImages = {
-  dunes: "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1000&q=85",
-  landscape: "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?auto=format&fit=crop&w=1000&q=85",
-  adventure: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85",
-  sand: "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=85",
-};
-
 const tiles = [
-  { id: "top-dunes", path: "M25 8H429Q455 8 438 29L241 226Q228 240 214 225L13 29Q-3 8 25 8Z", image: desertImages.dunes, x: 0, y: 0, width: 455, height: 240 },
-  { id: "top-landscape", path: "M492 8H675Q701 8 683 30L489 225Q475 240 461 225L347 111Q333 97 348 82L411 19Q422 8 436 8Z", image: desertImages.landscape, x: 330, y: 0, width: 370, height: 240 },
-  { id: "center-dunes", path: "M370 134 478 242Q490 254 478 268L369 380Q356 394 342 380L232 268Q219 254 232 240L342 134Q356 120 370 134Z", image: desertImages.dunes, x: 220, y: 123, width: 273, height: 275 },
-  { id: "right-adventure", path: "M684 77Q697 63 697 86V432Q697 459 678 440L507 268Q493 254 507 240Z", image: desertImages.adventure, x: 490, y: 62, width: 210, height: 401 },
-  { id: "bottom-landscape", path: "M216 285 394 465Q415 487 385 487H208Q193 487 182 477L112 406Q98 392 112 378L190 285Q203 271 216 285Z", image: desertImages.sand, x: 100, y: 270, width: 320, height: 225 },
-  { id: "bottom-dunes", path: "M497 285 682 469Q701 487 675 487H444Q429 487 417 475L381 439Q367 425 381 411L469 285Q483 271 497 285Z", image: desertImages.landscape, x: 366, y: 270, width: 335, height: 225 },
+  { id: "top-dunes", path: "M25 8H429Q455 8 438 29L241 226Q228 240 214 225L13 29Q-3 8 25 8Z", image: "/home/4.jpg", x: 0, y: 0, width: 455, height: 240 },
+  { id: "top-landscape", path: "M492 8H675Q701 8 683 30L489 225Q475 240 461 225L347 111Q333 97 348 82L411 19Q422 8 436 8Z", image: "/home/8.jpg", x: 330, y: 0, width: 370, height: 240 },
+  { id: "center-dunes", path: "M370 134 478 242Q490 254 478 268L369 380Q356 394 342 380L232 268Q219 254 232 240L342 134Q356 120 370 134Z", image: "/home/9.jpg", x: 220, y: 123, width: 273, height: 275 },
+  { id: "right-adventure", path: "M684 77Q697 63 697 86V432Q697 459 678 440L507 268Q493 254 507 240Z", image: "/home/10.jpg", x: 490, y: 62, width: 210, height: 401 },
+  { id: "bottom-landscape", path: "M216 285 394 465Q415 487 385 487H208Q193 487 182 477L112 406Q98 392 112 378L190 285Q203 271 216 285Z", image: "/home/11.jpg", x: 100, y: 270, width: 320, height: 225 },
+  { id: "bottom-dunes", path: "M497 285 682 469Q701 487 675 487H444Q429 487 417 475L381 439Q367 425 381 411L469 285Q483 271 497 285Z", image: "/home/12.jpg", x: 366, y: 270, width: 335, height: 225 },
 ];
 
 const approach = [
@@ -24,7 +17,7 @@ const approach = [
 function DesertCollage() {
   return (
     <svg viewBox="0 0 705 495" role="img" aria-labelledby="mood-collage-title" className="block h-auto w-full">
-      <title id="mood-collage-title">Desert landscapes arranged in a geometric collage</title>
+      <title id="mood-collage-title">Technology, collaboration and business growth arranged in a geometric collage</title>
       <defs>
         {tiles.map((tile) => <clipPath key={tile.id} id={`mood-${tile.id}`}><path d={tile.path} /></clipPath>)}
       </defs>

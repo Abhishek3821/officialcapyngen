@@ -5,8 +5,8 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 const rides = [
-  { id: "open-road", label: "The open road", subtitle: "Follow your own rhythm", alt: "A cyclist riding a winding road through open mountain scenery at sunset", position: "68% center" },
-  { id: "off-grid", label: "Off the grid", subtitle: "Take the path less travelled", alt: "A fully packed adventure bicycle overlooking a golden sunset", position: "center center" },
+  { id: "open-road", label: "The open road", subtitle: "Follow your own rhythm", alt: "Connected technology and software development", position: "68% center" },
+  { id: "off-grid", label: "Off the grid", subtitle: "Take the path less travelled", alt: "Connected technology and software development", position: "center center" },
 ];
 
 function Arrow({ className = "size-4" }: { className?: string }) {
@@ -75,7 +75,7 @@ function AdventureCarousel() {
     <div ref={frame} id="adventure-ride-image" role="region" aria-label="Image slideshow" aria-roledescription="carousel" className="adventure-carousel relative aspect-[1.12] overflow-hidden rounded-[24px] bg-[#576050] shadow-[0_16px_40px_rgb(40_47_29_/_0.12)] md:aspect-[.98] lg:rounded-[30px]">
       <div className={`absolute inset-0 flex h-full w-full ease-[cubic-bezier(.22,.61,.36,1)] motion-reduce:transition-none ${animated ? "transition-transform duration-700" : "transition-none"}`} style={{ transform: `translate3d(-${slide * 100}%, 0, 0)` }}>
         {[...rides, rides[0]].map((item, index) => <div key={`${item.id}-${index}`} aria-hidden={slide !== index} className="h-full w-full shrink-0">
-          <Image src={`/images/adventure/${item.id}.webp`} alt={index === rides.length ? "" : item.alt} width={1400} height={933} loading="eager" unoptimized sizes="(max-width: 767px) 100vw, 50vw" className="h-full w-full object-cover" style={{ objectPosition: item.position }} />
+          <Image src={item.id === "open-road" ? "/home/13.jpg" : "/home/14.jpg"} alt={index === rides.length ? "" : item.alt} width={1400} height={933} loading="eager" unoptimized sizes="(max-width: 767px) 100vw, 50vw" className="h-full w-full object-cover" style={{ objectPosition: item.position }} />
         </div>)}
       </div>
       <button type="button" aria-label="Next image" aria-controls="adventure-ride-image" onClick={() => { next(); setCycle((value) => value + 1); }} className="absolute top-1/2 right-4 flex size-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/50 bg-[#122318]/30 text-white shadow-lg backdrop-blur-md transition-colors hover:bg-[#122318]/60 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ecd299] sm:right-6 sm:size-12"><Arrow className="size-5" /></button>

@@ -30,8 +30,8 @@ export default function Architecture() {
 
         <div className="relative min-h-[260px] overflow-hidden rounded-[24px] bg-[#75634f] sm:min-h-[300px] md:min-h-0 lg:rounded-[32px]">
           <Image
-            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85"
-            alt="A bright living room in a modern home with large windows and comfortable furniture"
+            src="/home/15.jpg"
+            alt="Software engineers developing digital solutions"
             fill
             unoptimized
             sizes="(max-width: 767px) 100vw, 42vw"

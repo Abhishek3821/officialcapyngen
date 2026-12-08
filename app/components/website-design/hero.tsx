@@ -20,14 +20,14 @@ export default function WebsiteDesignHero() {
         <h1 id="website-design-heading" className={styles.heading}><span>Best Website Design Company</span><span>That Understand Your Business.</span></h1>
         <div className={styles.grid}>
           <article className={styles.featured}>
-            <Image src="/images/website-design/editorial-desk.webp" alt="Sunlit editorial desk with a magazine, photography and a website displayed on a tablet" fill preload sizes="(max-width: 700px) 100vw, 35vw" className={styles.featuredImage} />
+            <Image unoptimized src="/Website%20Design/1.jpg" alt="Website design graphic 1" fill preload sizes="(max-width: 700px) 100vw, 35vw" className={styles.featuredImage} />
             <div className={styles.freshIdeas}>
               <div className={styles.freshHeader}><h2>#GURUGRAM</h2><a href="#website-services" className={styles.orangeArrow} aria-label="Our Website Design Services"><Arrow /></a></div>
               <p>Corporate Website Design<br />for Gurugram and<br />Whole India.</p>
             </div>
           </article>
           <article className={styles.banner}>
-            <Image src="/images/website-design/content-studio.webp" alt="A carefully designed website on a desktop monitor beside a mood board" fill preload sizes="(max-width: 700px) 100vw, 65vw" className={styles.bannerImage} />
+            <Image unoptimized src="/Website%20Design/2.jpg" alt="Website design graphic 2" fill preload sizes="(max-width: 700px) 100vw, 65vw" className={styles.bannerImage} />
             <div className={styles.contactNotch}><Link href="/contact-us" className={styles.contact}>CONTACT US <Mail /></Link></div>
             <h2 className={styles.bannerLabel}>#WEBSITE DESIGN THAT WORKS</h2>
           </article>
@@ -43,7 +43,7 @@ export default function WebsiteDesignHero() {
             </div>
           </details>
           <a href="#website-best" className={styles.quality} aria-label="Why Capyngen is the Best Website Design Company">
-            <Image src="/images/website-design/editorial-desk.webp" alt="Close-up of thoughtfully composed magazine pages" fill sizes="(max-width: 700px) 100vw, 22vw" className={styles.qualityImage} />
+            <Image unoptimized src="/Website%20Design/3.jpg" alt="Website design graphic 3" fill sizes="(max-width: 700px) 100vw, 22vw" className={styles.qualityImage} />
             <span className={styles.qualityLabel}>#QUALITY</span><span className={styles.plus} aria-hidden="true" />
           </a>
           <a href="#website-process" className={styles.content}>

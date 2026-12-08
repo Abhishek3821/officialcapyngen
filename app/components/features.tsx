@@ -68,8 +68,8 @@ export default function Features() {
 
           <div className="relative min-h-[360px] overflow-hidden rounded-[20px] bg-[#809888] sm:row-span-2 md:row-span-1 lg:rounded-[24px]">
             <Image
-              src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=1000"
-              alt="A smiling professional working at her laptop"
+              src="/home/07.png"
+              alt="Digital business solutions and AI technology"
               fill
               unoptimized
               sizes="(max-width: 639px) 100vw, (max-width: 767px) 50vw, 33vw"

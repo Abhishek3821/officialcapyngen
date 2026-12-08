@@ -9,7 +9,7 @@ const INTERVAL = 4500;
 const DURATION = 950;
 const count = destinations.length;
 const wrap = (index: number) => (index + count) % count;
-const imagePath = (index: number) => `/images/destinations/${destinations[index].id}.webp`;
+const imagePath = (index: number) => ["/home/01%20(1).png", "/home/02.png", "/home/03.png", "/home/04.png", "/home/05.png", "/home/06.png"][index];
 
 function Chevron({ previous = false }: { previous?: boolean }) {
   return <svg viewBox="0 0 24 24" fill="none" className={`size-5 ${previous ? "rotate-180" : ""}`} aria-hidden="true"><path d="m9 5 7 7-7 7" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" /></svg>;

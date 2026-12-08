@@ -1,18 +1,18 @@
 import Image from "next/image";
 
 const moments = [
-  { id: "friends", alt: "Friends enjoying a day outdoors", layout: "lg:col-start-1 lg:col-span-2 lg:row-start-1 lg:row-span-2" },
-  { id: "coffee", alt: "Friends sharing a conversation at a table", layout: "lg:col-start-3 lg:col-span-2 lg:row-start-1" },
-  { id: "celebration", alt: "Students gathering and celebrating together", layout: "lg:col-start-5 lg:col-span-2 lg:row-start-1" },
-  { id: "cafe", alt: "A welcoming neighbourhood cafe", layout: "lg:col-start-1 lg:col-span-2 lg:row-start-3" },
-  { id: "photographer", alt: "A photographer capturing a moment in autumn", layout: "col-span-2 row-span-2 lg:col-start-3 lg:col-span-3 lg:row-start-2 lg:row-span-2" },
-  { id: "mountains", alt: "Sunlight falling across mountain peaks", layout: "lg:col-start-7 lg:col-span-2 lg:row-start-1 lg:row-span-2" },
-  { id: "portrait", alt: "A portrait in natural light", layout: "lg:col-start-6 lg:row-start-2 lg:row-span-2" },
-  { id: "architecture", alt: "Colourful architecture on the coast", layout: "lg:col-start-1 lg:col-span-2 lg:row-start-4" },
-  { id: "travel", alt: "An open road waiting to be explored", layout: "lg:col-start-3 lg:row-start-4" },
-  { id: "group", alt: "Friends watching the sunset together", layout: "lg:col-start-7 lg:col-span-2 lg:row-start-3" },
-  { id: "stars", alt: "A colourful nebula in the night sky", layout: "lg:col-start-4 lg:col-span-2 lg:row-start-4" },
-  { id: "together", alt: "Flowers and details from a shared celebration", layout: "col-span-2 lg:col-start-6 lg:col-span-3 lg:row-start-4" },
+  { id: "friends", image: "/home/45.jpeg", alt: "Capyngen workplace and digital projects 45", layout: "lg:col-start-1 lg:col-span-2 lg:row-start-1 lg:row-span-2" },
+  { id: "coffee", image: "/home/46.jpeg", alt: "Capyngen workplace and digital projects 46", layout: "lg:col-start-3 lg:col-span-2 lg:row-start-1" },
+  { id: "celebration", image: "/home/47.jpeg", alt: "Capyngen workplace and digital projects 47", layout: "lg:col-start-5 lg:col-span-2 lg:row-start-1" },
+  { id: "cafe", image: "/home/48.jpg", alt: "Capyngen workplace and digital projects 48", layout: "lg:col-start-1 lg:col-span-2 lg:row-start-3" },
+  { id: "photographer", image: "/home/49%20.jpg", alt: "Capyngen workplace and digital projects 49", layout: "col-span-2 row-span-2 lg:col-start-3 lg:col-span-3 lg:row-start-2 lg:row-span-2" },
+  { id: "mountains", image: "/home/50.jpg", alt: "Capyngen workplace and digital projects 50", layout: "lg:col-start-7 lg:col-span-2 lg:row-start-1 lg:row-span-2" },
+  { id: "portrait", image: "/home/51.jpg", alt: "Capyngen workplace and digital projects 51", layout: "lg:col-start-6 lg:row-start-2 lg:row-span-2" },
+  { id: "architecture", image: "/home/52.jpg", alt: "Capyngen workplace and digital projects 52", layout: "lg:col-start-1 lg:col-span-2 lg:row-start-4" },
+  { id: "travel", image: "/home/53.jpg", alt: "Capyngen workplace and digital projects 53", layout: "lg:col-start-3 lg:row-start-4" },
+  { id: "group", image: "/home/54.jpg", alt: "Capyngen workplace and digital projects 54", layout: "lg:col-start-7 lg:col-span-2 lg:row-start-3" },
+  { id: "stars", image: "/home/55.jpg", alt: "Capyngen workplace and digital projects 55", layout: "lg:col-start-4 lg:col-span-2 lg:row-start-4" },
+  { id: "together", image: "/home/56.jpg", alt: "Capyngen workplace and digital projects 56", layout: "col-span-2 lg:col-start-6 lg:col-span-3 lg:row-start-4" },
 ];
 
 export default function PhotoCollage() {
@@ -30,8 +30,8 @@ export default function PhotoCollage() {
         <div className="grid auto-rows-[130px] grid-cols-2 gap-2.5 sm:auto-rows-[165px] sm:grid-cols-4 sm:gap-3 lg:auto-rows-[clamp(100px,10vw,145px)] lg:grid-cols-8 lg:gap-3.5">
           {moments.map((moment) => (
             <figure key={moment.id} className={`group relative m-0 min-h-0 overflow-hidden rounded-[14px] bg-[#dddcd3] shadow-[0_2px_6px_rgb(30_35_25_/_0.04)] sm:rounded-[18px] ${moment.layout}`}>
-              <Image
-                src={`/images/moments/${moment.id}.jpg`}
+              <Image unoptimized
+                src={moment.image}
                 alt={moment.alt}
                 width={900}
                 height={900}

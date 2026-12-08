@@ -4,12 +4,12 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
 const projects = [
-  { name: "E-Commerce Platform", location: "Retail solutions", photo: "photo-1449158743715-0a90ebb6d2d8" },
-  { name: "CRM System", location: "Enterprise client", photo: "photo-1600596542815-ffad4c1539a9" },
-  { name: "Mobile App", location: "Fintech startup", photo: "photo-1510798831971-661eb04b3739" },
-  { name: "Web Platform", location: "Healthcare provider", photo: "photo-1600607687939-ce8a6c25118c" },
-  { name: "AI Solution", location: "Logistics company", photo: "photo-1600047509807-ba8f99d2cdde" },
-  { name: "Custom Software", location: "Manufacturing firm", photo: "photo-1600566753086-00f18fb6b3ea" },
+  { name: "E-Commerce Platform", location: "Retail solutions", photo: "/home/17.jpg" },
+  { name: "CRM System", location: "Enterprise client", photo: "/home/18.jpg" },
+  { name: "Mobile App", location: "Fintech startup", photo: "/home/19.jpg" },
+  { name: "Web Platform", location: "Healthcare provider", photo: "/home/20.jpg" },
+  { name: "AI Solution", location: "Logistics company", photo: "/home/37.jpg" },
+  { name: "Custom Software", location: "Manufacturing firm", photo: "/home/21.jpg" },
 ];
 
 export default function Projects() {
@@ -92,7 +92,7 @@ export default function Projects() {
           {projects.map((project, index) => (
             <article key={project.name} aria-label={`${index + 1} of 6: ${project.name}`} className={showAll ? "min-w-0" : "w-[85%] shrink-0 snap-start sm:w-[calc((100%_-_20px)/2)] lg:w-[calc((100%_-_40px)/3)]"}>
               <div className="relative aspect-[1.14] overflow-hidden rounded-[22px] bg-[#e2e5df] lg:rounded-[26px]">
-                <Image src={`https://images.unsplash.com/${project.photo}?auto=format&fit=crop&w=900&q=85`} alt="" fill unoptimized sizes="(max-width: 639px) 85vw, (max-width: 1023px) 50vw, 33vw" className="object-cover transition-transform duration-500 hover:scale-[1.035] motion-reduce:transition-none" />
+                <Image src={project.photo} alt={project.name} fill unoptimized sizes="(max-width: 639px) 85vw, (max-width: 1023px) 50vw, 33vw" className="object-cover transition-transform duration-500 hover:scale-[1.035] motion-reduce:transition-none" />
                 </div>
               <div className="px-2 pt-3 lg:px-4 lg:pt-4">
                 <h3 className="text-base leading-tight font-normal tracking-[-0.025em] text-[#4b5049] lg:text-xl">{project.name}</h3>
