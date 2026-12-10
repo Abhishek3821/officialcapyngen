@@ -1,0 +1,89 @@
+.strategy {
+  padding: 24px 0 112px;
+  background: #fff;
+  color: #0d1512;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container { width: min(1692px, calc(100% - 9.8%)); margin-inline: auto; }
+.strategy h2 {
+  margin: 0;
+  text-align: center;
+  font-size: clamp(36px, 3.84vw, 72px);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -.055em;
+}
+.strategyLayout {
+  display: grid;
+  grid-template-columns: 240fr 1112fr 264fr;
+  gap: clamp(20px, 2.03vw, 38px);
+  margin-top: clamp(36px, 2.9vw, 54px);
+  align-items: stretch;
+}
+.strategyNotes { display: flex; flex-direction: column; justify-content: space-between; padding-block: 10px 6px; }
+.strategyNotes > div > strong { font-size: clamp(18px, 1.39vw, 26px); font-weight: 700; letter-spacing: -.04em; }
+.strategyNotes p { margin-top: 17px; font-size: clamp(11px, .75vw, 14px); color: #788278; line-height: 1.5; }
+.strategyNotes > div:last-child p { margin-top: 13px; }
+.avatars { display: flex; align-items: center; padding-left: 2px; }
+.avatars img { width: 44px; height: 44px; margin-left: -2px; border: 2px solid #fff; border-radius: 50%; object-fit: cover; }
+.avatars img + img { margin-left: -7px; }
+.strategyArt { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); aspect-ratio: 1112 / 500; }
+.collageColumn { position: relative; display: flex; flex-direction: column; justify-content: center; min-width: 0; border-right: 1px solid #aeb3ac; }
+.collageColumn:last-child { border: 0; }
+.equityDisc { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; width: 100%; aspect-ratio: 1; border-radius: 50% 0 0 50%; background: #12425b; }
+.equityDisc > span { padding: 8px 10px; background: #d4c5a8; color: #29302e; font-size: clamp(11px, 1.17vw, 22px); font-weight: 700; letter-spacing: -.035em; line-height: 1.3; }
+.yearTop, .yearBottom { position: absolute; z-index: 1; color: #111; font-size: clamp(54px, 5.12vw, 96px); font-weight: 400; line-height: 1; letter-spacing: -.09em; }
+.yearTop { top: 1%; left: -25%; }
+.yearBottom { bottom: 0; left: 100%; }
+.photo { position: relative; overflow: hidden; background: #9ccde3; }
+.image { object-fit: cover; }
+.strategyPortrait { width: 100%; aspect-ratio: 278 / 300; margin-bottom: 27%; border-radius: 50% 50% 0 50%; }
+.strategyPortrait img { object-position: center; }
+.growthDisc { display: grid; place-items: center; width: 100%; aspect-ratio: 278 / 300; margin-top: 11%; border-radius: 0 50% 50% 0; background: radial-gradient(ellipse at 50% 100%, #ff9a3d, transparent 52%), linear-gradient(145deg, #193a35, #3b2923); }
+.growthArrow { width: 59%; height: auto; transform: rotate(3deg); filter: drop-shadow(0 8px 19px #ffb32e88); }
+.strategyLastPhoto { width: 100%; aspect-ratio: 278 / 326; margin-top: 49%; border-radius: 0 50% 50% 0; }
+.strategyLastPhoto img { object-position: 42% center; }
+.strategySide { display: flex; flex-direction: column; justify-content: space-between; padding-block: 10px; }
+.strategySide > div { position: relative; padding: 32px 0 35px 22px; }
+.strategySide > div::before { position: absolute; top: 0; bottom: 0; left: 0; width: 50px; background: #a7ef35; content: ''; }
+.strategySide > div > * { position: relative; }
+.strategySide p { margin: 0; font-size: clamp(8px, .53vw, 10px); }
+.strategySide strong { display: block; margin-top: 26px; font-size: clamp(16px, 1.17vw, 22px); line-height: 1.15; letter-spacing: -.045em; }
+.strategySide > div > span { display: block; margin-top: 19px; color: #78816f; font-size: clamp(11px, .75vw, 14px); line-height: 1.5; }
+.purpleSeal { align-self: center; display: flex; flex-direction: column; align-items: center; justify-content: space-between; width: clamp(96px, 7vw, 132px); aspect-ratio: 1; padding-block: 20px; border-radius: 50%; background: #9364d2; color: #fff; font-size: clamp(6px, .48vw, 9px); font-weight: 700; letter-spacing: .035em; transform: rotate(-15deg); white-space: nowrap; }
+.purpleSeal > span { font-size: 30px; font-weight: 400; line-height: 1; }
+
+@media (min-width: 701px) and (max-width: 1100px) {
+  .strategyLayout { grid-template-columns: 150px minmax(0, 1fr); gap: 24px; }
+  .strategySide { grid-column: 2; flex-direction: row; align-items: center; gap: 20px; }
+  .strategySide > div { flex: 1; padding-block: 20px; }
+  .strategySide strong { margin-top: 12px; }
+  .strategySide > div > span { margin-top: 12px; }
+  .strategyArt { min-height: 300px; }
+  .equityDisc > span { padding: 6px; }
+}
+
+@media (max-width: 700px) {
+  .strategy { padding-block: 35px 48px; }
+  .container { width: calc(100% - 40px); }
+  .strategy h2 { font-size: clamp(30px, 6vw, 42px); line-height: 1.07; }
+  .strategyLayout { grid-template-columns: minmax(0, 1fr); gap: 30px; margin-top: 30px; }
+  .strategyNotes { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 16px; padding: 0; }
+  .strategyNotes > div > strong { font-size: 20px; }
+  .strategyNotes p { font-size: 12px; margin-top: 12px; }
+  .strategyNotes > div:last-child { grid-column: 1 / -1; display: flex; align-items: center; gap: 12px; }
+  .strategyNotes > div:last-child p { margin: 0; }
+  .avatars img { width: 36px; height: 36px; }
+  .strategyArt { min-height: 240px; }
+  .equityDisc { gap: 3px; }
+  .equityDisc > span { padding: 5px 3px; font-size: clamp(8px, 2vw, 13px); }
+  .yearTop, .yearBottom { font-size: clamp(38px, 9vw, 62px); }
+  .strategySide { flex-direction: row; align-items: center; gap: 16px; padding: 0; }
+  .strategySide > div { flex: 1; padding: 20px 0 22px 17px; }
+  .strategySide > div::before { width: 38px; }
+  .strategySide p { font-size: 8px; }
+  .strategySide strong { margin-top: 16px; font-size: 20px; }
+  .strategySide > div > span { margin-top: 14px; font-size: 12px; }
+  .purpleSeal { flex-shrink: 0; width: 100px; padding-block: 17px; font-size: 7px; }
+}
