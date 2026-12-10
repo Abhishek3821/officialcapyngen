@@ -5,19 +5,19 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 
 const projects = [
   {
-    image: "/home/42.jpg", id: "futureco", title: ["Capyngen", "CRM Platform"],
+    image: "/home/18.jpg", id: "futureco", title: ["Capyngen", "CRM Platform"],
     description: "An innovative CRM platform created with a focus on scalable architecture and intelligent automation for Top IT Companies clients.",
-    alt: "Business analytics and digital platform",
+    alt: "Customer relationship management dashboard with customer and sales data",
   },
   {
     image: "/home/43.jpg", id: "infinity-green", title: ["Capyngen", "AI Analytics"],
     description: "A unique analytics engine powered by machine learning, combining real-time insights with predictive modelling.",
-    alt: "Business analytics and digital platform",
+    alt: "Analyst reviewing real-time business performance dashboards",
   },
   {
-    image: "/home/44.jpg", id: "renewasphere", title: ["Capyngen", "WebTrader"],
+    image: "/home/56.jpg", id: "renewasphere", title: ["Capyngen", "WebTrader"],
     description: "A high-performance web platform built for Top software companies standards, with real-time data and secure execution.",
-    alt: "Business analytics and digital platform",
+    alt: "Trader analysing market charts on multiple screens",
   },
 ];
 

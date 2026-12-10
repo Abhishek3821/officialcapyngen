@@ -55,6 +55,7 @@ export default function BlogModal({ initial, onClose, onSave, onError }: { initi
   }
 
   async function handleSubmit() {
+    if (saving) return;
     if (uploading) return onError("Please wait, the image is still uploading.");
     if (required.some((key) => !form[key].trim())) return onError("Please fill all required fields.");
     if (!form.image) return onError("Please upload an image first.");
@@ -66,6 +67,7 @@ export default function BlogModal({ initial, onClose, onSave, onError }: { initi
 
     setSaving(true);
     await onSave({
+      ...(initial?.slug ? { slug: initial.slug } : {}),
       title: form.title.trim(),
       author: form.author.trim(),
       description: form.description.trim(),

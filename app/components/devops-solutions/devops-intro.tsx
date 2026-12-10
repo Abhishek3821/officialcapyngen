@@ -1,8 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 
-function Photo({ src, alt, className = "", position = "object-center", fit = "object-cover" }: { src: string; alt: string; className?: string; position?: string; fit?: "object-cover" | "object-contain" }) {
-  return <div className={`relative overflow-hidden bg-[#eee9e3] ${className}`}><Image src={src} alt={alt} fill sizes="(max-width: 768px) 100vw, 50vw" className={`${fit} ${position}`} /></div>;
+function Photo({ src, alt, className = "", position = "object-center", fit = "object-cover", transparent = false }: { src: string; alt: string; className?: string; position?: string; fit?: "object-cover" | "object-contain"; transparent?: boolean }) {
+  return <div className={`relative overflow-hidden ${transparent ? "bg-transparent" : "bg-[#eee9e3]"} ${className}`}><Image src={src} alt={alt} fill sizes="(max-width: 768px) 100vw, 50vw" className={`${fit} ${position}`} /></div>;
 }
 
 export function DevOpsHero() {
@@ -10,7 +10,7 @@ export function DevOpsHero() {
     <div aria-hidden="true" className="pointer-events-none absolute -top-48 right-[14%] size-[480px] rounded-full border-[48px] border-[#edf2f5]" />
     <div className="relative mx-auto grid min-h-[660px] max-w-[1500px] items-start gap-10 px-5 pt-4 pb-10 sm:px-8 lg:min-h-[calc(100svh_-_var(--site-header-height))] lg:grid-cols-[.92fr_1.08fr] lg:px-12">
       <div className="max-w-[660px]"><p className="mb-7 text-xs font-semibold tracking-[.18em] text-[#9e8b7d] uppercase">Capyngen / DevOps Solutions</p><h1 id="devops-hero-title" className="text-[clamp(50px,5.7vw,86px)] leading-[.98] font-bold tracking-[-.07em]">DevOps Solutions Where <span className="text-[#e98165]">Delivery</span> Stops Being the Hard Part</h1><p className="mt-6 max-w-[530px] text-base leading-[1.75] text-[#8c8983]">Your engineers build solid code. Deploying it is where it all breaks down. We re-deploy that last mile with automation, so go-to-market no longer needs it to be an event. At our DevOps Service Provider, we think of our work in faster releases and quieter weekends.</p><Link href="#devops-capabilities" className="mt-8 inline-flex rounded-full bg-[#e98165] px-7 py-3 text-sm font-semibold text-white shadow-[0_10px_25px_#e9816530] hover:bg-[#d36b50] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#d36b50]">Core Capabilities ↗</Link><div aria-hidden="true" className="mt-8 text-6xl leading-none text-[#eec9b7]">↝</div></div>
-      <Photo src="/DEVOPS SOLUTIONS/banner.png" alt="DevOps cloud infrastructure, automated pipelines and monitoring" className="h-[430px] rounded-[28px] sm:h-[550px] lg:h-[580px]" fit="object-contain" />
+      <Photo src="/DEVOPS SOLUTIONS/banner.png" alt="DevOps cloud infrastructure, automated pipelines and monitoring" className="h-[430px] rounded-[28px] sm:h-[550px] lg:h-[580px]" fit="object-contain" transparent />
     </div>
   </section>;
 }

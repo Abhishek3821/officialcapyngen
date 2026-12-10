@@ -14,6 +14,7 @@ import CleaningCta, { type CtaContent } from "./components/cleaning-cta";
 import HomeFaq from "./components/home-faq";
 import Footer from "./components/footer";
 import Navbar from "./components/navbar";
+import HomeNews from "./components/home-news";
 
 const cta: CtaContent = {
   eyebrow: "Intelligent digital growth.",
@@ -47,7 +48,8 @@ export default function Home() {
       <Agenda />
       <ProjectShowcase />
       <PhotoCollage />
-      <CleaningCta content={cta} />
+      <HomeNews />
+      <CleaningCta content={cta} image={{ src: "/home/16.jpg", alt: "Business leaders and technology specialists planning digital growth together" }} />
       <HomeFaq />
     </main>
     <Footer />

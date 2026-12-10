@@ -11,5 +11,5 @@ export const metadata: Metadata = {
 };
 
 export default function SeoPage() {
-  return <><Navbar /><main id="main-content" tabIndex={-1} className="w-full min-w-0 max-w-full overflow-x-clip outline-none"><SeoHero /><SeoSections /></main><CleaningCta showPhoto={false} /><Footer /></>;
+  return <><Navbar /><main id="main-content" tabIndex={-1} className="w-full min-w-0 max-w-full overflow-x-clip outline-none"><SeoHero /><SeoSections /></main><CleaningCta image={{ src: "/seo/3.png", alt: "SEO search visibility, website rankings and business growth" }} /><Footer /></>;
 }

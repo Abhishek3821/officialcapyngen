@@ -15,17 +15,20 @@ export async function login(_prev: LoginState, formData: FormData): Promise<Logi
   const password = String(formData.get("password") ?? "");
   if (!credentialsMatch(email, password)) return { error: "Invalid email or password" };
 
+  // Remove the legacy scoped cookie when moving to the flat admin URLs.
+  (await cookies()).delete({ name: ADMIN_COOKIE, path: "/admin" });
   (await cookies()).set(ADMIN_COOKIE, createSessionToken(), {
     httpOnly: true,
     secure: process.env.NODE_ENV === "production",
     sameSite: "lax",
-    path: "/admin",
+    path: "/",
     maxAge: SESSION_MAX_AGE,
   });
-  redirect("/admin");
+  redirect("/admin-dashboard");
 }
 
 export async function logout() {
   (await cookies()).delete({ name: ADMIN_COOKIE, path: "/admin" });
-  redirect("/admin/login");
+  (await cookies()).delete({ name: ADMIN_COOKIE, path: "/" });
+  redirect("/admin-login");
 }

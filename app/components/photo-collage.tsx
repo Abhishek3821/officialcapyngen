@@ -1,18 +1,18 @@
 import Image from "next/image";
 
 const moments = [
-  { id: "friends", image: "/home/45.jpeg", alt: "Capyngen workplace and digital projects 45", layout: "lg:col-start-1 lg:col-span-2 lg:row-start-1 lg:row-span-2" },
-  { id: "coffee", image: "/home/46.jpeg", alt: "Capyngen workplace and digital projects 46", layout: "lg:col-start-3 lg:col-span-2 lg:row-start-1" },
-  { id: "celebration", image: "/home/47.jpeg", alt: "Capyngen workplace and digital projects 47", layout: "lg:col-start-5 lg:col-span-2 lg:row-start-1" },
-  { id: "cafe", image: "/home/48.jpg", alt: "Capyngen workplace and digital projects 48", layout: "lg:col-start-1 lg:col-span-2 lg:row-start-3" },
-  { id: "photographer", image: "/home/49%20.jpg", alt: "Capyngen workplace and digital projects 49", layout: "col-span-2 row-span-2 lg:col-start-3 lg:col-span-3 lg:row-start-2 lg:row-span-2" },
-  { id: "mountains", image: "/home/50.jpg", alt: "Capyngen workplace and digital projects 50", layout: "lg:col-start-7 lg:col-span-2 lg:row-start-1 lg:row-span-2" },
-  { id: "portrait", image: "/home/51.jpg", alt: "Capyngen workplace and digital projects 51", layout: "lg:col-start-6 lg:row-start-2 lg:row-span-2" },
-  { id: "architecture", image: "/home/52.jpg", alt: "Capyngen workplace and digital projects 52", layout: "lg:col-start-1 lg:col-span-2 lg:row-start-4" },
-  { id: "travel", image: "/home/53.jpg", alt: "Capyngen workplace and digital projects 53", layout: "lg:col-start-3 lg:row-start-4" },
-  { id: "group", image: "/home/54.jpg", alt: "Capyngen workplace and digital projects 54", layout: "lg:col-start-7 lg:col-span-2 lg:row-start-3" },
-  { id: "stars", image: "/home/55.jpg", alt: "Capyngen workplace and digital projects 55", layout: "lg:col-start-4 lg:col-span-2 lg:row-start-4" },
-  { id: "together", image: "/home/56.jpg", alt: "Capyngen workplace and digital projects 56", layout: "col-span-2 lg:col-start-6 lg:col-span-3 lg:row-start-4" },
+  { id: "friends", image: "/home/45.jpeg", alt: "Office workstations and meeting space", layout: "lg:col-start-1 lg:col-span-2 lg:row-start-1 lg:row-span-2" },
+  { id: "coffee", image: "/home/46.jpeg", alt: "Glass entrance to an office", layout: "lg:col-start-3 lg:col-span-2 lg:row-start-1" },
+  { id: "celebration", image: "/home/47.jpeg", alt: "Glass meeting rooms and office corridor", layout: "lg:col-start-5 lg:col-span-2 lg:row-start-1" },
+  { id: "cafe", image: "/home/48.jpg", alt: "Software team working in an open office", layout: "lg:col-start-1 lg:col-span-2 lg:row-start-3" },
+  { id: "photographer", image: "/home/21.jpg", alt: "Developers collaborating on application code", layout: "col-span-2 row-span-2 lg:col-start-3 lg:col-span-3 lg:row-start-2 lg:row-span-2" },
+  { id: "mountains", image: "/home/50.jpg", alt: "Office towers viewed from below", layout: "lg:col-start-7 lg:col-span-2 lg:row-start-1 lg:row-span-2" },
+  { id: "portrait", image: "/home/51.jpg", alt: "Office workstation overlooking the city", layout: "lg:col-start-6 lg:row-start-2 lg:row-span-2" },
+  { id: "architecture", image: "/home/52.jpg", alt: "Software engineering team reviewing a project", layout: "lg:col-start-1 lg:col-span-2 lg:row-start-4" },
+  { id: "travel", image: "/home/53.jpg", alt: "Team planning tasks and workflows on a whiteboard", layout: "lg:col-start-3 lg:row-start-4" },
+  { id: "group", image: "/home/54.jpg", alt: "Team reviewing a business analytics dashboard", layout: "lg:col-start-7 lg:col-span-2 lg:row-start-3" },
+  { id: "stars", image: "/home/55.jpg", alt: "Analyst reviewing financial charts and reports", layout: "lg:col-start-4 lg:col-span-2 lg:row-start-4" },
+  { id: "together", image: "/home/56.jpg", alt: "Developer monitoring software and data dashboards", layout: "col-span-2 lg:col-start-6 lg:col-span-3 lg:row-start-4" },
 ];
 
 export default function PhotoCollage() {

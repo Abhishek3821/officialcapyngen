@@ -23,8 +23,8 @@
 .portrait { position: relative; min-width: 0; min-height: 445px; align-self: end; }
 .greenPanel { position: absolute; inset: 32px 7% 0; border: 1px solid #2e9b65; border-radius: 55px 55px 5px 5px; background: linear-gradient(145deg, #17bd72, #0b8757 65%, #135f42); box-shadow: inset 0 0 70px #17332112; }
 .greenPanel::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(0deg, #11261e45, transparent 45%); }
-.portraitImage { position: absolute; inset: -32px -35px 0; overflow: hidden; }
-.person { object-fit: contain; object-position: center bottom; }
+.portraitImage { position: absolute; inset: 0 0 28px; overflow: hidden; border-radius: 24px; }
+.person { object-fit: cover; object-position: center; }
 .portraitCaption { position: absolute; bottom: 13px; left: 0; right: 0; text-align: center; color: #e7f5e4af; font-size: 7px; font-weight: 500; letter-spacing: .15em; text-transform: uppercase; }
 .rightColumn { display: flex; flex-direction: column; padding-top: 35px; }
 .steps { display: grid; gap: 27px; padding-left: 0; list-style: none; }
@@ -56,7 +56,7 @@
   .cta > span:first-child { padding-inline: 15px; }
   .cta > span:last-child { width: 35px; }
   .portrait { min-height: 420px; }
-  .portraitImage { inset-inline: -25px; }
+
   .steps { gap: 24px; }
   .steps h2 { font-size: 12px; }
   .steps li p { font-size: 9px; }
@@ -100,7 +100,7 @@
   .strategyNote { margin-top: 20px; }
   .strategyNote > svg { width: 33px; height: 33px; }
   .portrait { width: 100%; max-width: 350px; margin: 14px auto 0; min-height: 410px; }
-  .portraitImage { inset: -25px -15px 0; }
+  .portraitImage { inset: 0 0 28px; }
   .greenPanel { inset: 25px 7% 0; }
   .rightColumn { grid-column: auto; padding-top: 0; }
   .steps { gap: 16px; }

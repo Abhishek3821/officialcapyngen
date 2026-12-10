@@ -5,8 +5,8 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 const rides = [
-  { id: "open-road", label: "The open road", subtitle: "Follow your own rhythm", alt: "Connected technology and software development", position: "68% center" },
-  { id: "off-grid", label: "Off the grid", subtitle: "Take the path less travelled", alt: "Connected technology and software development", position: "center center" },
+  { id: "open-road", label: "The open road", subtitle: "Follow your own rhythm", alt: "Connected global network representing scalable infrastructure", position: "68% center" },
+  { id: "off-grid", label: "Off the grid", subtitle: "Take the path less travelled", alt: "Software developer writing and reviewing application code", position: "center center" },
 ];
 
 function Arrow({ className = "size-4" }: { className?: string }) {

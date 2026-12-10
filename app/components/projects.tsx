@@ -7,9 +7,9 @@ const projects = [
   { name: "E-Commerce Platform", location: "Retail solutions", photo: "/home/17.jpg" },
   { name: "CRM System", location: "Enterprise client", photo: "/home/18.jpg" },
   { name: "Mobile App", location: "Fintech startup", photo: "/home/19.jpg" },
-  { name: "Web Platform", location: "Healthcare provider", photo: "/home/20.jpg" },
-  { name: "AI Solution", location: "Logistics company", photo: "/home/37.jpg" },
-  { name: "Custom Software", location: "Manufacturing firm", photo: "/home/21.jpg" },
+  { name: "Web Platform", location: "Healthcare provider", photo: "/home/30.jpg" },
+  { name: "AI Solution", location: "Logistics company", photo: "/home/36.jpg" },
+  { name: "Custom Software", location: "Manufacturing firm", photo: "/home/32.jpg" },
 ];
 
 export default function Projects() {

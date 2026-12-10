@@ -7,50 +7,50 @@ const industries = [
   {
     "label": "Banking & Capital Markets",
     "description": "From compliance and risk to lending and trading operations, financial institutions face mounting pressure to do more with less. Capyngen brings together data, design, and technology to help banks and capital markets firms simplify operations, sharpen decisions, and accelerate growth. We build secure, scalable platforms that meet regulatory standards — work that positions us among the Top IT Companies for financial services delivery.",
-    "image": "/home/26.jpg",
-    "alt": "Industry technology and business solutions"
+    "image": "/home/27.jpg",
+    "alt": "Digital banking and connected financial services"
   },
   {
     "label": "Retail & E-Commerce",
     "description": "Retail brands need platforms that handle high traffic, secure payments, and inventory in real time. We build e-commerce systems with mobile-first design, seamless checkout, and integrations that keep operations running smoothly. Our retail work reflects the standards of a leading IT company in India — fast, reliable, and built to scale with seasonal demand.",
-    "image": "/home/27.jpg",
-    "alt": "Industry technology and business solutions"
+    "image": "/home/17.jpg",
+    "alt": "Online storefront, shopping products and e-commerce orders"
   },
   {
     "label": "Fintech",
     "description": "Fintech companies operate under tight security and compliance requirements while racing to launch new products. Capyngen builds biometric-enabled mobile apps, payment systems, and account management platforms that meet these demands. Our fintech delivery is backed by the engineering depth of a Top IT Company Software team.",
-    "image": "/home/28.jpg",
-    "alt": "Industry technology and business solutions"
+    "image": "/images/e-commerce/generated-v1/11-payment-confirmation.webp",
+    "alt": "Mobile payment confirmation beside a contactless card terminal and transaction dashboard"
   },
   {
     "label": "Healthcare",
     "description": "Hospitals, clinics, and health-tech providers need systems that protect patient data while improving care delivery. We build patient portals, appointment booking systems, records management platforms, and secure communication tools. Healthcare clients trust us as a Best IT Services Provider because we design with privacy and compliance from day one.",
-    "image": "/home/29.jpg",
-    "alt": "Industry technology and business solutions"
+    "image": "/home/30.jpg",
+    "alt": "Healthcare professional using connected patient care software"
   },
   {
     "label": "Logistics & Supply Chain",
     "description": "Logistics businesses run on real-time visibility — shipments, routes, inventory, and delivery windows. Capyngen builds analytics dashboards, tracking systems, and route optimisation tools that cut reporting time and improve accuracy. Our logistics solutions are part of the complete Top IT Services and solutions we deliver across India.",
-    "image": "/home/30.jpg",
-    "alt": "Industry technology and business solutions"
+    "image": "/home/31.jpg",
+    "alt": "Connected shipping containers and supply chain tracking"
   },
   {
     "label": "Manufacturing",
     "description": "Manufacturers need systems that connect production, inventory, finance, and quality control in one place. We build enterprise-grade ERP platforms, automation tools, and reporting systems that reduce manual work and improve visibility. Manufacturing clients choose Capyngen as one of the Best IT Services companies for enterprise delivery.",
-    "image": "/home/31.jpg",
-    "alt": "Industry technology and business solutions"
+    "image": "/home/32.jpg",
+    "alt": "Engineers overseeing a modern manufacturing production line"
   },
   {
     "label": "Education",
     "description": "Schools, colleges, and edtech platforms need scalable learning systems that handle video delivery, assessments, and progress tracking. We build learning management systems, student portals, and content platforms designed for reliability at scale. Education clients work with us as a Top IT company in India partner for long-term platform growth.",
-    "image": "/home/32.jpg",
-    "alt": "Industry technology and business solutions"
+    "image": "/home/33.jpg",
+    "alt": "Students learning in a university lecture hall"
   },
   {
     "label": "Enterprise & Cybersecurity",
     "description": "Large organisations face growing security threats and compliance demands. Capyngen builds security assessment platforms with automated reporting, risk scoring, and compliance tracking. Enterprise clients rely on us for the kind of engineering rigor found at Top software companies.",
-    "image": "/home/33.jpg",
-    "alt": "Industry technology and business solutions"
+    "image": "/home/34.jpg",
+    "alt": "Cybersecurity analysts monitoring threats in a security operations centre"
   }
 ];
 
@@ -95,7 +95,7 @@ export default function IndustriesWeServe() {
             <a href="/contact-us" className="mt-7 inline-flex items-center gap-1 text-[13px] font-bold tracking-[.045em] text-[#ff5000] hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00516b] lg:mt-auto lg:pt-8">CONTACT US <OrangeArrow /></a>
           </div>
           <a href="/contact-us" aria-label={`${industry.label} - contact Capyngen`} className="group relative block min-h-[360px] overflow-hidden rounded-[18px] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00516b] sm:min-h-[440px] lg:min-h-[550px]">
-            <Image unoptimized key={industry.image} src={industry.image} alt={industry.alt} style={{ objectPosition: active === 0 ? "85% center" : "center" }} fill sizes="(max-width: 1023px) 100vw, 42vw" className="object-cover transition-transform duration-700 group-hover:scale-105 motion-reduce:transform-none" />
+            <Image unoptimized key={industry.image} src={industry.image} alt={industry.alt} style={{ objectPosition: "center" }} fill sizes="(max-width: 1023px) 100vw, 42vw" className="object-cover transition-transform duration-700 group-hover:scale-105 motion-reduce:transform-none" />
           </a>
         </div>
       </div>

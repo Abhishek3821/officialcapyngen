@@ -43,6 +43,7 @@ export function useCollection<T extends { _id: string }, Input>(service: Service
       const created = await service.create(payload);
       setItems((list) => [created, ...list]);
       push("success", `${noun} created successfully`);
+      await reload();
       return true;
     } catch (error) {
       push("error", errorMessage(error));
@@ -55,6 +56,7 @@ export function useCollection<T extends { _id: string }, Input>(service: Service
       const updated = await service.update(id, payload);
       setItems((list) => list.map((item) => (item._id === id ? { ...item, ...updated } : item)));
       push("success", `${noun} updated successfully`);
+      await reload();
       return true;
     } catch (error) {
       push("error", errorMessage(error));
@@ -68,6 +70,7 @@ export function useCollection<T extends { _id: string }, Input>(service: Service
       setItems((list) => list.filter((item) => item._id !== id));
       setDeletedCount((count) => count + 1);
       push("success", `${noun} deleted successfully`);
+      await reload();
     } catch (error) {
       push("error", errorMessage(error));
     }

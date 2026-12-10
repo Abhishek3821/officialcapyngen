@@ -77,7 +77,7 @@
 .bankCard > p { margin-top: 10px; color: #9aa494; font-size: 11px; line-height: 1.6; }
 .peopleBankCard { position: relative; min-height: 490px; overflow: hidden; border-radius: 25px; background: #8bbdd8; }
 .peopleBankCard .image { object-position: 50% 60%; }
-.peopleBankCard > div { position: relative; z-index: 1; padding: 30px; color: #fff; }
+.peopleBankCard > div { position: relative; z-index: 1; padding: 30px 30px 48px; color: #fff; background: linear-gradient(180deg, #103e78f2, #103e78c9 75%, #103e7800); }
 .peopleBankCard > div > span { font-size: 26px; }
 .peopleBankCard h3 { margin-top: 19px; max-width: 240px; font-size: 25px; font-weight: 500; line-height: 1.1; letter-spacing: -.045em; }
 .peopleBankCard p { max-width: 240px; margin-top: 15px; font-size: 11px; line-height: 1.7; color: #ecf6f8; }
@@ -154,6 +154,12 @@
 .communityPeople > p > span { display: block; color: #9fb2ac; font-size: 8px; }
 .container :is(a, button, input):focus-visible { outline: 3px solid #88c99d; outline-offset: 4px; }
 .srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.travelVisual { grid-column: 2 / -1; min-width: 0; }
+.travelCollage { height: 345px; background: transparent; }
+.travelCollage .image { object-fit: contain; }
+.travelCaptions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 15px; }
+.travelCaptions h3 { font-size: 13px; font-weight: 500; line-height: 1.5; letter-spacing: -.02em; }
+.travelCaptions p { margin-top: 6px; color: #76816f; font-size: 10px; line-height: 1.6; }
 @media (max-width: 1100px) {
   .container { width: calc(100% - 48px); }
   .productTabs button { font-size: 14px; }
@@ -182,6 +188,8 @@
   .impactCopy h2 { font-size: 26px; }
 }
 @media (max-width: 800px) {
+  .travelVisual { grid-column: 1 / -1; }
+  .travelCollage { height: 300px; }
   .productPanel { gap: 17px; }
   .productCopy { padding: 25px; }
   .productCopy h3 { font-size: 23px; }
@@ -215,6 +223,8 @@
   .impactStats > div:first-child { padding-left: 0; }
 }
 @media (max-width: 550px) {
+  .travelCollage { height: 240px; }
+  .travelCaptions { grid-template-columns: 1fr; gap: 15px; }
   .container { width: calc(100% - 36px); }
   .products { padding-top: 40px; }
   .productTabs { gap: 8px; margin-bottom: 20px; }
@@ -300,5 +310,3 @@
   .communityCopy h2 { font-size: 37px; }
   .communityCopy > p:not(:first-child) { font-size: 12px; }
 }
-
-.travelGrid{background:url("/seo/5.png") center/contain no-repeat}.travelCardOne,.travelCardTwo,.travelCardThree{background:transparent}

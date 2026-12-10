@@ -13,22 +13,22 @@ export const industryGroups = [
 ];
 
 export const industryRoutes: Record<string, string> = {
-  Banking: "/banking",
-  Education: "/education",
-  "Capital Market": "/capital-market",
-  "Life Science": "/life-science",
-  "Healthcare & Fitness": "/healthcare-fitness",
-  "Energy, Resources & Utilities": "/energy-resources-utilities",
-  "Manufacturing & Automotive": "/manufacturing-automotive",
-  "Public Service": "/public-service",
-  "E-Commerce": "/e-commerce",
-  "High Tech": "/high-tech",
-  "Travel & Logistics": "/travel-logistics",
-  "Consumer Packaged Goods & Distribution": "/consumer-packaged-goods-distribution",
-  Insurance: "/insurance",
-  "Communication, Media & Information Services": "/communication-media-information-services",
-  "Real Estate": "/real-estate",
-  Gaming: "/gaming",
+  Banking: "/industries/banking",
+  Education: "/industries/education",
+  "Capital Market": "/industries/capital-market",
+  "Life Science": "/industries/life-science",
+  "Healthcare & Fitness": "/industries/healthcare-fitness",
+  "Energy, Resources & Utilities": "/industries/energy-resources-utilities",
+  "Manufacturing & Automotive": "/industries/manufacturing-and-automotive",
+  "Public Service": "/industries/public-service",
+  "E-Commerce": "/industries/e-commerce",
+  "High Tech": "/industries/high-tech",
+  "Travel & Logistics": "/industries/travel-logistics",
+  "Consumer Packaged Goods & Distribution": "/industries/cpg-distribution",
+  Insurance: "/industries/insurance",
+  "Communication, Media & Information Services": "/industries/communication-media-it",
+  "Real Estate": "/industries/real-estate",
+  Gaming: "/industries/gaming",
 };
 
 export const pageLinks = [
