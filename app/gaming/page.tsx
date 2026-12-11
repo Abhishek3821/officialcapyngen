@@ -10,18 +10,18 @@ export const metadata: Metadata = {
 };
 
 const cta: CtaContent = {
-  eyebrow: "A smart move. A bigger game.",
-  heading: <>Ready to level up<br />your <span>gaming</span><br />project?</>,
-  text: "Get the tech, the marketing, and the support in one place. Let’s build something players will love.",
+  eyebrow: "Gaming",
+  heading: <>Boost Your Gaming<br />Projects with<br /><span>Smart Tech Solutions</span></>,
+  text: "Turn on the bright lights for your brand with Capyngen’s custom-made IT solutions for the gaming sector, which cover everything from mobile to cloud gaming.",
   button: "Get a Free Consultation",
-  actionNote: <>A quick chat is all<br />it takes to start.</>,
-  footerTop: "Tech and marketing.", footerBottom: "Support in one place.", footerIndex: "/ A BIGGER GAME",
-  plate: <>Build it. Launch it.<br />Grow it.</>,
-  captionLeft: "Built around players", captionRight: "SOMETHING PLAYERS WILL LOVE",
-  cardTitle: "Good for your players.", cardText: "Built to scale.",
-  seal: <>A smoother kind<br />of play.</>,
-  bottleTitle: <>level<br />up.</>, bottleText: "BUILT TO SCALE",
-  visualNote: "Let’s build something players will love.",
+  actionNote: <>Custom-made IT solutions.<br />Mobile to cloud gaming.</>,
+  footerTop: "Boost your gaming projects.", footerBottom: "Mobile to cloud gaming.", footerIndex: "/ SMART TECH SOLUTIONS",
+  plate: <>Mobile gaming.<br />Cloud gaming.</>,
+  captionLeft: "Gaming", captionRight: "BOOST YOUR GAMING PROJECTS",
+  cardTitle: "Custom-made IT solutions.", cardText: "Mobile to cloud gaming.",
+  seal: <>Smart tech<br />solutions.</>,
+  bottleTitle: <>boost your<br />projects.</>, bottleText: "GAMING IT SOLUTIONS",
+  visualNote: "Custom-made IT solutions for the gaming sector, from mobile to cloud gaming.",
 };
 
 export default function GamingPage() {

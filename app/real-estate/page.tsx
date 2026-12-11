@@ -10,18 +10,18 @@ export const metadata: Metadata = {
 };
 
 const cta: CtaContent = {
-  eyebrow: "A smart move. A stronger brand.",
-  heading: <>Ready to turn<br />your <span>real estate</span><br />business around?</>,
-  text: "IT and marketing under one roof. Get more leads, close faster, and build a brand people remember.",
+  eyebrow: "Real Estate",
+  heading: <>Turn Your <span>Real Estate</span><br />Business Around<br />Today</>,
+  text: "Lead the real estate market with a variety of IT Services for Real Estate that empower you to create leads, close deals faster, and build a strong online presence.",
   button: "Book Free Consultation",
-  actionNote: <>IT and marketing<br />under one roof.</>,
-  footerTop: "Get more leads.", footerBottom: "Close faster.", footerIndex: "/ A STRONGER BRAND",
-  plate: <>Listings, leads,<br />and deals.</>,
-  captionLeft: "Your next deal", captionRight: "A BRAND PEOPLE REMEMBER",
-  cardTitle: "Good for your leads.", cardText: "Thoughtful by design.",
-  seal: <>A smarter kind<br />of listing.</>,
-  bottleTitle: <>more<br />leads.</>, bottleText: "SELL SMARTER",
-  visualNote: "Your market, your pace, your next deal.",
+  actionNote: <>Create leads.<br />Close deals faster.</>,
+  footerTop: "Lead the real estate market.", footerBottom: "Build a strong online presence.", footerIndex: "/ IT SERVICES FOR REAL ESTATE",
+  plate: <>Create leads.<br />Close deals faster.</>,
+  captionLeft: "Real Estate", captionRight: "TURN YOUR BUSINESS AROUND TODAY",
+  cardTitle: "Create leads.", cardText: "Close deals faster.",
+  seal: <>A strong<br />online presence.</>,
+  bottleTitle: <>lead the<br />market.</>, bottleText: "REAL ESTATE IT SERVICES",
+  visualNote: "IT Services for Real Estate to create leads, close deals faster, and build a strong online presence.",
 };
 
 export default function RealEstatePage() {
