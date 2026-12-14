@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f8ff"/>
+      <stop offset=".55" stop-color="#dce9ff"/>
+      <stop offset="1" stop-color="#bcd3fb"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f7cff"/>
+      <stop offset="1" stop-color="#1636a8"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6ffb4"/>
+      <stop offset="1" stop-color="#a6d65e"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#0b2470" flood-opacity=".22"/>
+    </filter>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#7d9fe6" opacity=".28"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="1000" fill="url(#bg)"/>
+  <rect width="1200" height="1000" fill="url(#dots)"/>
+  <circle cx="600" cy="500" r="430" fill="url(#glow)"/>
+  <circle cx="600" cy="500" r="300" fill="none" stroke="#9db8f0" stroke-width="2" stroke-dasharray="4 12"/>
+  <circle cx="600" cy="500" r="400" fill="none" stroke="#9db8f0" stroke-width="1.5" opacity=".45"/>
+
+  <!-- connection lines -->
+  <g stroke="#7d9fe6" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 12" fill="none">
+    <path d="M600 500 L300 260"/>
+    <path d="M600 500 L900 260"/>
+    <path d="M600 500 L300 740"/>
+    <path d="M600 500 L900 740"/>
+  </g>
+
+  <!-- central AI chip -->
+  <g filter="url(#shadow)">
+    <rect x="460" y="360" width="280" height="280" rx="56" fill="url(#blue)"/>
+  </g>
+  <g stroke="#9db8f0" stroke-width="10" stroke-linecap="round">
+    <path d="M530 360v-36M600 360v-36M670 360v-36"/>
+    <path d="M530 640v36M600 640v36M670 640v36"/>
+    <path d="M460 430h-36M460 500h-36M460 570h-36"/>
+    <path d="M740 430h36M740 500h36M740 570h36"/>
+  </g>
+  <rect x="500" y="400" width="200" height="200" rx="36" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="3"/>
+  <text x="600" y="535" text-anchor="middle" fill="#fff" font-size="96" font-weight="800" letter-spacing="-3">AI</text>
+  <circle cx="680" cy="420" r="14" fill="url(#lime)"/>
+
+  <!-- node: chart -->
+  <g filter="url(#shadow)" transform="translate(300 260)">
+    <circle r="78" fill="#fff"/>
+    <g transform="translate(-34 -30)">
+      <rect x="0" y="36" width="16" height="28" rx="4" fill="#9db8f0"/>
+      <rect x="26" y="18" width="16" height="46" rx="4" fill="#4f7cff"/>
+      <rect x="52" y="0" width="16" height="64" rx="4" fill="#1636a8"/>
+    </g>
+  </g>
+
+  <!-- node: automation gear -->
+  <g filter="url(#shadow)" transform="translate(900 260)">
+    <circle r="78" fill="#fff"/>
+    <path d="M8 -42 L-24 6 H-2 L-10 42 L24 -8 H2 Z" fill="#1636a8" stroke="#1636a8" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+
+  <!-- node: chat -->
+  <g filter="url(#shadow)" transform="translate(300 740)">
+    <circle r="78" fill="#fff"/>
+    <path d="M-36 -26h72a10 10 0 0 1 10 10v36a10 10 0 0 1-10 10h-40l-22 18v-18h-10a10 10 0 0 1-10-10v-36a10 10 0 0 1 10-10z" fill="#4f7cff"/>
+    <g fill="#fff"><circle cx="-16" cy="2" r="5"/><circle cx="0" cy="2" r="5"/><circle cx="16" cy="2" r="5"/></g>
+  </g>
+
+  <!-- node: growth -->
+  <g filter="url(#shadow)" transform="translate(900 740)">
+    <circle r="78" fill="url(#lime)"/>
+    <path d="M-34 24 L-8 -2 L8 12 L34 -20" fill="none" stroke="#1636a8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 -22h20v20" fill="none" stroke="#1636a8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#fff">
+    <path d="M180 470l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/>
+    <path d="M1020 500l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/>
+  </g>
+  <g fill="#a6d65e">
+    <path d="M600 110l6 15 15 6-15 6-6 15-6-15-15-6 15-6z"/>
+    <circle cx="600" cy="890" r="9"/>
+  </g>
+</svg>
