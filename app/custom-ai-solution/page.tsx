@@ -44,7 +44,6 @@ export default function CustomAiSolutionPage() {
         <AiReimagined />
         <AiServices />
         <AiResults />
-        {/* Wrapped so these taller sections can grow beyond the fixed one-screen height in page.module.css. */}
         <div><AiGrowthChart /></div>
         <AiProcessCase />
         <AiCommerceCase />

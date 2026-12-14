@@ -31,7 +31,7 @@ const defaultContent: CtaContent = {
   visualNote: "Discover simple ways to modernise your business.",
 };
 
-export default function CleaningCta({ content = defaultContent, showPhoto = true, image }: { content?: CtaContent; showPhoto?: boolean; image?: { src: string; alt: string } }) {
+export default function CleaningCta({ content = defaultContent, showPhoto = true, image }: { content?: CtaContent; showPhoto?: boolean; image?: { src: string; alt: string; unoptimized?: boolean } }) {
   const c = content;
   const scene = useRef<HTMLDivElement>(null);
   function move(event: PointerEvent<HTMLElement>) {
@@ -58,7 +58,7 @@ export default function CleaningCta({ content = defaultContent, showPhoto = true
       </div>
       <div className={s.visual}>
         <div className={s.scene} ref={scene}>
-          <div className={s.photoFrame}><div className={s.photo}>{showPhoto && <Image src={image?.src ?? "/images/cleaning-cta.webp"} alt={image?.alt ?? "A person vacuuming a bright living room in front of a yellow sofa"} fill sizes="(max-width: 700px) 85vw, (max-width: 1100px) 50vw, 48vw" />}</div></div>
+          <div className={s.photoFrame}><div className={s.photo}>{showPhoto && <Image src={image?.src ?? "/images/cleaning-cta.webp"} alt={image?.alt ?? "A person vacuuming a bright living room in front of a yellow sofa"} unoptimized={image?.unoptimized} fill sizes="(max-width: 700px) 85vw, (max-width: 1100px) 50vw, 48vw" />}</div></div>
         </div>
       </div>
     </div>

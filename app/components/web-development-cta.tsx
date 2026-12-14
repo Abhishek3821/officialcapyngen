@@ -24,7 +24,7 @@ export default function WebDevelopmentCta() {
             <div className="flex items-center justify-between px-5 pt-5 text-[7px] tracking-wider sm:px-7 sm:text-[8px]"><span className="font-bold">CAPYNGEN / ECOMMERCE</span><span>BRAINSTORM. DESIGN. DEVELOP. DELIVER.</span></div>
             <div className="grid grid-cols-[1.2fr_1fr] gap-4 p-5 sm:gap-6 sm:p-7">
               <div className="flex flex-col items-start justify-center"><span className="text-[8px] tracking-wider text-[#778675]">READY TO GET STARTED</span><p className="mt-3 text-[clamp(22px,2.8vw,40px)] leading-[1.02] tracking-[-.06em]">Beat<br />your<br /><span className="font-serif italic text-[#49749b]">Competitors.</span></p><span className="mt-5 rounded-full bg-[#253d51] px-3 py-2 text-[8px] text-white">A larger market ↗</span></div>
-              <div className="relative aspect-[.78] overflow-hidden rounded-t-[70px] rounded-b-lg bg-[#a9bed7]"><Image src="/images/web-development/portrait.webp" alt="" fill sizes="(max-width: 1023px) 40vw, 230px" className="object-cover" /></div>
+              <div className="relative aspect-[.78] overflow-hidden rounded-t-[70px] rounded-b-lg bg-[#a9bed7]"><Image src="/ecommerce-design/20.jpg" alt="" fill sizes="(max-width: 1023px) 40vw, 230px" className="object-cover" /></div>
             </div>
             <div className="flex justify-between gap-3 border-t border-[#e5ddd1] px-5 py-4 text-[7px] tracking-[.08em] text-[#717c83] sm:px-7 sm:text-[8px]"><span>QUICK LOAD</span><span>EASY CHECKOUT</span><span>SECURED SHOPPING</span></div>
           </div>

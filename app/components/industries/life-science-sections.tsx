@@ -6,18 +6,18 @@ import { useEffect, useRef, useState } from "react";
 import s from "./life-science-sections.module.css";
 
 const solutions = [
-  { title: "Clinical Trial Management Software (CTMS)", place: "Clinical discovery", image: "" },
-  { title: "Laboratory Information Management Systems (LIMS)", place: "Laboratory operations", image: "/Life%20science/8.png" },
-  { title: "Digital Healthcare Solutions", place: "Healthcare", image: "/Life%20science/9.png" },
-  { title: "Pharma IT Services", place: "Pharma", image: "" },
-  { title: "Medical Research Software", place: "Research", image: "/Life%20science/11.png" },
-  { title: "Biotech Software Solutions", place: "Biotech", image: "/Life%20science/12.png" },
+  { title: "Clinical Trial Management Software (CTMS)", place: "Clinical discovery", image: "/Life%20science/updated/ls7.webp" },
+  { title: "Laboratory Information Management Systems (LIMS)", place: "Laboratory operations", image: "/Life%20science/updated/ls8.webp" },
+  { title: "Digital Healthcare Solutions", place: "Healthcare", image: "/Life%20science/updated/ls9.webp" },
+  { title: "Pharma IT Services", place: "Pharma", image: "/Life%20science/updated/ls10.webp" },
+  { title: "Medical Research Software", place: "Research", image: "/Life%20science/updated/ls11.webp" },
+  { title: "Biotech Software Solutions", place: "Biotech", image: "/Life%20science/updated/ls12.webp" },
 ];
 const challenges = [
-  { title: "Protect IP", text: "Research assets remain susceptible to breaches, leaks from insiders, and data loss.", image: "/Life%20science/13.png", icon: "plant" },
-  { title: "Support Research", text: "Scientists require dependable and secure access to apps and datasets anywhere and at all times.", image: "/Life%20science/14.png", icon: "waves" },
-  { title: "Scale Through Growth", text: "Raising rounds and buying rounds exceed my capacity to support.", image: "/Life%20science/15.png", icon: "people" },
-  { title: "Prepare for AI", text: "AI projects require research data that is governed, open, and secure.", image: "", icon: "plant" },
+  { title: "Protect IP", text: "Research assets remain susceptible to breaches, leaks from insiders, and data loss.", image: "/Life%20science/updated/ls13.webp", icon: "plant" },
+  { title: "Support Research", text: "Scientists require dependable and secure access to apps and datasets anywhere and at all times.", image: "/Life%20science/updated/ls14.webp", icon: "waves" },
+  { title: "Scale Through Growth", text: "Raising rounds and buying rounds exceed my capacity to support.", image: "/Life%20science/updated/ls15.webp", icon: "people" },
+  { title: "Prepare for AI", text: "AI projects require research data that is governed, open, and secure.", image: "/Life%20science/updated/ls16.webp", icon: "plant" },
 ];
 const reasons = ["Domain Expertise", "Compliance-Ready Software", "Smart Data Management", "Scalable Secure Platforms", "AI ML Integration", "Long-Term Partnership"];
 const challengeText = "Biotech & Life Science Labs Leverage Data, collaboration, and innovation to Accelerate Research. But Fast Growth, Growing Security Threats and a Complex Research Environment Bring Risks Without IT.";
@@ -68,7 +68,7 @@ export default function LifeScienceSections() {
 
     <section className={s.mission} aria-labelledby="life-mission-heading"><div className={s.missionCopy}><span className={s.eyebrow}>CHALLENGES</span><h2 id="life-mission-heading" className={s.title}>Challenges Facing <br />Life Sciences <br /><em>Technology Solutions</em></h2><p>{challengeText}</p><div className={s.missionActions}><Link href="/contact-us" className={s.primary}>Contact Us <span aria-hidden="true">→</span></Link></div></div><div className={`${s.missionCards} ${s.fourCards}`}>{challenges.map(item => <div key={item.title} className={s.missionCard}>{item.image && <Image unoptimized src={item.image} alt={item.title} fill sizes="(max-width: 700px) 80vw, 25vw" />}<span className={s.missionShade} /><span className={s.missionContent}><span className={s.missionIcon}><MissionIcon name={item.icon} /></span><h3 className={s.cardTitle}>{item.title}</h3><span className={s.missionDescription}>{item.text}</span></span></div>)}</div></section>
 
-    <section className={s.discovery} aria-labelledby="life-discovery-heading"><div className={s.discoveryCopy}><span className={s.eyebrow}>WHY CAPYNGEN</span><h2 id="life-discovery-heading" className={s.title}>Why Capyngen for <br />Life Sciences <em>Software Development?</em></h2><p>Reliable healthcare platforms from clinical domain expertise combined with cutting-edge engineering:</p><div className={s.commitments}>{reasons.map(item => <span key={item}>{item}</span>)}</div><Link href="/contact-us" className={s.primary}>Contact Us <span aria-hidden="true">↗</span></Link></div><div className={s.discoveryCollage}><div className={s.hikerPhoto}><Image unoptimized src="/Life%20science/15.png" alt="Clinical domain expertise" fill sizes="(max-width: 700px) 65vw, 35vw" /><span>Clinical domain expertise.</span></div><div className={s.couplePhoto}><Image unoptimized src="/Life%20science/15.png" alt="Cutting-edge engineering" fill sizes="(max-width: 700px) 65vw, 35vw" /><span>Cutting-edge engineering.</span></div><span className={s.collageMark} aria-hidden="true">✳</span></div></section>
+    <section className={s.discovery} aria-labelledby="life-discovery-heading"><div className={s.discoveryCopy}><span className={s.eyebrow}>WHY CAPYNGEN</span><h2 id="life-discovery-heading" className={s.title}>Why Capyngen for <br />Life Sciences <em>Software Development?</em></h2><p>Reliable healthcare platforms from clinical domain expertise combined with cutting-edge engineering:</p><div className={s.commitments}>{reasons.map(item => <span key={item}>{item}</span>)}</div><Link href="/contact-us" className={s.primary}>Contact Us <span aria-hidden="true">↗</span></Link></div><div className={s.discoveryCollage}><div className={s.hikerPhoto}><Image unoptimized src="/Life%20science/updated/ls16.webp" alt="Clinical domain expertise" fill sizes="(max-width: 700px) 65vw, 35vw" /><span>Clinical domain expertise.</span></div><div className={s.couplePhoto}><Image unoptimized src="/Life%20science/updated/ls17.webp" alt="Cutting-edge engineering" fill sizes="(max-width: 700px) 65vw, 35vw" /><span>Cutting-edge engineering.</span></div><span className={s.collageMark} aria-hidden="true">✳</span></div></section>
 
     <section className={s.faq} aria-labelledby="life-faq-heading"><span className={s.eyebrow}>LIFE SCIENCE SOFTWARE DEVELOPMENT</span><h2 id="life-faq-heading" className={s.title}>Frequently Asked <em>Questions</em></h2><div className={s.faqList}>{faqs.map((item, i) => <details key={item.q} open={i === 0}><summary>{item.q}<span aria-hidden="true">+</span></summary><p>{item.a}</p></details>)}</div></section>
   </div>;

@@ -5,10 +5,19 @@ import Image from "next/image";
 import Link from "next/link";
 
 const looks = [
-  { src: "", alt: "Capyngen software products" },
-  { src: "", alt: "Capyngen SaaS platforms" },
-  { src: "", alt: "Capyngen enterprise applications" },
-  { src: "", alt: "Capyngen digital business solutions" },
+  { src: "/ABOUT%20US/hero/about-office-team.webp", alt: "Capyngen team member presenting a tablet dashboard to colleagues" },
+  { src: "/ABOUT%20US/hero/about-tech-lab.webp", alt: "Capyngen engineer working in the technology lab" },
+  { src: "/ABOUT%20US/hero/about-leadership.webp", alt: "Capyngen leadership team in the office" },
+  { src: "/ABOUT%20US/hero/about-whiteboard.webp", alt: "Capyngen team planning on a glass whiteboard" },
+  { src: "/ABOUT%20US/hero/about-client-meeting.webp", alt: "Capyngen consultant in a client meeting" },
+];
+
+const cardLayout = [
+  "hidden md:block h-[54%]",
+  "h-[70%]",
+  "h-full",
+  "h-[72%]",
+  "hidden md:block h-[52%]",
 ];
 
 export default function CompanyFashionHero() {
@@ -28,7 +37,27 @@ export default function CompanyFashionHero() {
           </h1>
         </div>
 
-        <div className="relative mx-auto mt-7 grid h-[360px] w-full max-w-[1180px] grid-cols-[1fr_1.45fr_1fr] items-center gap-2 sm:h-[430px] sm:gap-4 md:grid-cols-[1fr_1fr_1.45fr_1fr_1fr] lg:mt-2 lg:min-h-0 lg:flex-1 lg:gap-5"><Image unoptimized src="/ABOUT%20US/1.png" alt="About Capyngen" fill sizes="(max-width: 1023px) 100vw, 60vw" className="object-contain object-center" /></div>
+        <div className="relative mx-auto mt-7 grid h-[300px] w-full max-w-[1440px] grid-cols-[1fr_1.45fr_1fr] items-center gap-3 sm:h-[400px] sm:gap-4 md:grid-cols-[1fr_1fr_1.45fr_1fr_1fr] lg:mt-5 lg:h-auto lg:min-h-[300px] lg:flex-1 lg:gap-5">
+          <p aria-hidden="true" className="absolute -top-2 right-[2%] hidden max-w-[150px] text-[9px] leading-[1.25] font-bold tracking-[.04em] text-[#1d2b32] uppercase xl:block">
+            Software products, SaaS platforms &amp; enterprise applications
+          </p>
+          {visibleLooks.map((look, index) => (
+            <figure
+              key={look.src}
+              className={`relative w-full overflow-hidden rounded-xl bg-[#e8eef0] shadow-[0_18px_40px_-18px_rgba(22,26,28,.45)] ring-1 ring-black/5 transition-[height] duration-500 ${cardLayout[index]}`}
+            >
+              <Image
+                unoptimized
+                src={look.src}
+                alt={look.alt}
+                fill
+                priority={index === 2}
+                sizes={index === 2 ? "(max-width: 767px) 50vw, 32vw" : "(max-width: 767px) 25vw, 18vw"}
+                className="object-cover object-center transition-transform duration-700 hover:scale-[1.04]"
+              />
+            </figure>
+          ))}
+        </div>
 
         <div className="relative z-10 mt-5 grid items-end gap-5 sm:grid-cols-[1fr_auto_1fr] lg:mt-2">
           <div className="flex items-start gap-3 sm:justify-self-start">

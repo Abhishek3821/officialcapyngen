@@ -5,19 +5,19 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 
 const projects = [
   {
-    image: "/home/18.jpg", id: "futureco", title: ["Capyngen", "CRM Platform"],
+    image: "/home/capyngen-crm-platform.webp", id: "futureco", title: ["Capyngen", "CRM Platform"],
     description: "An innovative CRM platform created with a focus on scalable architecture and intelligent automation for Top IT Companies clients.",
-    alt: "Customer relationship management dashboard with customer and sales data",
+    alt: "CRM platform illustration connecting customers, communication and business analytics",
   },
   {
-    image: "/home/43.jpg", id: "infinity-green", title: ["Capyngen", "AI Analytics"],
+    image: "/home/capyngen-ai-analytics.webp", id: "infinity-green", title: ["Capyngen", "AI Analytics"],
     description: "A unique analytics engine powered by machine learning, combining real-time insights with predictive modelling.",
-    alt: "Analyst reviewing real-time business performance dashboards",
+    alt: "An AI assistant beside a laptop representing intelligent business analytics",
   },
   {
-    image: "/home/56.jpg", id: "renewasphere", title: ["Capyngen", "WebTrader"],
+    image: "/home/capyngen-webtrader.webp", id: "renewasphere", title: ["Capyngen", "WebTrader"],
     description: "A high-performance web platform built for Top software companies standards, with real-time data and secure execution.",
-    alt: "Trader analysing market charts on multiple screens",
+    alt: "A trading workstation displaying live market charts beside a city skyline",
   },
 ];
 

@@ -37,11 +37,11 @@ export default function StrategicFinance({ id = "strategic-finance", headingId =
             </div>
             <div className={styles.collageColumn}>
               <span className={styles.yearTop}>20</span>
-              <Photo src="/images/seo/banking-friends.webp" alt="Friends sharing an idea and looking ahead together" className={styles.strategyPortrait} />
+              <Photo src="/home/40.jpg" alt="Technology partners discussing business strategy and innovation" className={styles.strategyPortrait} />
             </div>
             <div className={styles.collageColumn}><div className={styles.growthDisc}><GrowthArrow /></div></div>
             <div className={styles.collageColumn}>
-              <Photo src="/images/seo/business-card.webp" alt="A professional considering the next step for his business" className={styles.strategyLastPhoto} />
+              <Photo src="/home/43.jpg" alt="Business professional reviewing analytics and growth opportunities" className={styles.strategyLastPhoto} />
             </div>
           </div>
           <aside className={styles.strategySide}>

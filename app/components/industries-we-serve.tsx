@@ -19,8 +19,8 @@ const industries = [
   {
     "label": "Fintech",
     "description": "Fintech companies operate under tight security and compliance requirements while racing to launch new products. Capyngen builds biometric-enabled mobile apps, payment systems, and account management platforms that meet these demands. Our fintech delivery is backed by the engineering depth of a Top IT Company Software team.",
-    "image": "/images/e-commerce/generated-v1/11-payment-confirmation.webp",
-    "alt": "Mobile payment confirmation beside a contactless card terminal and transaction dashboard"
+    "image": "/home/28.jpg",
+    "alt": "Secure digital payment and financial transaction technology"
   },
   {
     "label": "Healthcare",

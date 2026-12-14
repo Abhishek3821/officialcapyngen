@@ -19,9 +19,10 @@
 .inlineIcon { display: inline-flex; align-items: center; justify-content: center; width: 37px; height: 37px; margin: 0 5px; border-radius: 9px; background: linear-gradient(135deg, #a2cdb1, #2e8557); color: #e6f6e1; vertical-align: middle; box-shadow: inset 0 0 5px #ffffff52; }
 .inlineIcon svg { width: 21px; height: 21px; }
 .powerHeader > p { max-width: 1050px; margin: 25px auto 0; font-size: clamp(15px, 1.7vw, 22px); line-height: 1.5; color: #666e63; }
-.solarHome { position: relative; min-height: 490px; margin-top: 38px; overflow: hidden; border-radius: 22px; background: #a2b290; }
-.solarHome > .image { object-position: center 43%; }
-.homeBenefits { position: absolute; bottom: 20px; left: 20px; right: 20px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; }
+.solarHome { position: relative; margin-top: 38px; overflow: hidden; border-radius: 22px; background: #f3f7f2; }
+.teamPhoto { aspect-ratio: 5535 / 3116; }
+.teamPhoto .image { object-fit: contain; }
+.homeBenefits { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; padding: 20px; }
 .homeBenefits article { min-height: 160px; padding: 20px 22px; border: 1px solid #e6eee1; border-radius: 12px; background: #fffffff7; }
 .homeBenefits article > span { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 7px; background: #edf4e4; color: #73976b; }
 .homeBenefits article svg { width: 19px; height: 19px; }
@@ -29,8 +30,9 @@
 .homeBenefits p { max-width: 330px; margin-top: 9px; color: #9aaa8e; font-size: 11px; line-height: 1.7; }
 .solarAbout { padding: 40px 0 60px; background: #fff; color: #214e4d; }
 .solarAboutGrid { display: grid; grid-template-columns: .8fr 1.2fr; align-items: stretch; gap: 55px; }
-.solarPhotos { display: grid; grid-template-rows: repeat(3, 1fr); gap: 15px; }
-.solarPhotos > .photo { min-height: 180px; border-radius: 14px; }
+.solarPhotos { display: grid; align-items: center; }
+.solarPhotos > .photo { width: 100%; aspect-ratio: 8882 / 5921; border-radius: 14px; background: #fff; }
+.solarPhotos .image { object-fit: contain; }
 .solarAboutCopy { padding-top: 3px; }
 .solarAboutCopy h2 { margin-top: 15px; font-size: clamp(29px, 3.1vw, 43px); font-weight: 600; line-height: 1.08; letter-spacing: -.045em; }
 .solarAboutCopy h2 > span { color: #37a45c; }
@@ -162,7 +164,7 @@
   .businessGrid article { gap: 17px; }
   .businessGrid article > div:last-child { padding: 20px 17px 20px 0; }
   .businessGrid h3 { font-size: 15px; }
-  .homeBenefits { gap: 12px; left: 15px; right: 15px; bottom: 15px; }
+  .homeBenefits { gap: 12px; padding: 15px; }
   .homeBenefits article { padding: 18px; }
   .homeBenefits h3 { font-size: 17px; }
   .solarAboutGrid { gap: 35px; }
@@ -211,8 +213,7 @@
   .homeBenefits article { padding: 16px; }
   .homeBenefits p { font-size: 10px; }
   .solarAboutGrid { grid-template-columns: 1fr; }
-  .solarPhotos { grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr; }
-  .solarPhotos > .photo { min-height: 200px; }
+  .solarPhotos { width: min(100%, 600px); margin-inline: auto; }
   .solarAboutCopy h2 { font-size: 40px; }
   .solarAboutCopy h2 br { display: none; }
   .solarFeatures h3 { font-size: 17px; }
@@ -267,16 +268,14 @@
   .inlineIcon svg { width: 16px; height: 16px; }
   .powerHeader > p { font-size: 14px; line-height: 1.7; margin-top: 21px; }
   .powerHeader > p br { display: none; }
-  .solarHome { display: flex; flex-direction: column; justify-content: flex-end; min-height: 760px; margin-top: 25px; padding-top: 260px; border-radius: 18px; }
-  .solarHome > .image { object-position: 64% top; }
+  .solarHome { margin-top: 25px; border-radius: 18px; }
   .homeBenefits { position: relative; inset: auto; grid-template-columns: 1fr; gap: 11px; padding: 12px; }
   .homeBenefits article { min-height: auto; padding: 17px; }
   .homeBenefits article > span { float: left; margin-right: 12px; }
   .homeBenefits h3 { margin-top: 4px; font-size: 18px; }
   .homeBenefits p { clear: both; padding-top: 9px; margin-top: 0; max-width: 100%; font-size: 11px; }
   .solarAbout { padding-block: 15px 40px; }
-  .solarPhotos { gap: 10px; }
-  .solarPhotos > .photo { min-height: 160px; border-radius: 10px; }
+  .solarPhotos > .photo { border-radius: 10px; }
   .solarAboutGrid { gap: 27px; }
   .solarAboutCopy h2 { font-size: 33px; }
   .solarAboutCopy > p:not(:first-child) { font-size: 12px; margin-top: 18px; }
@@ -350,5 +349,3 @@
   .burgerPhoto, .ingredientsPhoto { border-radius: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { .container * { transition: none !important; } }
-
-.solarPhotos{background:url("/SMM/13.png") center/contain no-repeat}.solarPhotos .photo{background:transparent}

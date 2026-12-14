@@ -51,7 +51,7 @@ export default function Home() {
       <ProjectShowcase />
       <PhotoCollage />
       <HomeNews />
-      <CleaningCta content={cta} image={{ src: "/home/16.jpg", alt: "Business leaders and technology specialists planning digital growth together" }} />
+      <CleaningCta content={cta} image={{ src: "/home/ready-to-make-hd.webp", alt: "A technology team planning a digital project together around a laptop", unoptimized: true }} />
       <HomeFaq />
     </main>
     <Footer />

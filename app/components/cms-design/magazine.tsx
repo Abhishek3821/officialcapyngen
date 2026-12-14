@@ -43,7 +43,7 @@ function Photo({ src, alt, className = "", preload = false }: { src: string; alt
 export default function Magazine() {
   return <>
     <section id="cms-design-hero" className={styles.hero} aria-labelledby="cms-hero-heading">
-      <Image unoptimized src="/cms/1.png" alt="Woman with sunglasses holding a magazine on a sunlit city street" fill preload sizes="100vw" className={styles.heroImage} />
+      <Image unoptimized src="/cms/cms%20banner.jpg.jpeg" alt="Woman with sunglasses holding a magazine on a sunlit city street" fill preload sizes="100vw" className={styles.heroImage} />
       <div className={styles.heroShade} />
       <div className={styles.heroInner}><p className={styles.eyebrow}>Best CMS Design Company in India</p><h1 id="cms-hero-heading">Best CMS<br />Website Design<br />Services</h1><p className={styles.heroDescription}>Capyngen, Best CMS Design Company in India notices the advancement of services in the other domains also.</p><div className={styles.heroActions}><a href="#cms-services" className={styles.goldButton}>CMS Web Design Services <Arrow /></a><a href="#cms-why" className={styles.outlineButton}><span aria-hidden="true">◉</span> Why Choose Capyngen</a></div><div className={styles.trust}><span><span aria-hidden="true">♧</span> Safe</span><span><span aria-hidden="true">◇</span> Scalable</span><span><span aria-hidden="true">◎</span> World-class</span></div></div>
       <p className={styles.heroScript} aria-hidden="true">Trusted<br />Partner &amp;<br />Digital Leader ♡</p>

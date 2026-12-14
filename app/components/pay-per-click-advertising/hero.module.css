@@ -46,7 +46,7 @@
 @media (max-width: 800px) {
   .scene { height: auto; min-height: 0; container-type: normal; display: flex; flex-direction: column; padding-bottom: 30px; }
   .photo { position: relative; inset: auto; height: 430px; }
-  .image { object-position: center top; }
+  .image { object-position: right center; }
   .connectionCard { top: 205px; left: 5%; padding: 12px; gap: 9px; }
   .audienceCard { top: 330px; right: 5%; padding: 12px; gap: 9px; }
   .connectionCard strong, .audienceCard strong { font-size: 12px; }
@@ -59,7 +59,7 @@
 }
 @media (max-width: 480px) {
   .photo { height: 345px; }
-  .image { object-position: 52% top; }
+  .image { object-position: right center; }
   .connectionCard { top: 165px; }
   .audienceCard { top: 265px; right: 4%; }
   .peopleIcon { width: 30px; height: 30px; }

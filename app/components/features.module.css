@@ -1,0 +1,17 @@
+.section {
+  background:
+    radial-gradient(ellipse at 18% 10%, #e7f1fe 0%, transparent 55%),
+    radial-gradient(ellipse at 78% 30%, #a9d0fa 0%, transparent 60%),
+    linear-gradient(145deg, #d3e5fb 0%, #b6d7fa 48%, #83bdf5 100%);
+}
+
+.graphic {
+  mask-image:
+    linear-gradient(to right, transparent, #000 12%, #000 88%, transparent),
+    linear-gradient(to bottom, transparent, #000 10%, #000 88%, transparent);
+  mask-composite: intersect;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent, #000 12%, #000 88%, transparent),
+    linear-gradient(to bottom, transparent, #000 10%, #000 88%, transparent);
+  -webkit-mask-composite: source-in;
+}

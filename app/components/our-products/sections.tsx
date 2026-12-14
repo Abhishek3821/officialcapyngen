@@ -1,6 +1,6 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ORINITE_URL, productFacts, products, reasons } from "./data";
-import { ProductMockup, SuiteMockup } from "./mockups";
 
 const external = { target: "_blank", rel: "noreferrer" } as const;
 
@@ -58,7 +58,7 @@ export function ProductsHero() {
             {[["03", "Products"], ["01", "Unified brand"], ["SaaS", "Delivery model"]].map(([value, label]) => <div key={label} className="px-4 first:pl-0"><dt className="sr-only">{label}</dt><dd className="text-[clamp(26px,2.6vw,38px)] font-semibold tracking-[-.04em]">{value}</dd><dd className="mt-1 text-xs text-white/55">{label}</dd></div>)}
           </dl>
         </div>
-        <div className="lg:pl-6"><SuiteMockup /></div>
+        <div className="lg:pl-6"><Image unoptimized src="/our%20product/updated/p1.webp" alt="Orinite product suite with HRMS, CRM and business management across desktop, laptop and tablet" width={1672} height={941} preload sizes="(max-width: 1023px) 95vw, 600px" className="h-auto w-full rounded-2xl shadow-[0_30px_80px_-20px_rgba(15,23,42,.35)]" /></div>
       </div>
     </section>
   );
@@ -101,18 +101,8 @@ export function OriniteBrand() {
   return (
     <section aria-labelledby="orinite-heading" className="overflow-hidden bg-white">
       <div className="mx-auto grid max-w-[1320px] items-center gap-14 px-5 py-16 sm:px-8 lg:grid-cols-2 lg:gap-20 lg:py-24">
-        <div aria-hidden="true" className="relative mx-auto aspect-square w-full max-w-[480px]">
-          <div className="absolute inset-0 rounded-full border border-dashed border-[#c7d2fe]" />
-          <div className="absolute inset-[16%] rounded-full border border-[#e0e7ff]" />
-          <div className="absolute inset-[32%] flex flex-col items-center justify-center rounded-full bg-linear-to-br from-[#0b1530] to-[#1e2a5a] text-white shadow-[0_30px_70px_-20px_rgba(30,42,90,.6)]">
-            <span className="flex size-12 items-center justify-center rounded-2xl bg-linear-to-br from-[#2dd4bf] to-[#6366f1] text-xl font-bold">O</span>
-            <span className="mt-3 text-xl font-semibold tracking-[-.03em]">Orinite</span>
-            <span className="text-[10px] tracking-[.2em] text-white/50 uppercase">SaaS Platform</span>
-          </div>
-          {products.map((product, i) => {
-            const pos = ["top-[2%] left-1/2 -translate-x-1/2", "bottom-[12%] left-[-2%]", "bottom-[12%] right-[-2%]"][i];
-            return <div key={product.key} className={`absolute ${pos} flex items-center gap-2.5 rounded-2xl border border-[#e8ecf3] bg-white px-3.5 py-2.5 shadow-[0_14px_34px_-14px_rgba(15,23,42,.3)]`}><span className={`flex size-9 items-center justify-center rounded-xl ${product.accent.soft} ${product.accent.text}`}><ModuleIcon product={product.key} className="size-5" /></span><span className="text-sm font-semibold whitespace-nowrap text-[#0b1530]">{product.name.replace("Orinite ", "")}</span></div>;
-          })}
+        <div className="relative mx-auto w-full max-w-[480px]">
+          <Image unoptimized src="/our%20product/updated/p2.webp" alt="Orinite unified brand for HRMS, CRM and business management solutions" width={1672} height={941} sizes="(max-width: 1023px) 95vw, 480px" className="h-auto w-full rounded-2xl" />
         </div>
         <div>
           <p className={`${eyebrow} text-[#0f9f8f]`}>Meet Orinite</p>
@@ -144,7 +134,7 @@ export function ProductDetails() {
           {products.map((product, index) => (
             <article key={product.key} id={`orinite-${product.key}`} aria-labelledby={`${product.key}-heading`} className="scroll-mt-[calc(var(--site-header-height)+16px)] overflow-hidden rounded-[32px] border border-[#e3e8f0] bg-white shadow-[0_20px_60px_-30px_rgba(15,23,42,.25)]">
               <div className={`grid items-center gap-10 p-6 sm:p-10 lg:grid-cols-2 lg:gap-14 lg:p-14 ${index % 2 ? "lg:[&>*:first-child]:order-2" : ""}`}>
-                <div className={`rounded-3xl p-4 sm:p-8 ${product.accent.soft}`}><ProductMockup product={product.key} /></div>
+                <div className={`rounded-3xl p-4 sm:p-8 ${product.accent.soft}`}><Image unoptimized src={`/our%20product/updated/p${index + 3}.webp`} alt={`${product.name} — ${product.tagline}`} width={1672} height={941} sizes="(max-width: 1023px) 90vw, 500px" className="h-auto w-full rounded-2xl" /></div>
                 <div>
                   <div className="flex items-center gap-3">
                     <span className={`flex size-12 items-center justify-center rounded-2xl ${product.accent.solid} text-white shadow-lg`}><ModuleIcon product={product.key} /></span>

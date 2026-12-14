@@ -6,12 +6,12 @@ import { useEffect, useRef, useState } from "react";
 import styles from "./hero.module.css";
 
 const places = [
-  { title: "Enterprise Network & IT Solutions", subtitle: "Resilient IT backbones", image: "/ENTERPRISE%20SOLUTIONS/ENTERPRISE%20SOLUTIONS%201.png", background: "/ENTERPRISE%20SOLUTIONS/ENTERPRISE%20SOLUTIONS%201.png" },
-  { title: "Enterprise Cloud Solutions", subtitle: "Innovative cloud ecosystems", image: "/ENTERPRISE%20SOLUTIONS/2.png", background: "/ENTERPRISE%20SOLUTIONS/2.png" },
-  { title: "Enterprise Application Solutions", subtitle: "Custom-built applications", image: "/ENTERPRISE%20SOLUTIONS/3.png", background: "/ENTERPRISE%20SOLUTIONS/3.png" },
-  { title: "Enterprise Security Solutions", subtitle: "Zero-Trust Enterprise Security", image: "/ENTERPRISE%20SOLUTIONS/4.png", background: "/ENTERPRISE%20SOLUTIONS/4.png" },
-  { title: "Enterprise Consulting Services", subtitle: "Strategic architecture planning", image: "/ENTERPRISE%20SOLUTIONS/5.png", background: "/ENTERPRISE%20SOLUTIONS/5.png" },
-  { title: "Enterprise Data & Analytics Solutions", subtitle: "Intelligent analytics", image: "/ENTERPRISE%20SOLUTIONS/6.png", background: "/ENTERPRISE%20SOLUTIONS/6.png" },
+  { title: "Enterprise Network & IT Solutions", subtitle: "Resilient IT backbones", image: "/ENTERPRISE%20SOLUTIONS/updated/ep2.webp", background: "/ENTERPRISE%20SOLUTIONS/updated/ep1.webp" },
+  { title: "Enterprise Cloud Solutions", subtitle: "Innovative cloud ecosystems", image: "/ENTERPRISE%20SOLUTIONS/updated/ep3.webp", background: "/ENTERPRISE%20SOLUTIONS/updated/ep3.webp" },
+  { title: "Enterprise Application Solutions", subtitle: "Custom-built applications", image: "/ENTERPRISE%20SOLUTIONS/updated/ep4.webp", background: "/ENTERPRISE%20SOLUTIONS/updated/ep4.webp" },
+  { title: "Enterprise Security Solutions", subtitle: "Zero-Trust Enterprise Security", image: "/ENTERPRISE%20SOLUTIONS/updated/ep5.webp", background: "/ENTERPRISE%20SOLUTIONS/updated/ep5.webp" },
+  { title: "Enterprise Consulting Services", subtitle: "Strategic architecture planning", image: "/ENTERPRISE%20SOLUTIONS/updated/ep6.webp", background: "/ENTERPRISE%20SOLUTIONS/updated/ep6.webp" },
+  { title: "Enterprise Data & Analytics Solutions", subtitle: "Intelligent analytics", image: "/ENTERPRISE%20SOLUTIONS/updated/ep7.webp", background: "/ENTERPRISE%20SOLUTIONS/updated/ep7.webp" },
 ];
 
 export default function EnterpriseHero() {

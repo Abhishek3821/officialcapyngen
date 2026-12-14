@@ -1,0 +1,5 @@
+Tool: built-in image_gen, using the imagegen skill.
+Edit target: public/SMM/READY TO MAKE.jpg.
+Final asset: public/home/ready-to-make-hd.webp (1311 x 1200 pixels).
+
+Use case: identity-preserve / photo restoration. Edit target: the supplied original low-resolution photograph, not a screenshot. Project asset: homepage CTA photo. Restore and reconstruct this same candid technology team collaboration photograph at high resolution, ideally at least 2048 pixels wide, maintaining its near-square 735:672 composition. Preserve the same five adults, their faces and appearances, poses, clothing, seating positions, laptops, table, whiteboard, windows, plants and warm sunset lighting. Recover natural fine detail and clarity in faces, hair, fabric, laptops and office background; reduce softness and compression artifacts. Keep realistic photographic texture, natural skin, restrained sharpening, no artificial HDR. Preserve the original scene and framing; do not add people, logos, text overlays, frames, graphic elements or a different setting. The photo will be shown large in an existing website CTA; output only the restored photograph.

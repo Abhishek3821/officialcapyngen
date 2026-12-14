@@ -340,7 +340,7 @@
 }
 .galleryHeader > a { white-space: nowrap; }
 
-.cultureGrid{background:url("/ENTERPRISE%20SOLUTIONS/10.png") center/contain no-repeat}.cultureGrid img{visibility:hidden}.galleryCard{background:transparent}
+.cultureGrid{background:none}.galleryCard{background:transparent}
 
 .phones{position:relative;display:block;background:none}
 

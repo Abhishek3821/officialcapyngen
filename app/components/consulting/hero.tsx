@@ -5,10 +5,10 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import s from "./hero.module.css";
 
 const destinations = [
-  { name: "Custom IT Consulting", location: "No cookie-cutter solutions", image: "/consulting/1.png" },
-  { name: "Business Consulting Solutions", location: "Strategy to execution", image: "/consulting/2.png" },
-  { name: "IT Consulting Services", location: "Your technology path", image: "/consulting/3.png" },
-  { name: "Enterprise Consulting Company", location: "Multi-system transformation", image: "/consulting/4.png" },
+  { name: "Custom IT Consulting", location: "No cookie-cutter solutions", image: "/consulting/updated/ci.webp" },
+  { name: "Business Consulting Solutions", location: "Strategy to execution", image: "/consulting/updated/c2.webp" },
+  { name: "IT Consulting Services", location: "Your technology path", image: "/consulting/updated/c3.webp" },
+  { name: "Enterprise Consulting Company", location: "Multi-system transformation", image: "/consulting/updated/c4.webp" },
 ];
 
 export default function ConsultingHero() {

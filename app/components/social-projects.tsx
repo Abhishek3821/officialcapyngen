@@ -2,15 +2,15 @@ import Image from "next/image";
 
 // Used by the e-commerce design page.
 const posts = [
-  { image: "/images/brands-shine/floral.webp", alt: "A fashion model wearing a bold yellow outfit", background: "#f2ac50", headline: "SALE", label: "Auto alerts for any sale", variant: "launch" },
-  { image: "/images/web-development/portrait.webp", alt: "A beauty portrait with blue and lilac lighting", background: "#c4e7e3", headline: "QUICK LOAD", label: "Nobody wants to wait!", variant: "editorial" },
-  { image: "/images/web-development/product.webp", alt: "A minimal beauty product styled in soft light", background: "#f3bacc", headline: "EASY CHECKOUT", label: "Simple and quick", variant: "product" },
-  { image: "/images/brands-shine/blue.webp", alt: "A fashion portrait with sunglasses and a burgundy coat", background: "#f5a76d", headline: "Safe cart", label: "Capyngen / India", variant: "quote" },
-  { image: "/images/hero-woman.jpg", alt: "A beauty editorial portrait beside glowing studio lights", background: "#e9d4d5", headline: "24x7 OPEN", label: "Capyngen.", variant: "moment" },
-  { image: "/images/brands-shine/green.webp", alt: "A playful streetwear portrait in a bright red sweatshirt", background: "#c2d5b5", headline: "Tailored Cost", label: "Mobile Responsive", variant: "stickers" },
-  { image: "/images/brands-shine/coral.webp", alt: "A fashion campaign featuring a pastel-blue outfit", background: "#e1c7ea", headline: "B2C", label: "Fully integrated B2C solution", variant: "collage" },
-  { image: "/images/web-development/portrait.webp", alt: "A contemporary portrait with blue-toned beauty lighting", background: "#c6b2e9", headline: "more security", label: "More Security", variant: "playful" },
-  { image: "/images/hero-woman.jpg", alt: "An expressive portrait in warm studio light", background: "#92cbdc", headline: "ADVANCED TECHNOLOGY", label: "CAPYNGEN", variant: "beauty" },
+  { image: "/ecommerce-design/11.jpg", alt: "A customer browsing products and offers on a mobile storefront", background: "#f2ac50", headline: "SALE", label: "Auto alerts for any sale", variant: "launch" },
+  { image: "/ecommerce-design/12.jpg", alt: "A shopping cart and packages beside an ecommerce laptop dashboard", background: "#c4e7e3", headline: "QUICK LOAD", label: "Nobody wants to wait!", variant: "editorial" },
+  { image: "/ecommerce-design/13.jpg", alt: "An AI shopping assistant with an online storefront and shopping cart", background: "#f3bacc", headline: "EASY CHECKOUT", label: "Simple and quick", variant: "product" },
+  { image: "/ecommerce-design/14.jpg", alt: "Ecommerce blocks representing worldwide shopping, mobile access and delivery", background: "#f5a76d", headline: "Safe cart", label: "Capyngen / India", variant: "quote" },
+  { image: "/ecommerce-design/15.jpg", alt: "A connected retail store with mobile access and business analytics", background: "#e9d4d5", headline: "24x7 OPEN", label: "Capyngen.", variant: "moment" },
+  { image: "/ecommerce-design/16.jpg", alt: "A business owner planning online store sales and growth", background: "#c2d5b5", headline: "Tailored Cost", label: "Mobile Responsive", variant: "stickers" },
+  { image: "/ecommerce-design/17.jpg", alt: "An online business connecting storefronts, customers and marketing channels", background: "#e1c7ea", headline: "B2C", label: "Fully integrated B2C solution", variant: "collage" },
+  { image: "/ecommerce-design/18.jpg", alt: "A coordinated ecommerce storefront on desktop and mobile screens", background: "#c6b2e9", headline: "more security", label: "More Security", variant: "playful" },
+  { image: "/ecommerce-design/19.jpg", alt: "A team planning an ecommerce website with an online shopping interface", background: "#92cbdc", headline: "ADVANCED TECHNOLOGY", label: "CAPYNGEN", variant: "beauty" },
 ];
 
 function SocialPost({ post }: { post: (typeof posts)[number] }) {

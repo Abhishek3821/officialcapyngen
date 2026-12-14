@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const photos = {
   building: "/home/22.jpg",
-  gardenHome: "/home/9.jpg",
+  gardenHome: "/home/16.jpg",
   modernHome: "/home/24.jpg",
   kitchen: "/home/25.jpg",
 };

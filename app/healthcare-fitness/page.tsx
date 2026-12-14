@@ -20,4 +20,4 @@ const ctaContent: CtaContent = {
   visualNote: "HIPAA-compliant healthcare and fitness software solutions for patient care, efficiency, and member retention.",
 };
 
-export default function HealthcarePage(){return <><Navbar/><HealthcareExperience/><CleaningCta content={ctaContent} showPhoto={false} /><Footer/></>;}
+export default function HealthcarePage(){return <><Navbar/><HealthcareExperience/><CleaningCta content={ctaContent} image={{src:"/Healthcare%20care/updated/h24.webp",alt:"Healthcare and fitness specialist planning personalised nutrition and wellness"}} /><Footer/></>;}

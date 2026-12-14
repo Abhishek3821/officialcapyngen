@@ -4,12 +4,12 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
 const projects = [
-  { name: "E-Commerce Platform", location: "Retail solutions", photo: "/home/17.jpg" },
-  { name: "CRM System", location: "Enterprise client", photo: "/home/18.jpg" },
+  { name: "E-Commerce Platform", location: "Retail solutions", photo: "/home/02.png" },
+  { name: "CRM System", location: "Enterprise client", photo: "/home/crm-system.webp" },
   { name: "Mobile App", location: "Fintech startup", photo: "/home/19.jpg" },
-  { name: "Web Platform", location: "Healthcare provider", photo: "/home/30.jpg" },
-  { name: "AI Solution", location: "Logistics company", photo: "/home/36.jpg" },
-  { name: "Custom Software", location: "Manufacturing firm", photo: "/home/32.jpg" },
+  { name: "Web Platform", location: "Healthcare provider", photo: "/home/03.png" },
+  { name: "AI Solution", location: "Logistics company", photo: "/home/ai-solution.webp" },
+  { name: "Custom Software", location: "Manufacturing firm", photo: "/home/06.png" },
 ];
 
 export default function Projects() {

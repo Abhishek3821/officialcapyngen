@@ -86,10 +86,6 @@ export default function Adventure() {
   return (
     <section aria-labelledby="adventure-heading" className="overflow-hidden bg-[#f5f3eb] px-5 py-10 sm:px-7 sm:py-14 lg:px-12 lg:py-16">
       <div className="mx-auto max-w-[1320px]">
-        <div className="mb-7 flex items-center justify-between gap-4 border-b border-[#d9ddcf] pb-4 text-[9px] font-medium tracking-[.16em] text-[#7f8676] uppercase sm:mb-9 sm:text-[10px]">
-          <span className="flex items-center gap-2.5"><span aria-hidden="true" className="size-1.5 rounded-full bg-[#b89044]" />Make technology a strength</span>
-          <span className="hidden sm:block">Capyngen / Build it properly</span>
-        </div>
         <div className="grid grid-cols-1 items-center gap-9 md:grid-cols-[minmax(0,1.12fr)_minmax(0,1fr)] md:gap-9 lg:gap-16">
           <AdventureCarousel />
           <div className="order-first min-w-0 md:order-none">

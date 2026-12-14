@@ -54,8 +54,8 @@ const projects = [
   {
     name: "Long-Term Support",
     description: "We stay involved after go-live with training, maintenance, and continuous improvement, because a successful launch is only the beginning of a good system.",
-    photo: "/home/15.jpg",
-    alt: "Software engineer maintaining and improving application code",
+    photo: "/home/44.jpg",
+    alt: "Technology team reviewing ongoing improvements and business growth",
     image: [34, 71, 15, 23], note: [18, 81, 15], align: "right",
   },
 ];

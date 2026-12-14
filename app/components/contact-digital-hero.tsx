@@ -11,11 +11,11 @@ function Starburst() {
 
 function BalanceCard() {
   return (
-    <div className="absolute right-[3%] bottom-[5%] w-[60%] max-w-[300px] rounded-[18px] bg-white px-4 pt-4 pb-3 shadow-[0_14px_35px_#161b1b30] sm:right-[4%] sm:bottom-[6%] sm:px-5 sm:pt-5">
+    <div className="grid grid-cols-[minmax(0,1fr)_100px] items-center gap-3 rounded-[18px] border border-[#ece7e2] bg-white p-4 shadow-[0_8px_24px_#161b1b0d] sm:grid-cols-[minmax(0,1fr)_120px] sm:px-5">
       <div className="flex items-end justify-between gap-2">
         <div><p className="text-[9px] text-[#96939a] sm:text-[11px]">From first hello</p><p className="mt-1 text-[clamp(16px,1.7vw,24px)] leading-tight font-semibold tracking-[-.05em] text-[#17191b]">to what comes next.</p></div>
       </div>
-      <svg aria-hidden="true" viewBox="0 0 250 105" className="mt-2 w-full"><path d="M5 91C29 85 35 47 57 48S87 73 106 66 131 42 151 52 169 20 192 16 229 29 246 40" fill="none" stroke="#202524" strokeWidth="2.3" strokeLinecap="round" /><path d="M137 67V101" stroke="#d8d6d3" strokeDasharray="3 4" /><circle cx="137" cy="54" r="5.5" fill="#ff895a" stroke="white" strokeWidth="2" /></svg>
+      <svg aria-hidden="true" viewBox="0 0 250 105" className="w-full"><path d="M5 91C29 85 35 47 57 48S87 73 106 66 131 42 151 52 169 20 192 16 229 29 246 40" fill="none" stroke="#202524" strokeWidth="2.3" strokeLinecap="round" /><path d="M137 67V101" stroke="#d8d6d3" strokeDasharray="3 4" /><circle cx="137" cy="54" r="5.5" fill="#ff895a" stroke="white" strokeWidth="2" /></svg>
     </div>
   );
 }
@@ -39,8 +39,10 @@ export default function ContactDigitalHero() {
             <div className="mt-6 flex flex-wrap items-center gap-3 lg:mt-7"><a href="#quote" className="inline-flex min-h-11 items-center justify-center rounded-full bg-[#ff895c] px-7 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#ed7040] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ff895c]">Get in touch</a><a href="#office-map" className="inline-flex min-h-11 items-center justify-center rounded-full border border-[#cbd0cb] bg-white px-7 py-2.5 text-sm font-medium text-[#202523] transition-colors hover:bg-[#f7f6f2] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ff895c]">Find our office</a></div>
             <Starburst />
           </div>
-          <div className="relative aspect-[1.22] min-w-0 overflow-hidden rounded-[24px] bg-[#e8ded1] sm:aspect-[1.3] md:aspect-auto md:min-h-[350px] lg:min-h-[min(55svh,450px)]">
-            <Image src="/images/contact-hero-portrait.webp" alt="A woman in a blue hoodie looking at her smartphone" fill priority sizes="(max-width: 767px) 100vw, 50vw" className="object-cover object-[center_18%]" />
+          <div className="w-full min-w-0 max-w-[440px] space-y-4 self-center justify-self-center">
+            <div className="overflow-hidden rounded-[24px] bg-[#2435b4]">
+              <Image src="/Contact%20us.jpg.jpeg" alt="An illustration of a finger pressing a keyboard key to start a digital conversation" width={736} height={736} preload sizes="(max-width: 479px) 100vw, 440px" className="block h-auto w-full" />
+            </div>
             <BalanceCard />
           </div>
         </div>

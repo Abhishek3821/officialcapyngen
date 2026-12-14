@@ -6,21 +6,7 @@ import { useState, useSyncExternalStore } from "react";
 import { industryRoutes } from "./navigation-data";
 
 function FooterLandscape() {
-  return (
-    <svg viewBox="0 0 1440 230" fill="none" aria-hidden="true" className="block h-auto min-h-[90px] w-full text-[#35084e]" preserveAspectRatio="xMidYMax slice">
-      <defs><linearGradient id="footer-shoe"><stop stopColor="#6d1b84" /><stop offset="1" stopColor="#a42b91" /></linearGradient></defs>
-      <path d="M0 159C120 181 170 216 291 161S453 83 546 111 647 112 738 153 899 224 1032 190 1234 140 1322 168 1393 174 1440 188V230H0Z" fill="currentColor" />
-      {[12, 37, 65, 271, 296, 323, 349, 685, 711, 740, 1012, 1040, 1072, 1132, 1156, 1180, 1370, 1405, 1430].map((x, index) => {
-        const y = index < 3 ? 155 : index < 7 ? 153 - (index - 3) * 12 : index < 10 ? 143 + (index - 7) * 6 : index < 13 ? 192 - (index - 10) * 8 : index < 16 ? 157 - (index - 13) * 8 : 172;
-        return <g key={x}><path d={`M${x} ${y}v-29m0 12-8-7m8 2 8-8`} stroke="currentColor" strokeWidth="3" /><circle cx={x} cy={y - 40} r={index % 3 === 0 ? 13 : 9} fill="currentColor" /><circle cx={x - 9} cy={y - 23} r="5" fill="currentColor" /><circle cx={x + 9} cy={y - 28} r="4" fill="currentColor" /></g>;
-      })}
-      {[{ x: 57, y: 125, w: 23, h: 47 }, { x: 726, y: 112, w: 22, h: 66 }, { x: 837, y: 151, w: 25, h: 46 }, { x: 888, y: 128, w: 23, h: 77 }, { x: 947, y: 170, w: 23, h: 41 }].map((building) => <g key={building.x}><path d={`M${building.x} ${building.y + building.h}v-${building.h}l${building.w / 2}-6 ${building.w / 2} 6v${building.h}Z`} fill="currentColor" />{Array.from({ length: Math.floor(building.h / 9) }, (_, row) => [0, 1, 2].map((col) => <rect key={`${row}-${col}`} x={building.x + 4 + col * 6} y={building.y + 4 + row * 9} width="3" height="5" fill="white" />))}</g>)}
-      <g stroke="currentColor"><circle cx="795" cy="148" r="34" strokeWidth="4" /><circle cx="795" cy="148" r="26" strokeWidth="1.5" />{Array.from({ length: 12 }, (_, i) => <g key={i} transform={`rotate(${i * 30} 795 148)`}><path d="M795 148v-29" strokeWidth="1.3" /><circle cx="795" cy="107" r="2.3" fill="currentColor" stroke="none" /></g>)}<path d="m781 193 14-45 15 45" strokeWidth="4" /></g>
-      <path d="M955 60c-14-20-36-5-32 12 4 18 22 34 28 43 8-9 28-27 30-43 3-18-14-28-26-12Z" fill="currentColor" /><path d="m949 113 4 7 4-7" stroke="currentColor" strokeWidth="1.5" />
-      <g transform="translate(88 139) rotate(7)"><path d="M0 12c13-1 24-23 29-29 10 13 24 21 50 23 18 2 39 12 64 10 9 12 7 21-6 26C92 53 28 47-4 37Z" fill="url(#footer-shoe)" stroke="currentColor" strokeWidth="3" /><path d="M-2 32c35 9 90 14 144 0M24-2c18 20 38 17 48 23s24 15 45 15M9 10c11 13 24 13 37 14" stroke="#f3def3" strokeWidth="2" /><path d="m48 5-4 8m13-5-4 8m14-4-4 8" stroke="white" strokeWidth="2" /></g>
-      <g transform="translate(1192 108) rotate(-8)"><path d="M0 24c18-4 42-7 59-30 10-11 17-4 13 6l-7 12c16 17 39 22 61 22l20-15 4 31c-38 18-99 20-145-1Z" fill="url(#footer-shoe)" stroke="currentColor" strokeWidth="3" /><path d="M6 43c51 21 103 18 140-2M50 8l-7 17m16-15-6 15m14-11-5 14" stroke="#fff" strokeWidth="5" strokeLinecap="round" /></g>
-    </svg>
-  );
+  return <Image unoptimized src="/footer.webp" alt="" aria-hidden="true" width={2048} height={768} sizes="100vw" className="block h-auto w-full" />;
 }
 
 const offerLinks = [
@@ -106,7 +92,7 @@ export default function Footer() {
   return (
     <footer id="contact" aria-label="Capyngen footer" className="relative isolate overflow-hidden bg-white pt-6 sm:pt-12">
       <FooterLandscape />
-      <div className="-mt-px bg-[#35084e] px-5 pt-10 pb-8 text-[#f3eaf6] sm:px-7 sm:pt-12 lg:px-12 lg:pt-16 lg:pb-10">
+      <div className="-mt-px bg-[#011747] px-5 pt-10 pb-8 text-[#f3eaf6] sm:px-7 sm:pt-12 lg:px-12 lg:pt-16 lg:pb-10">
         <div className="mx-auto max-w-[1280px]">
           <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)_minmax(0,1fr)_minmax(0,1.6fr)]">
             <div className="min-w-0 sm:col-span-2 lg:col-span-1">
@@ -160,7 +146,7 @@ export default function Footer() {
           </div>
 
           <div className="relative mt-14 border-t border-white/10 pt-10 lg:mt-16">
-            <a href="#top" aria-label="Back to top" className="absolute -top-6 left-1/2 flex size-12 -translate-x-1/2 items-center justify-center rounded-md border border-[#c969b5]/60 bg-[#35084e] text-[#e3a6ff] transition-colors hover:bg-[#4c1170] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#df9ddc]">
+            <a href="#top" aria-label="Back to top" className="absolute -top-6 left-1/2 flex size-12 -translate-x-1/2 items-center justify-center rounded-md border border-[#c969b5]/60 bg-[#011747] text-[#e3a6ff] transition-colors hover:bg-[#4c1170] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#df9ddc]">
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" className="size-5"><path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
             </a>
             <p className="text-sm leading-relaxed text-[#d5bddf]">Orinite is a proprietary software product brand owned, developed, and operated by Capyngen Private Limited.</p>

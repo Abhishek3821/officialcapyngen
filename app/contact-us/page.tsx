@@ -80,6 +80,16 @@ export default function ContactPage() {
             </div>
           </section>
 
+          <section id="bengaluru-office-map" aria-labelledby="bengaluru-office-heading" className="mt-10 grid overflow-hidden rounded-[24px] border border-[#e3ddd4] bg-white shadow-[0_12px_40px_#3d291308] md:grid-cols-[1fr_2fr]">
+            <div className="flex flex-col justify-center px-7 py-8 sm:px-8">
+              <p className="text-[10px] font-semibold tracking-[.16em] text-[#b56a3f] uppercase">Head Office</p>
+              <h2 id="bengaluru-office-heading" className="mt-4 text-[28px] leading-tight font-medium tracking-[-.05em]">Our Bengaluru<br className="hidden md:block" /> Office</h2>
+              <p className="mt-4 text-sm leading-[1.8] text-[#80766b]">SY No. 13/2, Location No. 8,<br />WeWork Cinnabar Hills,<br />Embassy Golf Links Business Park, Challaghatta,<br />Bengaluru - 560071, Karnataka, India</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=WeWork+Cinnabar+Hills+Embassy+Golf+Links+Business+Park+Challaghatta+Bengaluru+560071" target="_blank" rel="noreferrer" className="mt-6 inline-flex min-h-11 items-center gap-3 self-start rounded-full border border-[#e1d6c9] px-4 py-2 text-xs font-medium text-[#865233] transition-colors hover:bg-[#faf4ec] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f4772e]">Open in Google Maps <Arrow /></a>
+            </div>
+            <iframe title="Capyngen head office — WeWork Cinnabar Hills, Bengaluru" src="https://maps.google.com/maps?q=WeWork%20Cinnabar%20Hills%20Embassy%20Golf%20Links%20Business%20Park%20Challaghatta%20Bengaluru%20560071&z=15&output=embed" width="800" height="340" loading="lazy" referrerPolicy="no-referrer-when-downgrade" className="block h-[300px] w-full border-0 bg-[#e5eadd] md:h-full md:min-h-[340px]" />
+          </section>
+
           <section id="office-map" aria-labelledby="office-heading" className="mt-10 grid overflow-hidden rounded-[24px] border border-[#e3ddd4] bg-white shadow-[0_12px_40px_#3d291308] md:grid-cols-[1fr_2fr]">
             <div className="flex flex-col justify-center px-7 py-8 sm:px-8">
               <p className="text-[10px] font-semibold tracking-[.16em] text-[#b56a3f] uppercase">A place to connect</p>

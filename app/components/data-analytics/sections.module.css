@@ -28,4 +28,14 @@
 .faq{background:#f6f6fa;padding-top:75px;padding-bottom:90px;max-width:none}.faqList{display:grid;gap:12px;max-width:900px;margin:0 auto}.faqList details{background:#fff;border:1px solid #e6e8ea;border-radius:14px}.faqList summary{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:19px 23px;cursor:pointer;font-size:15px;font-weight:600;line-height:1.4;letter-spacing:-.02em;list-style:none}.faqList summary::-webkit-details-marker{display:none}.faqList summary span{display:grid;place-items:center;flex-shrink:0;width:28px;height:28px;border-radius:50%;background:var(--yellow);color:#fff;font-size:15px;transition:transform .2s}.faqList details[open] summary span{transform:rotate(45deg)}.faqList p{padding:0 23px 21px;margin:0;color:#6f7676;font-size:12px;line-height:1.8}
 @media(max-width:700px){.faq{padding-top:45px;padding-bottom:55px}.faqList{gap:10px}.faqList summary{padding:16px 17px;font-size:13px}.faqList p{padding:0 17px 17px;font-size:11px}}
 
-.welcomeCollage{background:url("/Data%20Analytics/2.png") center top/contain no-repeat}.welcomeCollage>.tallPhoto{visibility:hidden}.collageRight{background:transparent}
+.welcomeCollage{background:url("/Data%20Analytics/2d.png") center top/contain no-repeat}.welcomeCollage>.tallPhoto{visibility:hidden}.collageRight{background:transparent}
+
+/* Give the copy and image separate columns instead of overlapping layers. */
+@media(min-width:701px){
+  .heroInner{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(24px,3vw,48px)}
+  .heroCopy{min-width:0;width:100%;padding-bottom:0}
+  .hero h1{font-size:clamp(32px,3.6vw,52px);overflow-wrap:normal}
+  .heroVisual{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:4/3}
+  .heroVisual:after{display:none}
+  .watch{right:0}
+}
