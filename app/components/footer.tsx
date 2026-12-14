@@ -68,7 +68,9 @@ const socialLinks = [
   { label: "YouTube", href: "https://www.youtube.com/@Capyngen_official", icon: <><rect x="2.5" y="5" width="19" height="14" rx="4" stroke="currentColor" strokeWidth="1.8" /><path d="m10 9 5 3-5 3Z" fill="currentColor" /></> },
 ];
 
-const dnbUrl = "https://dunsregistered.dnb.com";
+// Official D&B seal: D&B identifies the company from the embedding domain (capyngen.com)
+// and opens the verified profile when the seal is clicked.
+const dnbSealUrl = "https://dunsregistered.dnb.com/SealAuthentication.aspx?Cid=1";
 
 const headingStyle = "relative mb-7 pb-2 text-lg font-semibold text-white after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-10 after:rounded-full after:bg-linear-to-r after:from-[#a32c82] after:to-[#c969b5]";
 const linkStyle = "text-sm text-[#d5bddf] transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#df9ddc]";
@@ -131,9 +133,18 @@ export default function Footer() {
               </div>
 
               <div className="mt-9 flex flex-wrap items-center gap-4 border-t border-white/10 pt-8">
-                <a href={dnbUrl} target="_blank" rel="noreferrer" aria-label="Verify Capyngen's D-U-N-S registration on Dun & Bradstreet" className="block size-30 shrink-0 rounded-md bg-white p-1.5 transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#df9ddc]">
-                  <Image src="/images/dnb/duns-registered-static.webp" alt="D&B D-U-N-S Registered seal" width={512} height={512} sizes="120px" className="size-full object-contain" />
-                </a>
+                <div className="flex size-30 shrink-0 items-center justify-center overflow-hidden rounded-md bg-white">
+                  <iframe
+                    id="Iframe1"
+                    title="D&B D-U-N-S Registered seal. Select it to view Capyngen's verified company profile"
+                    src={dnbSealUrl}
+                    width={114}
+                    height={97}
+                    loading="lazy"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                    className="block border-0"
+                  />
+                </div>
                 <div className="size-30 shrink-0 rounded-md bg-white p-1.5">
                   <Image src="/images/dnb/company-profile-qr.svg" alt="QR code linking to Capyngen's D&B company profile" width={164} height={164} unoptimized className="size-full object-contain" />
                 </div>
