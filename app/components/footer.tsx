@@ -71,6 +71,8 @@ const socialLinks = [
 // Official D&B seal: D&B identifies the company from the embedding domain (capyngen.com)
 // and opens the verified profile when the seal is clicked.
 const dnbSealUrl = "https://dunsregistered.dnb.com/SealAuthentication.aspx?Cid=1";
+// Official D&B website QR (what D&B's QRcode.js script renders), sized to the footer tile.
+const dnbQrUrl = "https://dunsregistered.dnb.com/SealAuthentication.aspx?Cid=1&QR=1&QRW=108&QRH=108";
 
 const headingStyle = "relative mb-7 pb-2 text-lg font-semibold text-white after:absolute after:bottom-0 after:left-0 after:h-[3px] after:w-10 after:rounded-full after:bg-linear-to-r after:from-[#a32c82] after:to-[#c969b5]";
 const linkStyle = "text-sm text-[#d5bddf] transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#df9ddc]";
@@ -145,8 +147,17 @@ export default function Footer() {
                     className="block border-0"
                   />
                 </div>
-                <div className="size-30 shrink-0 rounded-md bg-white p-1.5">
-                  <Image src="/images/dnb/company-profile-qr.svg" alt="QR code linking to Capyngen's D&B company profile" width={164} height={164} unoptimized className="size-full object-contain" />
+                <div className="flex size-30 shrink-0 items-center justify-center overflow-hidden rounded-md bg-white">
+                  <iframe
+                    id="dnb-qr"
+                    title="D&B D-U-N-S Registered QR code. Scan it to view Capyngen's verified company profile"
+                    src={dnbQrUrl}
+                    width={108}
+                    height={108}
+                    loading="lazy"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                    className="block border-0"
+                  />
                 </div>
                 <div className="min-w-37.5">
                   <p className="text-base font-semibold text-white">D-U-N-S Registered</p>
