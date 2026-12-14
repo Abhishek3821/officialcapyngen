@@ -43,7 +43,7 @@ export default function ECommerceSolutionsPage() {
       <MedicalImpact />
       <EcommerceFaq />
     </main>
-    <CleaningCta content={ctaContent} showPhoto={false} />
+    <CleaningCta content={ctaContent} image={{ src: "/images/e-commerce-solutions/cta-store-graphic.svg", alt: "Online store with products, secure checkout, revenue growth, new orders and delivery", unoptimized: true }} />
     <Footer />
   </>;
 }

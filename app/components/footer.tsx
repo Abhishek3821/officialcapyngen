@@ -6,7 +6,7 @@ import { useState, useSyncExternalStore } from "react";
 import { industryRoutes } from "./navigation-data";
 
 function FooterLandscape() {
-  return <Image unoptimized src="/footer.webp" alt="" aria-hidden="true" width={2048} height={768} sizes="100vw" className="block h-auto w-full" />;
+  return <Image unoptimized src="/footer-skyline.webp" alt="" aria-hidden="true" width={2048} height={532} sizes="100vw" className="block h-auto w-full" />;
 }
 
 const offerLinks = [
@@ -80,7 +80,7 @@ function LinkColumn({ id, title, links }: { id: string; title: string; links: { 
   return (
     <nav aria-labelledby={`${id}-heading`} className="min-w-0">
       <h2 id={`${id}-heading`} className={headingStyle}>{title}</h2>
-      <ul id={`${id}-list`} className="space-y-3">
+      <ul id={`${id}-list`} className="grid grid-cols-2 gap-x-5 gap-y-3 sm:block sm:space-y-3">
         {shown.map((link) => <li key={link.href}><Link href={link.href} className={linkStyle}>{link.label}</Link></li>)}
       </ul>
       {links.length > VISIBLE_LINKS && <button type="button" aria-expanded={expanded} aria-controls={`${id}-list`} onClick={() => setExpanded((value) => !value)} className="mt-4 text-sm font-semibold text-[#e3a6ff] transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#df9ddc]">{expanded ? "Show Less" : "Show More"}</button>}
@@ -90,7 +90,7 @@ function LinkColumn({ id, title, links }: { id: string; title: string; links: { 
 
 export default function Footer() {
   return (
-    <footer id="contact" aria-label="Capyngen footer" className="relative isolate overflow-hidden bg-white pt-6 sm:pt-12">
+    <footer id="contact" aria-label="Capyngen footer" className="relative isolate overflow-hidden bg-white pt-4 sm:pt-6">
       <FooterLandscape />
       <div className="-mt-px bg-[#011747] px-5 pt-10 pb-8 text-[#f3eaf6] sm:px-7 sm:pt-12 lg:px-12 lg:pt-16 lg:pb-10">
         <div className="mx-auto max-w-[1280px]">

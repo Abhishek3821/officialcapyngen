@@ -102,10 +102,38 @@ export function MedicalConnections() {
 }
 
 export function MedicalCampaigns() {
+  const models = [
+    { tag: "B2B", title: "Wholesale portals", points: ["Tiered pricing", "Quote approvals", "Built for business buyers"] },
+    { tag: "B2C / D2C", title: "Direct-to-consumer brands", points: ["Impulse-ready checkout", "Social selling on Instagram", "Built for everyday shoppers"] },
+  ];
   return <section id="ecommerce-b2b-b2c" aria-labelledby="ecommerce-b2b-title" className="overflow-hidden bg-white">
-    <div className="mx-auto flex min-h-[610px] max-w-[1500px] flex-col justify-center gap-9 px-5 py-16 sm:px-8 lg:px-12">
-      <div className="relative mx-auto aspect-square w-full max-w-[640px]"><Photo name="7" alt="A mobile commerce storefront with shopping carts, bags and connected business customers" sizes="(max-width: 679px) 100vw, 640px" className="absolute inset-0 rounded-[24px]" /></div>
-      <div className="grid gap-5 lg:grid-cols-[.8fr_1.2fr] lg:items-end"><div><SectionTitle eyebrow="Designed for growth. Evaluated for proof." title="B2B, B2C, and Everything Between" id="ecommerce-b2b-title" /></div><p className="max-w-[690px] text-lg leading-[1.75] text-[#5f7890]">A wholesale portal with tiered pricing and quote approvals isn&apos;t the same as a D2C brand selling impulse buys on Instagram. We build both, and we build them differently, because the buyer is different. Our commerce engines scale to your model, instead of requiring you to scale to them.</p></div>
+    <div className="mx-auto grid max-w-[1500px] items-center gap-12 px-5 py-16 sm:px-8 lg:grid-cols-[1.05fr_.95fr] lg:gap-16 lg:px-12 lg:py-24">
+      <div className="min-w-0">
+        <SectionTitle eyebrow="Designed for growth. Evaluated for proof." title="B2B, B2C, and Everything Between" id="ecommerce-b2b-title" />
+        <p className="mt-7 max-w-[620px] text-lg leading-[1.75] text-[#5f7890]">A wholesale portal with tiered pricing and quote approvals isn&apos;t the same as a D2C brand selling impulse buys on Instagram. We build both, and we build them differently, because the buyer is different.</p>
+        <div className="mt-9 grid gap-4 sm:grid-cols-2">
+          {models.map((model, index) => <article key={model.tag} className={`rounded-[22px] border p-6 ${index === 0 ? "border-[#d6e7f5] bg-[#f2f9fe]" : "border-transparent bg-[#103c70] text-white"}`}>
+            <span className={`inline-flex rounded-full px-3 py-1 text-[11px] font-bold tracking-[.14em] uppercase ${index === 0 ? "bg-white text-[#1c77c7]" : "bg-white/10 text-[#9fd0ff]"}`}>{model.tag}</span>
+            <h3 className={`mt-4 text-xl font-semibold tracking-[-.03em] ${index === 0 ? "text-[#103c70]" : "text-white"}`}>{model.title}</h3>
+            <ul className="mt-4 space-y-2.5">{model.points.map((point) => <li key={point} className={`flex items-center gap-3 text-sm ${index === 0 ? "text-[#5f7890]" : "text-[#c9dbef]"}`}><span aria-hidden="true" className={`flex size-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold ${index === 0 ? "bg-[#1c77c7] text-white" : "bg-[#9fd0ff] text-[#103c70]"}`}>✓</span>{point}</li>)}</ul>
+          </article>)}
+        </div>
+        <p className="mt-6 border-l-2 border-[#1c77c7] pl-4 text-base leading-[1.6] font-medium text-[#103c70]">Our commerce engines scale to your model, instead of requiring you to scale to them.</p>
+      </div>
+      <div className="relative mx-auto w-full max-w-[600px]">
+        <div aria-hidden="true" className="absolute -inset-4 rotate-3 rounded-[32px] bg-gradient-to-br from-[#dcecff] to-[#b9d6fb] sm:-inset-5" />
+        <div className="relative aspect-square overflow-hidden rounded-[28px] shadow-[0_30px_70px_-20px_rgba(16,60,112,.45)] ring-1 ring-[#103c70]/10">
+          <Photo name="7" alt="A mobile commerce storefront with shopping carts, bags and connected business customers" sizes="(max-width: 1023px) 100vw, 600px" className="absolute inset-0" />
+        </div>
+        <div className="absolute top-6 -left-3 rounded-2xl bg-white px-4 py-3 shadow-[0_14px_30px_-10px_rgba(16,60,112,.35)] sm:-left-6">
+          <p className="text-[10px] font-bold tracking-[.14em] text-[#3b8cc9] uppercase">B2B</p>
+          <p className="mt-0.5 text-sm font-semibold text-[#103c70]">Wholesale ready</p>
+        </div>
+        <div className="absolute -right-3 bottom-8 rounded-2xl bg-[#103c70] px-4 py-3 text-white shadow-[0_14px_30px_-10px_rgba(16,60,112,.5)] sm:-right-6">
+          <p className="text-[10px] font-bold tracking-[.14em] text-[#9fd0ff] uppercase">B2C / D2C</p>
+          <p className="mt-0.5 text-sm font-semibold">Shopper focused</p>
+        </div>
+      </div>
     </div>
   </section>;
 }

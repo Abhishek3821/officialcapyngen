@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f8ff"/>
+      <stop offset=".55" stop-color="#dce9ff"/>
+      <stop offset="1" stop-color="#bcd3fb"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".45" r=".55">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f7cff"/>
+      <stop offset="1" stop-color="#1636a8"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1d3fb8"/>
+      <stop offset=".6" stop-color="#3a67f2"/>
+      <stop offset="1" stop-color="#6c95ff"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6ffb4"/>
+      <stop offset="1" stop-color="#a6d65e"/>
+    </linearGradient>
+    <linearGradient id="card1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef3ff"/>
+      <stop offset="1" stop-color="#dbe6ff"/>
+    </linearGradient>
+    <linearGradient id="card2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4fbe6"/>
+      <stop offset="1" stop-color="#e2f2c4"/>
+    </linearGradient>
+    <linearGradient id="card3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3e8"/>
+      <stop offset="1" stop-color="#ffe2c9"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2c98f"/>
+      <stop offset="1" stop-color="#d79b55"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#26324d"/>
+      <stop offset="1" stop-color="#0d1527"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#0b2470" flood-opacity=".22"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0b2470" flood-opacity=".2"/>
+    </filter>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#7d9fe6" opacity=".28"/>
+    </pattern>
+    <clipPath id="screen"><rect x="250" y="190" width="700" height="520" rx="26"/></clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="1000" fill="url(#bg)"/>
+  <rect width="1200" height="1000" fill="url(#dots)"/>
+  <circle cx="600" cy="450" r="520" fill="url(#glow)"/>
+  <circle cx="1080" cy="120" r="150" fill="#5d86ff" opacity=".12"/>
+  <circle cx="130" cy="880" r="190" fill="#a6d65e" opacity=".14"/>
+  <path d="M90 640c180-110 360-130 520-60s330 70 500-40" fill="none" stroke="#5b83f5" stroke-opacity=".25" stroke-width="2" stroke-dasharray="6 10"/>
+
+  <!-- Main browser window -->
+  <g filter="url(#shadow)">
+    <rect x="250" y="190" width="700" height="520" rx="26" fill="#ffffff"/>
+  </g>
+  <g clip-path="url(#screen)">
+    <rect x="250" y="190" width="700" height="56" fill="#f2f5fb"/>
+    <circle cx="282" cy="218" r="7" fill="#ff6b6b"/>
+    <circle cx="306" cy="218" r="7" fill="#ffc34d"/>
+    <circle cx="330" cy="218" r="7" fill="#4cd07d"/>
+    <rect x="372" y="204" width="420" height="28" rx="14" fill="#ffffff" stroke="#dfe6f3"/>
+    <path d="M392 213v-3a6 6 0 0 1 12 0v3" fill="none" stroke="#3a9b5c" stroke-width="2.2"/>
+    <rect x="389" y="213" width="18" height="12" rx="3" fill="#3a9b5c"/>
+    <text x="418" y="223" font-size="13" fill="#5b6b86">capyngen.store</text>
+
+    <!-- Store nav -->
+    <rect x="282" y="268" width="26" height="26" rx="8" fill="url(#blue)"/>
+    <path d="M289 278h12l-1.5 9h-9z" fill="#fff"/>
+    <text x="318" y="287" font-size="16" font-weight="700" fill="#14214a">Store</text>
+    <rect x="520" y="276" width="54" height="10" rx="5" fill="#d7e0f0"/>
+    <rect x="590" y="276" width="54" height="10" rx="5" fill="#d7e0f0"/>
+    <rect x="660" y="276" width="54" height="10" rx="5" fill="#d7e0f0"/>
+    <circle cx="880" cy="281" r="15" fill="#eef2fb"/>
+    <path d="M872 276h3l3 10h9l2-7h-12" fill="none" stroke="#1d3fb8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="879" cy="290" r="1.8" fill="#1d3fb8"/>
+    <circle cx="886" cy="290" r="1.8" fill="#1d3fb8"/>
+    <circle cx="895" cy="270" r="9" fill="#ff5b5b"/>
+    <text x="895" y="274" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+
+    <!-- Hero banner -->
+    <rect x="282" y="314" width="636" height="150" rx="20" fill="url(#hero)"/>
+    <circle cx="840" cy="330" r="110" fill="#ffffff" opacity=".08"/>
+    <circle cx="900" cy="450" r="70" fill="#ffffff" opacity=".07"/>
+    <text x="330" y="352" font-size="12" font-weight="600" fill="#cfe0ff" letter-spacing="2">NEW SEASON</text>
+    <text x="330" y="388" font-size="30" font-weight="800" fill="#ffffff">Up to 40% off</text>
+    <rect x="330" y="402" width="190" height="9" rx="4.5" fill="#ffffff" opacity=".45"/>
+    <rect x="330" y="424" width="110" height="28" rx="14" fill="url(#lime)"/>
+    <text x="385" y="443" font-size="12.5" font-weight="700" fill="#2f4a1f" text-anchor="middle">Shop now</text>
+    <!-- Banner product: shopping bag -->
+    <g transform="translate(700 332)">
+      <rect x="0" y="34" width="120" height="100" rx="14" fill="#ffffff"/>
+      <rect x="0" y="34" width="120" height="22" rx="11" fill="#e6edff"/>
+      <path d="M36 44v-14a24 24 0 0 1 48 0v14" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="60" cy="92" r="20" fill="url(#lime)"/>
+      <path d="M51 92l6 6 12-12" fill="none" stroke="#2f4a1f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Product grid -->
+    <g>
+      <rect x="282" y="484" width="196" height="200" rx="18" fill="url(#card1)"/>
+      <!-- headphones -->
+      <path d="M340 570v-16a40 40 0 0 1 80 0v16" fill="none" stroke="#1d3fb8" stroke-width="9" stroke-linecap="round"/>
+      <rect x="328" y="560" width="26" height="40" rx="11" fill="#1d3fb8"/>
+      <rect x="406" y="560" width="26" height="40" rx="11" fill="#1d3fb8"/>
+      <rect x="298" y="622" width="96" height="10" rx="5" fill="#9fb4e2"/>
+      <text x="298" y="664" font-size="18" font-weight="800" fill="#14214a">₹2,499</text>
+      <rect x="420" y="644" width="42" height="28" rx="10" fill="#1d3fb8"/>
+      <path d="M434 658h14M441 651v14" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <g>
+      <rect x="502" y="484" width="196" height="200" rx="18" fill="url(#card2)"/>
+      <!-- sneaker -->
+      <path d="M534 592c0-14 6-30 18-36l10 12c10 8 26 10 38 12 24 4 40 10 40 22v8h-106z" fill="#ffffff" stroke="#6f9c46" stroke-width="3"/>
+      <path d="M534 600h106" stroke="#6f9c46" stroke-width="6" stroke-linecap="round"/>
+      <path d="M568 566l8 10M580 562l8 10M592 566l6 8" stroke="#6f9c46" stroke-width="3" stroke-linecap="round"/>
+      <rect x="518" y="622" width="96" height="10" rx="5" fill="#b5cf8e"/>
+      <text x="518" y="664" font-size="18" font-weight="800" fill="#14214a">₹3,199</text>
+      <rect x="640" y="644" width="42" height="28" rx="10" fill="#1d3fb8"/>
+      <path d="M654 658h14M661 651v14" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+      <rect x="514" y="496" width="52" height="22" rx="11" fill="#ff5b5b"/>
+      <text x="540" y="511" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">-25%</text>
+    </g>
+    <g>
+      <rect x="722" y="484" width="196" height="200" rx="18" fill="url(#card3)"/>
+      <!-- watch -->
+      <rect x="806" y="512" width="28" height="22" rx="6" fill="#d98a4a"/>
+      <rect x="806" y="590" width="28" height="22" rx="6" fill="#d98a4a"/>
+      <circle cx="820" cy="562" r="36" fill="#ffffff" stroke="#d98a4a" stroke-width="7"/>
+      <path d="M820 540v22l14 9" fill="none" stroke="#14214a" stroke-width="4" stroke-linecap="round"/>
+      <rect x="738" y="622" width="96" height="10" rx="5" fill="#e8b98c"/>
+      <text x="738" y="664" font-size="18" font-weight="800" fill="#14214a">₹4,999</text>
+      <rect x="860" y="644" width="42" height="28" rx="10" fill="#1d3fb8"/>
+      <path d="M874 658h14M881 651v14" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Revenue card (top right) -->
+  <g filter="url(#soft)" transform="translate(880 66) rotate(4)">
+    <rect width="260" height="170" rx="22" fill="#ffffff"/>
+    <text x="22" y="38" font-size="13" font-weight="600" fill="#6a7a98">Monthly revenue</text>
+    <text x="22" y="72" font-size="28" font-weight="800" fill="#14214a">₹8.4L</text>
+    <rect x="140" y="50" width="96" height="28" rx="14" fill="#e9f8d6"/>
+    <path d="M154 70l8-8 6 5 10-10" fill="none" stroke="#4d8a24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="210" y="69" font-size="12.5" font-weight="700" fill="#4d8a24" text-anchor="middle">+128%</text>
+    <rect x="22" y="128" width="22" height="22" rx="5" fill="#dbe5ff"/>
+    <rect x="54" y="116" width="22" height="34" rx="5" fill="#c3d4ff"/>
+    <rect x="86" y="122" width="22" height="28" rx="5" fill="#c3d4ff"/>
+    <rect x="118" y="104" width="22" height="46" rx="5" fill="#9cb7ff"/>
+    <rect x="150" y="110" width="22" height="40" rx="5" fill="#9cb7ff"/>
+    <rect x="182" y="94" width="22" height="56" rx="5" fill="#4f7cff"/>
+    <rect x="214" y="86" width="22" height="64" rx="5" fill="url(#blue)"/>
+  </g>
+
+  <!-- Secure checkout card (left) -->
+  <g filter="url(#soft)" transform="translate(28 340) rotate(-5)">
+    <rect width="240" height="200" rx="22" fill="#ffffff"/>
+    <rect x="20" y="20" width="200" height="104" rx="16" fill="url(#blue)"/>
+    <circle cx="186" cy="48" r="13" fill="#ffc34d" opacity=".95"/>
+    <circle cx="168" cy="48" r="13" fill="#ff6b6b" opacity=".85"/>
+    <rect x="36" y="40" width="34" height="24" rx="5" fill="#ffd98a"/>
+    <path d="M36 52h34M53 40v24" stroke="#d9a94a" stroke-width="1.5"/>
+    <text x="36" y="100" font-size="15" font-weight="700" fill="#ffffff" letter-spacing="2.5">•••• 4821</text>
+    <circle cx="44" cy="160" r="20" fill="#e9f8d6"/>
+    <path d="M44 146l12 5v8c0 8-5 13-12 16-7-3-12-8-12-16v-8z" fill="#6f9c46"/>
+    <path d="M38 160l4 4 8-8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="74" y="156" font-size="14" font-weight="700" fill="#14214a">Secure checkout</text>
+    <text x="74" y="176" font-size="12" fill="#6a7a98">Payment verified</text>
+  </g>
+
+  <!-- Order notification (bottom right) -->
+  <g filter="url(#soft)" transform="translate(885 712) rotate(-3)">
+    <rect width="270" height="96" rx="22" fill="#ffffff"/>
+    <circle cx="48" cy="48" r="26" fill="url(#lime)"/>
+    <path d="M36 48l8 8 16-16" fill="none" stroke="#2f4a1f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="88" y="42" font-size="15" font-weight="700" fill="#14214a">New order received</text>
+    <text x="88" y="66" font-size="12.5" fill="#6a7a98">Order #10482 · ₹6,698</text>
+  </g>
+
+  <!-- Phone (bottom left) -->
+  <g filter="url(#shadow)" transform="translate(70 610) rotate(-8)">
+    <rect width="190" height="360" rx="34" fill="url(#phone)"/>
+    <rect x="10" y="10" width="170" height="340" rx="26" fill="#ffffff"/>
+    <rect x="70" y="20" width="50" height="10" rx="5" fill="#0d1527"/>
+    <rect x="24" y="46" width="142" height="120" rx="16" fill="url(#card1)"/>
+    <path d="M70 120v-12a25 25 0 0 1 50 0v12" fill="none" stroke="#1d3fb8" stroke-width="7" stroke-linecap="round"/>
+    <rect x="62" y="112" width="18" height="30" rx="8" fill="#1d3fb8"/>
+    <rect x="110" y="112" width="18" height="30" rx="8" fill="#1d3fb8"/>
+    <rect x="24" y="182" width="104" height="10" rx="5" fill="#c9d5ee"/>
+    <rect x="24" y="200" width="70" height="8" rx="4" fill="#e1e8f6"/>
+    <text x="24" y="238" font-size="20" font-weight="800" fill="#14214a">₹2,499</text>
+    <g fill="#ffc34d"><circle cx="30" cy="258" r="4.5"/><circle cx="44" cy="258" r="4.5"/><circle cx="58" cy="258" r="4.5"/><circle cx="72" cy="258" r="4.5"/><circle cx="86" cy="258" r="4.5" opacity=".35"/></g>
+    <rect x="24" y="282" width="142" height="44" rx="14" fill="url(#blue)"/>
+    <text x="95" y="309" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Buy now</text>
+  </g>
+
+  <!-- Delivery box -->
+  <g filter="url(#soft)" transform="translate(600 760)">
+    <path d="M0 40l90-40 90 40-90 40z" fill="#f7d8a8"/>
+    <path d="M0 40v100l90 40V80z" fill="url(#box)"/>
+    <path d="M180 40v100l-90 40V80z" fill="#c98944"/>
+    <path d="M45 20l90 40v28l-18-8V68L27 28z" fill="#fff4e0" opacity=".9"/>
+    <rect x="112" y="108" width="44" height="26" rx="4" transform="skewY(-24) translate(0 60)" fill="#ffffff" opacity=".9"/>
+  </g>
+
+  <!-- Accent sparkles -->
+  <g fill="#4f7cff">
+    <path d="M1040 470l7 18 18 7-18 7-7 18-7-18-18-7 18-7z" opacity=".55"/>
+    <path d="M200 200l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" opacity=".45"/>
+    <path d="M520 110l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" opacity=".4"/>
+  </g>
+  <circle cx="470" cy="830" r="16" fill="url(#lime)"/>
+  <circle cx="1000" cy="560" r="10" fill="#4f7cff" opacity=".6"/>
+</svg>

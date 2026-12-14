@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f8ff"/>
+      <stop offset=".55" stop-color="#dce9ff"/>
+      <stop offset="1" stop-color="#bcd3fb"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".45" r=".55">
+      <stop offset="0" stop-color="#fff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f7cff"/>
+      <stop offset="1" stop-color="#1636a8"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1d3fb8"/>
+      <stop offset=".6" stop-color="#3a67f2"/>
+      <stop offset="1" stop-color="#6c95ff"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6ffb4"/>
+      <stop offset="1" stop-color="#a6d65e"/>
+    </linearGradient>
+    <linearGradient id="skin1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6c9a4"/>
+      <stop offset="1" stop-color="#d99a72"/>
+    </linearGradient>
+    <linearGradient id="skin2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c98a5f"/>
+      <stop offset="1" stop-color="#9a6040"/>
+    </linearGradient>
+    <linearGradient id="env" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3e8"/>
+      <stop offset="1" stop-color="#ffdcbf"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#0b2470" flood-opacity=".22"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0b2470" flood-opacity=".2"/>
+    </filter>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#7d9fe6" opacity=".28"/>
+    </pattern>
+    <clipPath id="av1"><circle cx="0" cy="0" r="34"/></clipPath>
+    <clipPath id="av2"><circle cx="0" cy="0" r="34"/></clipPath>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="1000" fill="url(#bg)"/>
+  <rect width="1200" height="1000" fill="url(#dots)"/>
+  <circle cx="600" cy="470" r="470" fill="url(#glow)"/>
+  <circle cx="600" cy="480" r="360" fill="none" stroke="#9db8f0" stroke-width="2" stroke-dasharray="4 12" opacity=".7"/>
+  <circle cx="600" cy="480" r="440" fill="none" stroke="#9db8f0" stroke-width="1.5" opacity=".35"/>
+
+  <!-- main chat window -->
+  <g filter="url(#shadow)">
+    <rect x="250" y="170" width="700" height="600" rx="36" fill="#fff"/>
+  </g>
+  <rect x="250" y="170" width="700" height="96" rx="36" fill="url(#hero)"/>
+  <rect x="250" y="230" width="700" height="36" fill="url(#hero)"/>
+  <!-- header -->
+  <g transform="translate(316 218)">
+    <circle r="30" fill="url(#lime)"/>
+    <path d="M-12 -2c0-9 6-14 14-14s14 5 14 14v6a6 6 0 0 1-6 6h-2v-12h6M-12 -2v6a6 6 0 0 0 6 6h2V-2h-8" fill="none" stroke="#1636a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="366" y="210" fill="#fff" font-size="26" font-weight="700">Capyngen Team</text>
+  <circle cx="374" cy="238" r="6" fill="#c8f27a"/>
+  <text x="388" y="245" fill="#dbe6ff" font-size="19">Online · replies in minutes</text>
+  <g fill="#fff" opacity=".85">
+    <circle cx="860" cy="218" r="5"/><circle cx="880" cy="218" r="5"/><circle cx="900" cy="218" r="5"/>
+  </g>
+
+  <!-- messages -->
+  <!-- client avatar + bubble -->
+  <g transform="translate(320 340)">
+    <circle r="34" fill="#ffe2c9"/>
+    <g clip-path="url(#av1)">
+      <circle cx="0" cy="-6" r="14" fill="url(#skin1)"/>
+      <path d="M-15 -10c0-14 9-20 16-20s15 6 14 22c-4-8-10-10-15-10s-11 2-15 8z" fill="#3b2a24"/>
+      <ellipse cx="0" cy="34" rx="26" ry="22" fill="#ff8a5b"/>
+    </g>
+  </g>
+  <rect x="372" y="306" width="410" height="96" rx="24" fill="#eef3ff"/>
+  <path d="M372 330 l-14 10 14 6z" fill="#eef3ff"/>
+  <text x="400" y="346" fill="#16244d" font-size="22" font-weight="600">Hi! We want to modernise our</text>
+  <text x="400" y="378" fill="#16244d" font-size="22" font-weight="600">business. Where do we start?</text>
+
+  <!-- team bubble -->
+  <g transform="translate(880 490)">
+    <circle r="34" fill="#dbe6ff"/>
+    <g clip-path="url(#av2)">
+      <circle cx="0" cy="-6" r="14" fill="url(#skin2)"/>
+      <path d="M-14 -12c2-12 10-16 15-16s13 4 13 16c-6-5-11-6-14-6s-9 1-14 6z" fill="#1d1a24"/>
+      <ellipse cx="0" cy="34" rx="26" ry="22" fill="#3a67f2"/>
+    </g>
+  </g>
+  <rect x="418" y="436" width="410" height="128" rx="24" fill="url(#blue)"/>
+  <path d="M828 462 l14 10 -14 6z" fill="#2a50cf"/>
+  <text x="446" y="478" fill="#fff" font-size="22" font-weight="600">Great question! Let's map your</text>
+  <text x="446" y="510" fill="#fff" font-size="22" font-weight="600">goals on a free discovery call.</text>
+  <text x="446" y="542" fill="#c8f27a" font-size="19" font-weight="600">No pressure. Just a conversation.</text>
+
+  <!-- typing indicator -->
+  <rect x="372" y="600" width="104" height="52" rx="26" fill="#eef3ff"/>
+  <g fill="#7d9fe6">
+    <circle cx="402" cy="626" r="7"/><circle cx="424" cy="626" r="7" opacity=".7"/><circle cx="446" cy="626" r="7" opacity=".45"/>
+  </g>
+
+  <!-- input bar -->
+  <rect x="290" y="688" width="620" height="56" rx="28" fill="#f3f7ff" stroke="#d6e2fb" stroke-width="2"/>
+  <text x="322" y="724" fill="#8a9cc4" font-size="20">Tell us about your project…</text>
+  <circle cx="878" cy="716" r="22" fill="url(#lime)"/>
+  <path d="M868 716h18m-7-8 8 8-8 8" fill="none" stroke="#1636a8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- floating card: call booked -->
+  <g filter="url(#soft)" transform="translate(800 92) rotate(4)">
+    <rect width="300" height="150" rx="26" fill="#fff"/>
+    <rect x="24" y="26" width="58" height="62" rx="14" fill="url(#lime)"/>
+    <text x="53" y="50" text-anchor="middle" fill="#1636a8" font-size="13" font-weight="700">DEC</text>
+    <text x="53" y="78" text-anchor="middle" fill="#16244d" font-size="26" font-weight="800">18</text>
+    <text x="100" y="52" fill="#16244d" font-size="20" font-weight="700">Discovery call</text>
+    <text x="100" y="80" fill="#5b6c93" font-size="17">11:00 AM · 30 min</text>
+    <rect x="24" y="106" width="252" height="26" rx="13" fill="#eef9dc"/>
+    <circle cx="44" cy="119" r="7" fill="#7fb33a"/>
+    <path d="M40 119l3 3 5-6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="60" y="125" fill="#4c7a17" font-size="15" font-weight="700">Booked &amp; confirmed</text>
+  </g>
+
+  <!-- floating card: email -->
+  <g filter="url(#soft)" transform="translate(80 520) rotate(-6)">
+    <rect width="230" height="170" rx="26" fill="#fff"/>
+    <rect x="30" y="30" width="170" height="110" rx="14" fill="url(#env)"/>
+    <path d="M30 44 115 100 200 44" fill="none" stroke="#e59a5e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="196" cy="36" r="20" fill="#ff7a45"/>
+    <text x="196" y="43" text-anchor="middle" fill="#fff" font-size="19" font-weight="800">1</text>
+  </g>
+
+  <!-- floating chip: response time -->
+  <g filter="url(#soft)" transform="translate(60 250) rotate(-3)">
+    <rect width="250" height="104" rx="24" fill="#fff"/>
+    <circle cx="52" cy="52" r="30" fill="#eef3ff"/>
+    <circle cx="52" cy="52" r="17" fill="none" stroke="#3a67f2" stroke-width="4"/>
+    <path d="M52 42v11l7 5" fill="none" stroke="#3a67f2" stroke-width="4" stroke-linecap="round"/>
+    <text x="96" y="46" fill="#5b6c93" font-size="16">Avg. response</text>
+    <text x="96" y="76" fill="#16244d" font-size="26" font-weight="800">&lt; 24 hrs</text>
+  </g>
+
+  <!-- floating chip: growth -->
+  <g filter="url(#soft)" transform="translate(880 770) rotate(5)">
+    <rect width="270" height="150" rx="26" fill="#16244d"/>
+    <text x="26" y="44" fill="#a9b8dc" font-size="16">Projects delivered</text>
+    <text x="26" y="84" fill="#fff" font-size="34" font-weight="800">100+</text>
+    <path d="M150 112 L180 92 L204 100 L244 58" fill="none" stroke="#c8f27a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M230 56h15v15" fill="none" stroke="#c8f27a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="26" y="106" width="100" height="22" rx="11" fill="#2b3b6b"/>
+    <text x="40" y="122" fill="#c8f27a" font-size="13" font-weight="700">GROWING ↗</text>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#fff">
+    <path d="M200 140l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/>
+    <path d="M1080 420l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
+  </g>
+  <g fill="#a6d65e">
+    <path d="M690 840l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/>
+    <circle cx="160" cy="430" r="8"/>
+    <circle cx="1100" cy="300" r="6"/>
+  </g>
+</svg>

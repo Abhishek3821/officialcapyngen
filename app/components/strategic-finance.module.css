@@ -60,7 +60,7 @@
   .strategySide > div { flex: 1; padding-block: 20px; }
   .strategySide strong { margin-top: 12px; }
   .strategySide > div > span { margin-top: 12px; }
-  .strategyArt { min-height: 300px; }
+  .strategyArt { align-self: center; aspect-ratio: 1112 / 560; }
   .equityDisc > span { padding: 6px; }
 }
 
@@ -75,7 +75,7 @@
   .strategyNotes > div:last-child { grid-column: 1 / -1; display: flex; align-items: center; gap: 12px; }
   .strategyNotes > div:last-child p { margin: 0; }
   .avatars img { width: 36px; height: 36px; }
-  .strategyArt { min-height: 240px; }
+  .strategyArt { align-self: center; aspect-ratio: 16 / 11; }
   .equityDisc { gap: 3px; }
   .equityDisc > span { padding: 5px 3px; font-size: clamp(8px, 2vw, 13px); }
   .yearTop, .yearBottom { font-size: clamp(38px, 9vw, 62px); }

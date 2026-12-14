@@ -109,7 +109,7 @@ export default function ContactPage() {
           </section>
         </div>
       </main>
-      <CleaningCta />
+      <CleaningCta image={{ src: "/images/contact-us/cta-conversation-graphic.svg", alt: "Chat with the Capyngen team, a booked discovery call, quick replies and project growth", unoptimized: true }} />
       <Footer />
     </div>
   );

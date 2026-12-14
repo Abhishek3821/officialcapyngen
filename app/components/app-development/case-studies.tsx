@@ -50,8 +50,8 @@ export function AppBaliCaseStudy() {
           <p className="mt-6 text-sm leading-[1.7] text-[#60737c]">For companies looking for the best app development company, we bring technical expertise, transparency, and results for our clients.</p>
           <ul className="mt-6 space-y-2 text-xs font-semibold tracking-[.02em] text-[#2d3e47] uppercase"><li>+ Technical expertise</li><li>+ Transparency</li><li>+ Results for our clients</li></ul>
         </div>
-        <div className="relative aspect-[1738/905] min-w-0 sm:aspect-auto sm:h-[490px] lg:col-span-3 lg:h-[520px]">
-          <Image src="/app development/18.png" alt="Mobile app interfaces and the app development workflow" fill sizes="(max-width: 1023px) 90vw, 68vw" className="object-contain" />
+        <div className="relative aspect-[1721/853] min-w-0 sm:aspect-auto sm:h-[490px] lg:col-span-3 lg:h-[520px]">
+          <Image src="/app development/18-transparent.webp" alt="Mobile app interfaces and the app development workflow" fill sizes="(max-width: 1023px) 90vw, 68vw" className="object-contain" />
         </div>
       </div>
     </section>
