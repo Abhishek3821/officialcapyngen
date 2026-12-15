@@ -1,3 +1,13 @@
+import Image from "next/image";
+
+function AppFaqVisual() {
+  return (
+    <div className="mt-9 max-w-[460px] overflow-hidden rounded-[24px] border border-[#d5e4f2] bg-[#e7f0fb] shadow-[0_18px_45px_-30px_rgba(32,92,131,.35)]">
+      <Image unoptimized src="/app%20development/8.png" alt="iOS and Android mobile apps with connected platform features" width={1254} height={1254} sizes="(max-width: 767px) 90vw, 460px" className="block h-auto w-full" />
+    </div>
+  );
+}
+
 const faqs = [
   { question: "What makes Capyngen one of the best app development companies in India?", answer: "We build more than code; we build apps that work after we ship them. We bring together product thinking, clean development, and post-launch support to make sure your app works for your users." },
   { question: "How do I select the best app development company in India?", answer: "Find a partner who inquires about your business objectives first, technology second. Capyngen's process always begins with discovery; the app is built more exactly to your needs, not in a template." },
@@ -15,7 +25,10 @@ export default function AppDevelopmentFaq() {
   return (
     <section id="app-faq" aria-labelledby="app-faq-heading" className="bg-[#fffefd] text-[#17232a]">
       <div className="mx-auto grid max-w-[1500px] grid-cols-1 gap-8 px-5 py-16 sm:px-8 md:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)] md:gap-12 lg:px-12 lg:py-20">
-        <h2 id="app-faq-heading" className="text-[clamp(38px,4vw,64px)] leading-[.95] font-bold tracking-[-.06em] text-[#205c83] uppercase">Frequently Asked <span className="font-serif font-normal text-[#202930] normal-case">Questions</span></h2>
+        <div>
+          <h2 id="app-faq-heading" className="text-[clamp(38px,4vw,64px)] leading-[.95] font-bold tracking-[-.06em] text-[#205c83] uppercase">Frequently Asked <span className="font-serif font-normal text-[#202930] normal-case">Questions</span></h2>
+          <AppFaqVisual />
+        </div>
         <div className="divide-y divide-[#d8e3e8] border-y border-[#d8e3e8]">
           {faqs.map((faq, index) => (
             <details key={faq.question} className="group py-5">

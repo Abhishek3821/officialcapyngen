@@ -13,17 +13,20 @@ const faqs = [
 
 export function AiFaq() {
   return (
-    <section id="ai-faq" aria-labelledby="ai-faq-heading" className="bg-[#d3e5f0] text-[#15395f]">
-      <div className="mx-auto grid max-w-[1500px] grid-cols-1 gap-8 px-5 py-16 sm:px-8 md:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)] md:gap-12 lg:px-12 lg:py-20">
-        <h2 id="ai-faq-heading" className="text-[clamp(42px,4.5vw,68px)] leading-none font-semibold tracking-[-.06em]">Frequently Asked Questions</h2>
-        <div className="space-y-3">
+    <section id="ai-faq" aria-labelledby="ai-faq-heading" className="bg-linear-to-b from-[#eaf3fa] to-[#d3e5f0] text-[#15395f]">
+      <div className="mx-auto max-w-[1400px] px-5 py-14 sm:px-8 lg:px-12 lg:py-16">
+        <div className="mx-auto mb-8 max-w-[850px] text-center sm:mb-10">
+          <h2 id="ai-faq-heading" className="text-[clamp(34px,4vw,54px)] leading-[1.08] font-semibold tracking-[-.05em]">Frequently Asked Questions</h2>
+          <span aria-hidden="true" className="mx-auto mt-5 block h-1 w-14 rounded-full bg-[#207ccd]" />
+        </div>
+        <div className="grid grid-cols-1 items-start gap-3 sm:gap-4 lg:grid-cols-2">
           {faqs.map((faq, index) => (
-            <details key={faq.question} className="group rounded-[18px] border border-[#dce8f3] bg-white p-5 shadow-[0_12px_32px_#165da90a] sm:px-6">
-              <summary className="flex cursor-pointer list-none items-start justify-between gap-6 text-[15px] leading-[1.45] font-semibold text-[#15395f] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#176ac4] lg:text-base [&::-webkit-details-marker]:hidden">
-                <span>Q{index + 1}. {faq.question}</span>
-                <span aria-hidden="true" className="flex size-7 shrink-0 items-center justify-center rounded-full bg-[#207ccd] text-base text-white transition-transform group-open:rotate-45">+</span>
+            <details key={faq.question} className="group rounded-2xl border border-[#cddfec] bg-white shadow-[0_8px_24px_-16px_rgba(21,57,95,.2)] transition-colors open:border-[#8ebde0] open:bg-[#f7fbff]">
+              <summary className="flex min-h-[96px] cursor-pointer list-none items-center justify-between gap-4 rounded-2xl px-5 py-5 text-[15px] leading-[1.5] font-semibold text-[#15395f] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#176ac4] sm:px-6 lg:text-base [&::-webkit-details-marker]:hidden">
+                <span className="min-w-0">Q{index + 1}. {faq.question}</span>
+                <span aria-hidden="true" className="flex size-8 shrink-0 items-center justify-center rounded-full bg-[#e5f1fb] text-lg font-normal text-[#176ac4] transition-transform group-open:rotate-45">+</span>
               </summary>
-              <p className="mt-3 pr-10 text-sm leading-[1.65] text-[#6b8094]">{faq.answer}</p>
+              <div className="mx-5 border-t border-[#dce8f3] pt-4 pb-5 sm:mx-6"><p className="text-sm leading-[1.75] text-[#587189]">{faq.answer}</p></div>
             </details>
           ))}
         </div>

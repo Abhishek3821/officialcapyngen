@@ -23,7 +23,7 @@ export default function OurProductsPage() {
         <Ownership />
         <ExploreOrinite />
       </main>
-      <CleaningCta />
+      <CleaningCta image={{ src: "/images/our-products/cta-orinite-suite.svg", alt: "Orinite dashboard with HRMS attendance, CRM deals, business invoices and a mobile app", unoptimized: true }} />
       <Footer />
     </>
   );

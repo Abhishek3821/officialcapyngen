@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const faqs = [
   { question: "Why is Capyngen considered the Best web development company in India?", answer: "Capyngen is recognized as a Best web development company in India because we combine clean code, fast delivery, and post-launch support. Our projects are built for performance and search visibility, not just visual appeal." },
   { question: "What makes Capyngen a Top web development company in India?", answer: "We are a Top web development company in India because we do not disappear after launch. We provide ongoing maintenance, security updates, and performance monitoring, which most agencies treat as an afterthought." },
@@ -17,6 +19,27 @@ export default function WebDevelopmentFaq() {
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-8 md:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)] md:gap-12">
         <div>
           <h2 id="web-development-faq-heading" className="text-[clamp(28px,3vw,40px)] leading-tight font-semibold tracking-[-.045em]">Frequently Asked Questions</h2>
+          <div className="mt-8 w-full max-w-[460px] rounded-[22px] border border-[#e2e7df] bg-[#f5f7f3] p-6 sm:p-7">
+            <p className="text-[10px] font-semibold tracking-[.18em] text-[#66775f] uppercase">Working with Capyngen</p>
+            <h3 className="mt-3 max-w-[280px] text-[28px] leading-[1.12] font-semibold tracking-[-.04em] text-[#243326]">A clear path to your website.</h3>
+            <ol className="mt-6 divide-y divide-[#dce3d7]">
+              {[
+                { title: "Discuss your idea", text: "Tell us about your goals, audience and requirements." },
+                { title: "Design & develop", text: "Turn the agreed scope into a website built around your business." },
+                { title: "Test & launch", text: "Check usability, performance and security before going live." },
+                { title: "Keep improving", text: "Stay supported with maintenance, updates and performance checks." },
+              ].map((step, index) => (
+                <li key={step.title} className="flex gap-4 py-4 first:pt-0 last:pb-0">
+                  <span className="flex size-8 shrink-0 items-center justify-center whitespace-nowrap rounded-full bg-[#e5ebdf] font-mono text-xs leading-none font-semibold text-[#526348] tabular-nums">{String(index + 1).padStart(2, "0")}</span>
+                  <div className="min-w-0"><h4 className="text-[15px] font-semibold text-[#243326]">{step.title}</h4><p className="mt-1 text-[13px] leading-[1.6] text-[#687463]">{step.text}</p></div>
+                </li>
+              ))}
+            </ol>
+            <div className="mt-6 border-t border-[#dce3d7] pt-5">
+              <p className="text-xs text-[#687463]">Have a different question?</p>
+              <Link href="/contact-us" className="mt-2 inline-flex items-center gap-5 border-b border-[#84947a] pb-1 text-sm font-semibold text-[#243326] transition-colors hover:text-[#526d42] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#526d42]">Talk to our team <span aria-hidden="true">↗</span></Link>
+            </div>
+          </div>
         </div>
         <div className="divide-y divide-[#e2e5de] border-y border-[#e2e5de]">
           {faqs.map((faq, index) => (
