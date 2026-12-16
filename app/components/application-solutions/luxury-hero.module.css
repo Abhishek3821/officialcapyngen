@@ -1,0 +1,24 @@
+.background {
+  object-position: center;
+}
+
+.shade {
+  background: linear-gradient(
+    90deg,
+    rgba(4, 18, 31, .92) 0%,
+    rgba(4, 18, 31, .82) 34%,
+    rgba(4, 18, 31, .44) 52%,
+    rgba(4, 18, 31, .04) 74%,
+    rgba(4, 18, 31, .08) 100%
+  );
+}
+
+@media (max-width: 1023px) {
+  .background {
+    object-position: 75% center;
+  }
+
+  .shade {
+    background: linear-gradient(90deg, rgba(4, 18, 31, .96), rgba(4, 18, 31, .88) 65%, rgba(4, 18, 31, .78));
+  }
+}

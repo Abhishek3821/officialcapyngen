@@ -27,7 +27,7 @@ export function AiHero() {
         </div>
         <div className="min-w-0 space-y-6">
           <div className="overflow-hidden rounded-[24px] border border-[#d5e4f3] bg-[#e4effc]">
-            <Image src="/CUSTOM AI SOLUTIONS/banner1.png" alt="Custom AI platform for business automation and analytics" width={1717} height={916} preload sizes="(max-width: 1023px) 100vw, 48vw" className="h-auto w-full object-contain" />
+            <Image unoptimized src="/CUSTOM%20AI%20SOLUTIONS/updated/hero-ai-business-workflow.webp" alt="Custom AI connecting business data and workflows to secure automation and measurable growth" width={1717} height={916} preload sizes="(max-width: 1023px) 100vw, 48vw" className="h-auto w-full object-contain" />
           </div>
           <div className="rounded-[20px] bg-[#073d79] p-6 text-white shadow-[0_12px_35px_#0a356020] sm:p-7">
             <span className="block h-px w-9 bg-[#c1e8ff]" aria-hidden="true" />

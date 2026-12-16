@@ -1,4 +1,5 @@
 import Image from "next/image";
+import heroStyles from "./luxury-hero.module.css";
 
 
 function Photo({ name, alt, className = "", position = "object-center" }: { name: string; alt: string; className?: string; position?: string }) {
@@ -17,9 +18,9 @@ const processSteps = [
 
 export function AppLuxuryHero() {
   return <section id="app-solutions-home" aria-labelledby="app-luxury-title" className="relative min-h-[690px] overflow-hidden bg-[#071b2c] text-white lg:min-h-[calc(100svh_-_var(--site-header-height))]">
-    <Image unoptimized src="/Application%20Solutions/1.jpg" alt="Custom application dashboards and analytics" fill preload sizes="100vw" className="object-cover object-[65%_center]" />
-    <div className="absolute inset-0 bg-gradient-to-r from-[#061827]/95 via-[#061827]/72 to-transparent" />
-    <div className="absolute inset-0 bg-gradient-to-t from-[#061827]/45 via-transparent to-transparent" />
+    <Image unoptimized src="/images/application-solutions/hero-custom-applications.webp" alt="Connected desktop, tablet and mobile business applications with secure integrations" fill preload sizes="100vw" className={`${heroStyles.background} object-cover`} />
+    <div className={`${heroStyles.shade} absolute inset-0`} />
+    <div className="absolute inset-0 bg-gradient-to-t from-[#061827]/20 via-transparent to-transparent" />
     <div className="relative mx-auto flex min-h-[690px] max-w-[1550px] flex-col justify-center px-5 py-16 sm:px-8 lg:min-h-[calc(100svh_-_var(--site-header-height))] lg:px-14">
       <div className="max-w-[670px]"><p className="flex items-center gap-2 text-xs font-semibold tracking-[.12em] text-[#f2d18c] uppercase"><span aria-hidden="true">⌖</span> Best Application Solution Company in India</p><h1 id="app-luxury-title" className="mt-7 font-serif text-[clamp(50px,5.6vw,88px)] leading-[1.02] tracking-[-.05em]">Instant Custom Application Solutions <span className="text-[#e9bc69]">– Get India&apos;s #1</span></h1><p className="mt-6 max-w-[530px] text-base leading-[1.7] text-[#d7dfdf]">As the best application development company, we develop scalable custom application solutions that meet your business&apos;s unique requirements, whether on web or mobile.</p><div className="mt-8 flex flex-wrap gap-2">{heroTags.map((item) => <span key={item} className="rounded-md border border-[#d5b479]/40 bg-[#061e2b]/60 px-3 py-2 text-xs text-[#e7d3aa]">{item}</span>)}</div><div className="mt-9 flex flex-wrap items-center gap-6"><a href="#app-contact" className="inline-flex rounded-md bg-[#e8bb67] px-7 py-3.5 text-sm font-semibold text-[#12222a] hover:bg-[#f2cc85] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#f2cc85]">Let&apos;s Talk About Your Project →</a><p className="text-sm text-[#d7dfdf]">Whether on web or mobile</p></div><p className="mt-8 text-sm tracking-[.18em] text-[#e8bb67]">★★★★★ <span className="ml-2 tracking-normal text-white/75">Top-Rated Application Solutions Company</span></p></div>
     </div>

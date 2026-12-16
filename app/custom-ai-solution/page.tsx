@@ -49,7 +49,7 @@ export default function CustomAiSolutionPage() {
         <AiCommerceCase />
         <div><AiFaq /></div>
       </main>
-      <CleaningCta content={ctaContent} image={{ src: "/images/custom-ai-solution/cta-ai-graphic.svg", alt: "AI chip connected to analytics, automation, chat assistants and business growth", unoptimized: true }} />
+      <CleaningCta content={ctaContent} image={{ src: "/images/custom-ai-solution/cta-ai-strategy.webp", alt: "AI experts planning tailored business automation and a productivity growth roadmap", unoptimized: true }} />
       <Footer />
     </>
   );

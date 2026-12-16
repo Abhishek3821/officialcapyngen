@@ -52,7 +52,11 @@ const faqs = [
 
 export function DevOpsFaq() {
   return <section id="devops-faq" aria-labelledby="devops-faq-title" className="bg-[#fffcf8] text-[#24221e]"><div className="mx-auto grid max-w-[1500px] gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[.85fr_1.15fr] lg:gap-14 lg:px-12 lg:py-20">
-    <div><p className="text-xs font-semibold tracking-[.18em] text-[#d98b70] uppercase">Contact us via our website</p><h2 id="devops-faq-title" className="mt-2 text-[clamp(42px,4.4vw,68px)] leading-none font-semibold tracking-[-.06em]">Frequently Asked Questions</h2><div aria-hidden="true" className="mt-8 text-6xl leading-none text-[#eec9b7]">↝</div></div>
+    <div>
+      <p className="text-xs font-semibold tracking-[.18em] text-[#d98b70] uppercase">Contact us via our website</p>
+      <h2 id="devops-faq-title" className="mt-2 text-[clamp(42px,4.4vw,68px)] leading-none font-semibold tracking-[-.06em]">Frequently Asked Questions</h2>
+      <Image unoptimized src="/images/devops-solutions/faq-devops-pipeline.webp" alt="Continuous DevOps pipeline connecting code, build automation, security, cloud deployment and monitoring" width={1122} height={1402} sizes="(max-width: 1023px) 90vw, 480px" className="mt-8 block h-auto w-full max-w-[480px]" />
+    </div>
     <div className="space-y-3">{faqs.map((faq, index) => <details key={faq.question} className="group rounded-[20px] border border-[#e6e2dc] bg-white p-5 sm:px-6">
       <summary className="flex cursor-pointer list-none items-start justify-between gap-5 text-base leading-[1.45] font-semibold text-[#24221e] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d36b50] [&::-webkit-details-marker]:hidden"><span><span className="mr-2 text-[#e98165]">Q{index + 1}.</span>{faq.question}</span><span aria-hidden="true" className="flex size-7 shrink-0 items-center justify-center rounded-full bg-[#e98165] text-base text-white transition-transform group-open:rotate-45">+</span></summary>
       <p className="mt-3 pr-10 text-sm leading-[1.7] text-[#8c8983]">{faq.answer}</p>

@@ -62,7 +62,13 @@ const faqs = [
 export function BlockchainFaq() {
   return <section id="blockchain-faq" aria-labelledby="blockchain-faq-title" className="overflow-hidden bg-[#f4f0e9] text-[#454d3b]">
     <div className="mx-auto grid max-w-[1500px] gap-10 px-6 py-16 sm:px-12 lg:grid-cols-[.8fr_1.2fr] lg:gap-16 lg:px-16 lg:py-24">
-      <div><p className="text-xs tracking-[.22em] text-[#8b8b78] uppercase">09 / Get in touch</p><h2 id="blockchain-faq-title" className="mt-7 font-serif text-[clamp(52px,5vw,84px)] leading-none tracking-[-.07em]">Frequently Asked Questions</h2></div>
+      <div>
+        <p className="text-xs tracking-[.22em] text-[#8b8b78] uppercase">09 / Get in touch</p>
+        <h2 id="blockchain-faq-title" className="mt-7 font-serif text-[clamp(52px,5vw,84px)] leading-none tracking-[-.07em]">Frequently Asked Questions</h2>
+        <div className="mt-8 w-full max-w-[480px] overflow-hidden rounded-[24px] border border-[#d9d3c6] bg-[#f4f0e9]">
+          <Image unoptimized src="/images/blockchain-development/faq-secure-ledger.webp" alt="Connected blockchain ledger blocks securing a verified smart contract" width={1122} height={1402} sizes="(max-width: 1023px) 90vw, 480px" className="block h-auto w-full" />
+        </div>
+      </div>
       <div className="border-t border-[#d9d3c6]">{faqs.map((faq, index) => <details key={faq.question} className="group border-b border-[#d9d3c6] py-5">
         <summary className="flex cursor-pointer list-none items-start justify-between gap-6 font-serif text-xl leading-[1.4] text-[#454d3b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#596b4b] [&::-webkit-details-marker]:hidden"><span><span className="mr-3 text-[#a98b52]">Q{index + 1}.</span>{faq.question}</span><span aria-hidden="true" className="flex size-8 shrink-0 items-center justify-center rounded-full bg-[#596b4b] font-sans text-base text-white transition-transform group-open:rotate-45">+</span></summary>
         <p className="mt-3 max-w-[720px] pr-10 text-base leading-[1.7] text-[#777e6c]">{faq.answer}</p>
