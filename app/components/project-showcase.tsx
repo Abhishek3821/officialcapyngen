@@ -15,8 +15,8 @@ const projects = [
     alt: "An AI assistant beside a laptop representing intelligent business analytics",
   },
   {
-    image: "/home/capyngen-webtrader.webp", id: "renewasphere", title: ["Capyngen", "WebTrader"],
-    description: "A high-performance web platform built for Top software companies standards, with real-time data and secure execution.",
+    image: "/home/capyngen-webtrader.webp", id: "renewasphere", title: ["Capyngen", "Digital Marketing"],
+    description: "A result-driven digital marketing approach designed to boost online visibility, attract quality leads, and accelerate business growth.",
     alt: "A trading workstation displaying live market charts beside a city skyline",
   },
 ];

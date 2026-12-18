@@ -4,7 +4,7 @@ import type { CSSProperties } from "react";
 const projects = [
   {
     name: "Proven Delivery",
-    description: "We do not just advise — we design, build, test, and maintain the systems ourselves, which is why clients trust us as the Best IT company in India.",
+    description: "We do not just advise — we design, build, test, and maintain the systems ourselves, which is why clients trust us as the IT company in India.",
     photo: "/home/20.jpg",
     alt: "Software developers reviewing code together",
     image: [18, 32, 7, 11], note: [2, 25, 15], align: "right",
@@ -46,7 +46,7 @@ const projects = [
   },
   {
     name: "Secure by Design",
-    description: "Encryption, access control, audit trails, and regulatory alignment are part of the foundation, not an afterthought — the standard you expect from a Best IT Services Provider.",
+    description: "Encryption, access control, audit trails, and regulatory alignment are part of the foundation, not an afterthought — the standard you expect from an IT Services Provider.",
     photo: "/home/41.jpg",
     alt: "Digital lock protecting a connected network",
     image: [74, 58, 7, 11], note: [82, 58, 17], align: "left",

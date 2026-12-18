@@ -34,7 +34,7 @@ export function AiReimagined() {
         <header className="max-w-[740px]">
           <p className="text-[11px] font-bold tracking-[.2em] text-[#2777bd] uppercase">Custom AI App Development</p>
           <h2 id="ai-reimagined-heading" className="mt-3 text-[clamp(32px,3.6vw,48px)] leading-[1.1] font-semibold tracking-[-.045em]">Custom AI App Development, <span className="text-[#1267ba]">Reimagined</span></h2>
-          <p className="mt-4 max-w-[640px] text-base leading-[1.7] text-[#49627b]">What sets our custom AI software development apart: we start from the problem that slows you down, then build the AI that removes it.</p>
+          <p className="mt-4 max-w-[640px] text-base leading-[1.7] text-[#49627b]">What sets our custom AI software development apart:</p>
         </header>
 
           <aside className="grid grid-cols-[88px_minmax(0,1fr)] items-center gap-4 overflow-hidden rounded-[22px] bg-[#073d79] p-4 text-white shadow-[0_12px_32px_#0a356020] sm:grid-cols-[120px_minmax(0,1fr)] sm:gap-5 sm:p-5">

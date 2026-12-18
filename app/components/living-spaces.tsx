@@ -55,7 +55,7 @@ export default function LivingSpaces() {
             <div className="w-full max-w-[360px] text-[#fffdf6] lg:max-w-[440px]">
               <h3 className="font-serif text-[clamp(33px,4vw,56px)] leading-[1.02] tracking-[-0.035em]">What Every Project<br /><em>Includes</em></h3>
               <p className="mt-5 text-[13px] leading-[1.8] text-white/85 lg:mt-6 lg:text-base">
-                Documented handover, clean code, trained users, and a support plan. As the Best IT company in India, we do not disappear after launch — that is when the real work of improvement begins.
+                Documented handover, clean code, trained users, and a support plan. As an IT company in India, we do not disappear after launch — that is when the real work of improvement begins.
               </p>
               <Link href="/contact-us" className="mt-6 inline-block rounded-sm bg-[#fffdf6] px-6 py-3 text-xs font-semibold text-[#242820] transition-colors hover:bg-[#e9e5db] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white lg:mt-8 lg:px-8 lg:py-4 lg:text-sm">Contact Us</Link>
             </div>

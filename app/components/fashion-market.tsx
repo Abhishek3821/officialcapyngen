@@ -2,9 +2,9 @@ import Image from "next/image";
 
 const steps = [
   { number: "01", title: "Discovery and Requirement Mapping", description: "We study your business goals, audience, and competitors before planning any Top web development Services and solutions." },
-  { number: "02", title: "Design and Prototype Approval", description: "Wireframes and clickable prototypes are approved by you, so the Best web development Services Provider builds exactly what you expect." },
+  { number: "02", title: "Design and Prototype Approval", description: "Wireframes and clickable prototypes are approved by you, so the web development Services Provider builds exactly what you expect." },
   { number: "03", title: "Development and Quality Testing", description: "Clean code, cross-browser checks, and speed audits are handled by our team at top web development in Gurgaon." },
-  { number: "04", title: "Launch and Ongoing Support", description: "After going live, we monitor performance and provide maintenance — the standard you should expect from the Best web development company in India." },
+  { number: "04", title: "Launch and Ongoing Support", description: "After going live, we monitor performance and provide maintenance — the standard you should expect from the web development company in India." },
 ];
 
 export default function FashionMarket() {

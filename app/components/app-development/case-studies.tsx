@@ -46,8 +46,8 @@ export function AppBaliCaseStudy() {
       <div className="mx-auto grid max-w-[1550px] items-center gap-7 px-5 py-16 sm:px-8 lg:min-h-[690px] lg:grid-cols-[minmax(0,.85fr)_minmax(0,1.12fr)_minmax(0,.48fr)_minmax(0,.76fr)] lg:gap-4 lg:px-12">
         <div className="max-w-[390px] lg:pr-4">
           <SectionLabel>Gurugram, Haryana</SectionLabel>
-          <h2 id="app-bali-heading" className="mt-3 text-[clamp(38px,3.4vw,58px)] leading-[.9] font-bold tracking-[-.06em] text-[#205c83] uppercase">Why choose us<br /><span className="font-serif font-normal text-[#202930] normal-case">among the best app development companies?</span></h2>
-          <p className="mt-6 text-sm leading-[1.7] text-[#60737c]">For companies looking for the best app development company, we bring technical expertise, transparency, and results for our clients.</p>
+          <h2 id="app-bali-heading" className="mt-3 text-[clamp(38px,3.4vw,58px)] leading-[.9] font-bold tracking-[-.06em] text-[#205c83] uppercase">Why choose us<br /><span className="font-serif font-normal text-[#202930] normal-case">among the app development companies?</span></h2>
+          <p className="mt-6 text-sm leading-[1.7] text-[#60737c]">For companies looking for an app development company, we bring technical expertise, transparency, and results for our clients.</p>
           <ul className="mt-6 space-y-2 text-xs font-semibold tracking-[.02em] text-[#2d3e47] uppercase"><li>+ Technical expertise</li><li>+ Transparency</li><li>+ Results for our clients</li></ul>
         </div>
         <div className="relative aspect-[1721/853] min-w-0 sm:aspect-auto sm:h-[490px] lg:col-span-3 lg:h-[520px]">

@@ -9,10 +9,10 @@ const services = [
 
 const visionPoints = [
   { title: "01 — Websites Built for Growth", description: "We create platforms that scale with your business, which is what defines a Top web development company in India rather than a temporary fix." },
-  { title: "02 — Design Backed by Purpose", description: "Every layout and interaction is planned around user behaviour, the standard you should expect from a Best web development Services Provider." },
+  { title: "02 — Design Backed by Purpose", description: "Every layout and interaction is planned around user behaviour, the standard you should expect from a web development Services Provider." },
   { title: "03 — Technology Without Barriers", description: "Clean code and clear documentation mean your team is never dependent on us to make basic updates, a mark of a leading web development company in India." },
   { title: "04 — Search Visibility From Day One", description: "SEO structure, speed, and mobile performance are built in from the start by our top web development in Gurgaon team." },
-  { title: "05 — Support That Continues", description: "Our relationship does not end at launch. Ongoing maintenance and monitoring are why clients trust us among the Best web development Services companies." },
+  { title: "05 — Support That Continues", description: "Our relationship does not end at launch. Ongoing maintenance and monitoring are why clients trust us among the web development Services companies." },
   { title: "06 — Solutions That Fit Your Business", description: "Every project is scoped around your needs, delivering Top web development Services and solutions without unnecessary complexity." },
 ];
 
@@ -30,7 +30,7 @@ export default function BrandVision() {
             <div className="grid flex-1 grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)] gap-4">
               <div className="flex flex-col items-start">
                 <h2 className="text-[clamp(18px,1.55vw,26px)] leading-[1.04] font-normal tracking-[-.045em]">Best Website Development Company in Gurgaon</h2>
-                <p className="mt-3 text-[10px] leading-[1.45] text-[#79736b] xl:text-[11px]">Capyngen is recognised as the Best website development company in Gurgaon because we build websites that load fast, rank well, and convert visitors into customers. Our team combines clean code with search-ready structure, so your site performs from the day it goes live.</p>
+                <p className="mt-3 text-[10px] leading-[1.45] text-[#79736b] xl:text-[11px]">Capyngen is recognised as the website development company in Gurgaon because we build websites that load fast, rank well, and convert visitors into customers. Our team combines clean code with search-ready structure, so your site performs from the day it goes live.</p>
                 <Link href="/contact-us" className="mt-auto inline-flex min-h-7 items-center rounded-full bg-[#302d28] px-3 py-1.5 text-[9px] text-white transition-colors hover:bg-[#555044] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#225f90]">Ready to Build?</Link>
               </div>
               <div className="relative min-h-[175px] overflow-hidden rounded-[8px] bg-[#d7b393]">
@@ -64,7 +64,7 @@ export default function BrandVision() {
             <h3 id="brand-vision-heading" className="text-[clamp(27px,3.1vw,48px)] leading-[1.02] font-normal tracking-[-.055em]">Our Vision</h3>
             <div className="pt-20">
               <p className="text-[9px] leading-relaxed tracking-[.04em] text-[#a28566] uppercase xl:text-[10px]">Building Digital Foundations That Last</p>
-              <p className="mt-3 text-[12px] leading-[1.5] text-[#827a70] xl:text-[14px]">Our vision is simple: every business should have a website that works as hard as its team. As a Best web development company in India, we build digital assets that support real business goals — not just good-looking pages.</p>
+              <p className="mt-3 text-[12px] leading-[1.5] text-[#827a70] xl:text-[14px]">Our vision is simple: every business should have a website that works as hard as its team. As a web development company in India, we build digital assets that support real business goals — not just good-looking pages.</p>
               <ul className="mt-5 space-y-3">
                 {visionPoints.map((point) => <li key={point.title}><p className="text-[9px] leading-relaxed tracking-[.04em] text-[#a28566] uppercase xl:text-[10px]">{point.title}</p><p className="mt-1 text-[11px] leading-[1.5] text-[#827a70] xl:text-[12px]">{point.description}</p></li>)}
               </ul>

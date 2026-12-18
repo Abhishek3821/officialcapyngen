@@ -29,7 +29,7 @@ export default function WebDevelopmentCta() {
       <div className={s.copy}>
         <span className={s.eyebrow}><span className={s.statusDot} /> READY TO BUILD?</span>
         <h2 id="web-development-cta-heading">Let’s Talk<br />About Your<br /><span>Project</span></h2>
-        <p>Get started with our comprehensive web development services today. Tell us your goal, and we’ll send you scope, timeline, and pricing for the best web development services for Gurugram</p>
+        <p>Get started with our comprehensive web development services today. Tell us your goal, and we’ll send you scope, timeline, and pricing for the web development services for Gurugram</p>
         <div className={s.actions}><Link href="/contact-us" className={s.contact}><span>Let’s Talk About Your Project</span><span className={s.contactArrow} aria-hidden="true">↗</span></Link><span className={s.actionNote}>Tell us your goal,<br />and we’ll send you scope.</span></div>
         <div className={s.copyFooter}><Leaf /><span>From your first idea<br /><strong>to your next launch.</strong></span><span className={s.footerLine} /><span className={s.footerIndex}>01 <span>/ WEB DEVELOPMENT</span></span></div>
       </div>

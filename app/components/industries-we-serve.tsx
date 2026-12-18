@@ -24,7 +24,7 @@ const industries = [
   },
   {
     "label": "Healthcare",
-    "description": "Hospitals, clinics, and health-tech providers need systems that protect patient data while improving care delivery. We build patient portals, appointment booking systems, records management platforms, and secure communication tools. Healthcare clients trust us as a Best IT Services Provider because we design with privacy and compliance from day one.",
+    "description": "Hospitals, clinics, and health-tech providers need systems that protect patient data while improving care delivery. We build patient portals, appointment booking systems, records management platforms, and secure communication tools. Healthcare clients trust us as a IT Services Provider because we design with privacy and compliance from day one.",
     "image": "/home/30.jpg",
     "alt": "Healthcare professional using connected patient care software"
   },
@@ -36,7 +36,7 @@ const industries = [
   },
   {
     "label": "Manufacturing",
-    "description": "Manufacturers need systems that connect production, inventory, finance, and quality control in one place. We build enterprise-grade ERP platforms, automation tools, and reporting systems that reduce manual work and improve visibility. Manufacturing clients choose Capyngen as one of the Best IT Services companies for enterprise delivery.",
+    "description": "Manufacturers need systems that connect production, inventory, finance, and quality control in one place. We build enterprise-grade ERP platforms, automation tools, and reporting systems that reduce manual work and improve visibility. Manufacturing clients choose Capyngen as one of the IT Services companies for enterprise delivery.",
     "image": "/home/32.jpg",
     "alt": "Engineers overseeing a modern manufacturing production line"
   },
@@ -48,7 +48,7 @@ const industries = [
   },
   {
     "label": "Enterprise & Cybersecurity",
-    "description": "Large organisations face growing security threats and compliance demands. Capyngen builds security assessment platforms with automated reporting, risk scoring, and compliance tracking. Enterprise clients rely on us for the kind of engineering rigor found at Top software companies.",
+    "description": "Large organisations face growing security threats and compliance demands. Capyngen builds security assessment platforms with automated reporting, risk scoring, and compliance tracking. Enterprise clients rely on us for the kind of engineering rigour found at Top software companies.",
     "image": "/home/34.jpg",
     "alt": "Cybersecurity analysts monitoring threats in a security operations centre"
   }

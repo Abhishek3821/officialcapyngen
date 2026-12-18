@@ -47,7 +47,7 @@ export function AiProcessCase() {
             <Image src="/CUSTOM AI SOLUTIONS/updates/strategy-to-continuous-optimisation.webp" alt="A robotic hand shaking a human hand, representing an ongoing AI partnership" width={735} height={490} unoptimized sizes="(max-width: 1023px) 100vw, 48vw" className="h-auto w-full object-contain" />
           </div>
         </div>
-        <div className="grid gap-3 sm:grid-cols-3">{[{ value: "01", label: "AI consulting & use case identification for custom AI solutions." }, { value: "02", label: "AI custom solutions - model training, fine-tuning, and deployment." }, { value: "03", label: "Custom AI application development, performance monitoring & continuous improvement." }].map((item) => <div key={item.value} className="rounded-[14px] bg-[#063e81] p-6 text-white shadow-[0_12px_28px_#12365e28]"><p className="text-[clamp(29px,3.2vw,48px)] leading-none font-semibold tracking-[-.06em]">{item.value}</p><p className="mt-3 text-sm text-white/85">{item.label}</p></div>)}</div>
+        <div className="grid gap-3 sm:grid-cols-3">{[{ value: "01", label: "AI consulting & amp; use case identification for custom AI solutions." }, { value: "02", label: "AI custom solutions - model training, fine-tuning, and deployment." }, { value: "03", label: "Custom AI application development, performance monitoring & continuous improvement." }].map((item) => <div key={item.value} className="rounded-[14px] bg-[#063e81] p-6 text-white shadow-[0_12px_28px_#12365e28]"><p className="text-[clamp(29px,3.2vw,48px)] leading-none font-semibold tracking-[-.06em]">{item.value}</p><p className="mt-3 text-sm text-white/85">{item.label}</p></div>)}</div>
       </div>
     </section>
   );

@@ -19,7 +19,7 @@ const features = [
   },
   {
     title: "Security by design",
-    description: "Every solution from this Best IT Services Provider is built with protection at its core, not added later.",
+    description: "Every solution from this IT Services Provider is built with protection at its core, not added later.",
     icon: "security",
   },
 ] as const;
@@ -54,7 +54,7 @@ export default function Features() {
       <div className="mx-auto max-w-[1344px]">
         <div className="mx-auto max-w-[860px] text-center">
           <h2 id="features-heading" className="text-[clamp(28px,3.5vw,48px)] leading-[1.18] font-normal tracking-[-0.045em] text-[#102f55]">
-            Build Smarter, Grow Faster with Capyngen – Best IT Company in India
+            Build Smarter, Grow Faster with Capyngen – Top IT Company in India
           </h2>
           <p className="mx-auto mt-5 max-w-[560px] text-sm leading-[1.5] text-[#48617e] lg:text-base">
             We build solutions that fit, scale, and perform — which is why businesses searching for a Top IT company in India choose us.

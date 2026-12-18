@@ -34,7 +34,7 @@ export default function RecentAccolades() {
         <div id="recent-accolades-list" className="relative mx-auto grid max-w-[1400px] grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
           <div className="flex flex-col items-start justify-center pb-5 sm:col-span-2 lg:col-span-1 lg:pb-8">
             <h2 id="recent-accolades-heading" className="text-[clamp(28px,2.8vw,42px)] leading-[1.12] font-bold tracking-[-.045em]">OUR FEATURES</h2>
-            <p className="mt-6 max-w-[350px] text-[clamp(18px,1.65vw,24px)] leading-[1.35] tracking-[-.025em] text-[#b8c8d2]">Five Features That Set Capyngen as the Best Web Development Company in India</p>
+            <p className="mt-6 max-w-[350px] text-[clamp(18px,1.65vw,24px)] leading-[1.35] tracking-[-.025em] text-[#b8c8d2]">Five Features That Set Capyngen as the Web Development Company in India</p>
             <a href="#visual-diary" className="mt-7 inline-flex items-center gap-2 rounded-sm text-sm font-bold text-[#ff5400] transition-colors hover:text-[#ff9b51] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ff8c40]">OUR WEB DEVELOPMENT SERVICES <svg aria-hidden="true" width="9" height="20" viewBox="0 0 9 20"><path d="M1 0 8 10 1 20Z" fill="currentColor" /></svg></a>
           </div>
           {features.map((feature) => (

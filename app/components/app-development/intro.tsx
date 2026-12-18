@@ -10,8 +10,8 @@ export function AppPortfolioHero() {
           <div className="relative z-20 pt-8 lg:pt-0">
             <p className="mb-4 text-[11px] font-bold tracking-[.25em] text-[#3478a7] uppercase">Capyngen / App Development</p>
             <h1 id="app-hero-heading" className="max-w-[780px] leading-[.88] tracking-[-.07em]"><span className="block font-serif text-[clamp(54px,6vw,106px)] font-normal">Best App Development</span><span className="block text-[clamp(58px,6.4vw,112px)] font-black text-[#3375a5] uppercase">Company</span><span className="block font-serif text-[clamp(54px,6vw,106px)] font-normal">in Gurgaon</span></h1>
-            <div className="mt-5 flex items-center gap-3 text-[clamp(14px,1.4vw,23px)] font-semibold tracking-[.015em] uppercase"><svg viewBox="0 0 44 32" fill="currentColor" className="w-10 shrink-0" aria-hidden="true"><path d="M43 1 1 14l17 4 5 12 6-10 9-4 5-15Zm-16 16-4 7-3-8 16-10-9 11Z" /></svg><span>From app concept to a real app</span></div>
-            <p className="mt-7 max-w-[510px] text-sm leading-[1.75] text-[#6b7980] sm:text-base">As a top app development company in Gurugram we help brands build fully functional apps that their customers will want to use. Need an iOS native build, or Android? Or maybe a cross-platform solution? We design and develop mobile products that make sense.</p>
+            <div className="mt-5 flex items-center gap-3 text-[clamp(14px,1.4vw,23px)] font-semibold tracking-[.015em] uppercase"><svg viewBox="0 0 44 32" fill="currentColor" className="w-10 shrink-0" aria-hidden="true"><path d="M43 1 1 14l17 4 5 12 6-10 9-4 5-15Zm-16 16-4 7-3-8 16-10-9 11Z" /></svg><span>From app concept to a real app,</span></div>
+            <p className="mt-7 max-w-[510px] text-sm leading-[1.75] text-[#6b7980] sm:text-base">as a top app development company in Gurugram, we help brands build fully functional apps that their customers will want to use. Need an iOS native build, or Android? Or maybe a cross-platform solution? We design and develop mobile products that make sense.</p>
           </div>
 
           <div className="relative h-[420px] min-w-0 sm:h-[570px] lg:h-[min(77vh,710px)] lg:min-h-[490px]">

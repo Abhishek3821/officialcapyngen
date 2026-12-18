@@ -66,7 +66,7 @@ export function AiContents() {
         <header className="max-w-[900px]">
           <p className="text-[11px] font-bold tracking-[.2em] text-[#2575b9] uppercase">Custom AI software</p>
           <h2 id="ai-contents-heading" className="mt-3 text-[clamp(32px,3.6vw,52px)] leading-[1.08] font-bold tracking-[-.045em]">Main advantages of <span className="text-[#1267ba]">Custom AI Solutions</span></h2>
-          <p className="mt-4 max-w-[720px] text-base leading-[1.7] text-[#49627b]">Custom AI software offers 10 key benefits: built around your workflow, your data and the results you actually need.</p>
+          <p className="mt-4 max-w-[720px] text-base leading-[1.7] text-[#49627b]">Custom AI software offers 10 key benefits:</p>
         </header>
 
         <div className="mt-8 grid items-start gap-6 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[260px_minmax(0,1fr)]">

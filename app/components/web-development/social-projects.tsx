@@ -34,7 +34,7 @@ function SocialPost({ post }: { post: (typeof posts)[number] }) {
 
 const reasons = [
   { lead: "We are accountable.", text: "You get a dedicated project manager, clear timelines, and weekly updates. No vague answers." },
-  { lead: "We build for search.", text: "Every site we build is structured for SEO from day one. Clean URLs, proper headings, fast loading, and mobile-first design. This is standard practice for a Best web development company in India." },
+  { lead: "We build for search.", text: "Every site we build is structured for SEO from day one. Clean URLs, proper headings, fast loading, and mobile-first design. This is standard practice for a web development company in India." },
   { lead: "We hand over ownership.", text: "The code is yours. The hosting is in your name. You are never locked in." },
   { lead: "We support after launch.", text: "Websites need care. We provide maintenance, updates, and fixes when you need them." },
 ];

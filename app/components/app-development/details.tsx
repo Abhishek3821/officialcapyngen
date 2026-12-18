@@ -20,7 +20,7 @@ export function AppStatsStrip() {
 }
 
 const services = [
-  { title: "Native iOS & Android Apps", image: "/app development/7.png", second: "/app development/8.png", description: "As a best iOS app development company in India, we create apps that look native to your user because they can tell. Everything from the way screens change to the way gestures react is designed to fit the device it runs on.", points: ["Platform-specific UI patterns", "Clean, maintainable codebases", "Help with App Store and Play Store submissions."] },
+  { title: "Native iOS & Android Apps", image: "/app development/7.png", second: "/app development/8.png", description: "As an iOS app development company in India, we create apps that look native to your users because they can tell. Everything from the way screens change to the way gestures react is designed to fit the device it runs on.", points: ["Platform-specific UI patterns", "Clean, maintainable codebases", "Help with App Store and Play Store submissions."] },
   { title: "Cross-Platform Apps", image: "/app development/9.png", second: "/app development/10.png", description: "Speed. Scalability. Cost. Why compromise? To get to market quickly without sacrificing quality.", points: ["Shared business logic", "Consistent user journeys across devices", "Faster release cycles"] },
   { title: "Product Design & UX", image: "/app development/11.png", second: "/app development/12.png", description: "A pretty app that baffles users is a broken app. Our design process doesn't begin with designing the screens; it begins with user flows.", points: ["UX research, user flow mapping", "UI design systems", "Interactive prototyping for testing before development"] },
 ];
@@ -87,7 +87,7 @@ export function AppSnapshot() {
       <div className="mx-auto max-w-[1350px] px-5 py-16 sm:px-8 lg:px-12 lg:py-20">
         <p className="text-center text-[11px] font-bold tracking-[.22em] text-[#7a725f] uppercase">Gurugram, Haryana</p>
         <h2 id="app-snapshot-heading" className="mt-2 text-center leading-[.9] tracking-[-.06em]"><span className="block text-[clamp(42px,5vw,77px)] font-bold uppercase">App Development</span><span className="block font-serif text-[clamp(49px,5.5vw,84px)] font-normal">in Gurgaon and Across India</span></h2>
-        <p className="mx-auto mt-7 max-w-[760px] text-center text-sm leading-[1.75] text-[#5d6559] sm:text-base">Capyngen is based in Gurugram, Haryana, and has clients throughout India and internationally. When searching for the best app development in Gurgaon, you can count on us to meet in person and be present locally in Gurgaon.</p>
+        <p className="mx-auto mt-7 max-w-[760px] text-center text-sm leading-[1.75] text-[#5d6559] sm:text-base">Capyngen is based in Gurugram, Haryana, and has clients throughout India and internationally. When searching for app development in Gurgaon, you can count on us to meet in person and be present locally in Gurgaon.</p>
         <div className="relative mt-10 aspect-[1433/1098] w-full">
           <Image src="/app development/17.png" alt="The Capyngen workspace, Gurugram location, team, and app development projects" fill sizes="(max-width: 1350px) 90vw, 1250px" className="object-contain" />
         </div>

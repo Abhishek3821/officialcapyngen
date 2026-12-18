@@ -1,7 +1,7 @@
 export const destinations = [
   {
     id: "swiss-alps", region: "Capyngen", title: ["Different Path.", "Real Growth."],
-    description: "Leave ordinary technology behind. Follow a smarter digital path, breathe in innovation, and find a different kind of growth with the Best IT company in India.",
+    description: "Leave ordinary technology behind. Follow a smarter digital path, breathe in innovation, and find a different kind of growth with the IT company in India.",
     position: "center center",
   },
   {
@@ -11,7 +11,7 @@ export const destinations = [
   },
   {
     id: "merzouga", region: "Capyngen", title: ["One Team.", "Every Solution."],
-    description: "Best IT Services Provider offering reliable web development, CRM, AI, and digital marketing services under one roof.",
+    description: "IT Services Provider offering reliable web development, CRM, AI, and digital marketing services under one roof.",
     position: "center center",
   },
   {
@@ -21,7 +21,7 @@ export const destinations = [
   },
   {
     id: "los-lances", region: "Capyngen", title: ["Proven Skill.", "Real Results."],
-    description: "Among the Best IT Services companies and top IT Companies, delivering Top IT Company Software solutions and expertise like Top software companies for modern businesses.",
+    description: "Among the IT Services companies and top IT Companies, delivering Top IT Company Software solutions and expertise like Top software companies for modern businesses.",
     position: "center center",
   },
   {
