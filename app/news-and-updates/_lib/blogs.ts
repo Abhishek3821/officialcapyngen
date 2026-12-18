@@ -26,7 +26,7 @@ export function blogImage(value: unknown): string {
 export function normalizeBlogPage(payload: unknown, page: number, limit: number): BlogPage {
   const root = record(payload);
   const data = record(root.data);
-  if (root.success === false || root.error) throw new Error("Blogs API rejected the request");
+  if (root.success === false || root.ok === false || root.error) throw new Error("Blogs API rejected the request");
   const items = Array.isArray(root.blogs) ? root.blogs : Array.isArray(data.blogs) ? data.blogs
     : Array.isArray(root.data) ? root.data : Array.isArray(payload) ? payload : null;
   if (!items) throw new Error("Unexpected blogs response");

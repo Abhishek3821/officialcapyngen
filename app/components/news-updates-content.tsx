@@ -18,7 +18,6 @@ function CategoryLabel({ children }: { children: React.ReactNode }) {
 
 export default function NewsUpdatesContent() {
   const [activeCategory, setActiveCategory] = useState("All");
-  const [page, setPage] = useState(1);
   const [feed, setFeed] = useState<BlogPage | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
@@ -31,7 +30,7 @@ export default function NewsUpdatesContent() {
       setError("");
       setFeed(null);
       try {
-        const response = await fetch(`/api/blogs?page=${page}&limit=10`, { cache: "no-store", signal: controller.signal });
+        const response = await fetch("/api/blogs?all=true", { cache: "no-store", signal: controller.signal });
         const result = await response.json();
         if (!response.ok || !Array.isArray(result?.blogs)) throw new Error(result?.error || "We couldn't load the latest articles. Please try again.");
         if (!controller.signal.aborted) setFeed(result);
@@ -43,7 +42,7 @@ export default function NewsUpdatesContent() {
     }
     void load();
     return () => controller.abort();
-  }, [page, refresh]);
+  }, [refresh]);
 
   useEffect(() => {
     const update = () => { if (!document.hidden) setRefresh((value) => value + 1); };
@@ -107,7 +106,7 @@ export default function NewsUpdatesContent() {
               <CategoryLabel>From the journal</CategoryLabel>
               <h2 id="recently-added-heading" className="mt-2 font-serif text-[clamp(34px,3vw,52px)] leading-none tracking-[-.05em]">Recently Added</h2>
             </div>
-            <div role="group" aria-label="Filter articles on this page by category" className="project-track flex max-w-full gap-5 overflow-x-auto whitespace-nowrap pb-1 sm:gap-7">
+            <div role="group" aria-label="Filter articles by category" className="project-track flex max-w-full gap-5 overflow-x-auto whitespace-nowrap pb-1 sm:gap-7">
               {categories.map((category) => (
                 <button key={category} type="button" disabled={loading} onClick={() => setActiveCategory(category)} aria-pressed={selectedCategory === category} className={`shrink-0 border-b-2 pb-2 text-[10px] font-bold tracking-[.1em] uppercase transition-colors focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#299ecc] sm:text-xs ${selectedCategory === category ? "border-[#168bb6] text-[#167da4]" : "border-transparent text-[#87949b] hover:text-[#24333b]"}`}>{category}</button>
               ))}
@@ -116,7 +115,7 @@ export default function NewsUpdatesContent() {
 
           {loading && <p role="status" className="py-12 text-sm text-[#64747c]">Loading the latest articles…</p>}
           {error && <div role="alert" className="py-12 text-sm text-[#64747c]"><p>{error}</p><button type="button" onClick={() => setRefresh((value) => value + 1)} className="mt-4 rounded-full bg-[#17394a] px-5 py-2.5 font-semibold text-white">Try again</button></div>}
-          {!loading && !error && !leadStory && <p role="status" className="py-12 text-sm text-[#64747c]">{page === 1 ? "No articles have been published yet. Please check back soon." : "No more articles on this page."}</p>}
+          {!loading && !error && !leadStory && <p role="status" className="py-12 text-sm text-[#64747c]">No articles have been published yet. Please check back soon.</p>}
           {!loading && !error && leadStory && <div className="mt-8 grid gap-7 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-8">
             <article className="group relative min-h-[460px] overflow-hidden rounded-[18px] bg-[#dbe6eb] sm:min-h-[560px] lg:min-h-[650px]">
               <ArticleImage key={leadStory.id} blog={leadStory} sizes="(max-width: 1023px) 100vw, 52vw" />
@@ -156,11 +155,6 @@ export default function NewsUpdatesContent() {
           </div>
         </div>
       </section>}
-      {!loading && !error && <nav aria-label="Blog pages" className="mx-auto flex max-w-[1454px] items-center justify-between gap-4 px-5 py-8 text-sm text-[#17232a] sm:px-8">
-        <button type="button" disabled={page === 1} onClick={() => { setPage((value) => value - 1); setActiveCategory("All"); }} className="rounded-full border border-[#dfe7ea] px-5 py-2.5 disabled:cursor-not-allowed disabled:opacity-40">Previous</button>
-        <span aria-live="polite">Page {page}{feed?.totalPages ? ` of ${feed.totalPages}` : ""}</span>
-        <button type="button" disabled={!feed?.hasNextPage} onClick={() => { setPage((value) => value + 1); setActiveCategory("All"); }} className="rounded-full border border-[#dfe7ea] px-5 py-2.5 disabled:cursor-not-allowed disabled:opacity-40">Next</button>
-      </nav>}
     </>
   );
 }

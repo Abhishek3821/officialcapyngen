@@ -4,6 +4,8 @@ import { sourceLoader } from "./load-source.mjs";
 let authenticated = false;
 let failure = false;
 let calls = 0;
+let backendPageSize = Infinity;
+let repeatPage = false;
 const originalSecret = process.env.ADMIN_SESSION_SECRET;
 process.env.ADMIN_SESSION_SECRET = "integration-test-secret-only";
 let posts = Array.from({ length: 12 }, (_, index) => ({
@@ -22,9 +24,8 @@ const backend = async (url, options = {}) => {
   assert(options.signal instanceof AbortSignal);
   const method = options.method || "GET";
   if (target.pathname === "/api/blogs" && method === "GET") {
-    const limit = Number(target.searchParams.get("limit") || 10);
-    const page = Number(target.searchParams.get("page") || 1);
-    if (limit === 1000) assert.equal(target.searchParams.get("page"), null, "Detail uses the exact legacy limit=1000 request");
+    const limit = Math.min(Number(target.searchParams.get("limit") || 10), backendPageSize);
+    const page = repeatPage ? 1 : Number(target.searchParams.get("page") || 1);
     return Response.json({ blogs: posts.slice((page - 1) * limit, page * limit), pagination: { totalPages: Math.ceil(posts.length / limit) } });
   }
   if (target.pathname === "/api/blogs" && method === "POST") {
@@ -69,7 +70,7 @@ assert.equal(blogImage("/uploads/photo.jpg"), "https://api.capyngen.com/uploads/
 for (const payload of [{ blogs: [posts[0]] }, { data: { blogs: [posts[0]] } }, { data: [posts[0]] }, [posts[0]]]) {
   assert.equal(normalizeBlogPage(payload, 1, 10).blogs[0].slug, "Existing-Exact-Slug");
 }
-for (const payload of [{ success: false, blogs: [] }, { error: "failure" }, {}, { blogs: [{}] }]) {
+for (const payload of [{ success: false, blogs: [] }, { ok: false, blogs: [] }, { error: "failure" }, {}, { blogs: [{}] }]) {
   assert.throws(() => normalizeBlogPage(payload, 1, 10));
 }
 const publicApi = load("app/api/blogs/route.ts");
@@ -91,6 +92,20 @@ try {
   }
   assert.equal(calls, before);
   const server = load("app/news-and-updates/_lib/blog-server.ts");
+  const originalPosts = posts;
+  posts = Array.from({ length: 1003 }, (_, index) => ({ ...originalPosts[0], _id: `large-feed-${index}`, slug: `large-feed-${index}` }));
+  const all = await (await publicApi.GET(request("/api/blogs?all=true"))).json();
+  assert.equal(all.blogs.length, 1003, "All articles load beyond both the first page and the old 1000-article cap");
+  assert.equal(new Set(all.blogs.map((blog) => blog.id)).size, 1003);
+  assert.equal(all.hasNextPage, false);
+  assert.equal((await server.fetchBlogBySlug("large-feed-1002")).id, "large-feed-1002");
+  posts = originalPosts;
+  backendPageSize = 7;
+  assert.equal((await server.fetchAllBlogs()).blogs.length, 12, "Honor the backend's smaller page size and pagination metadata");
+  repeatPage = true;
+  assert.equal((await publicApi.GET(request("/api/blogs?all=true"))).status, 503, "Repeated upstream pages fail without an endless loop");
+  repeatPage = false;
+  backendPageSize = Infinity;
   assert.equal((await server.fetchBlogBySlug("Existing-Exact-Slug")).id, "existing-id-0");
   assert.equal((await server.fetchBlogBySlug("custom-ui-ux-design-and-apps")).id, "existing-id-1");
   assert.equal((await server.fetchBlogBySlug("Custom-UIUX-Design-and-Apps")).id, "existing-id-1");
@@ -132,10 +147,12 @@ try {
   assert.equal((await upload.POST(new Request("http://localhost/api/admin/upload", { method: "POST", body: file }))).status, 200);
   failure = true;
   assert.equal((await publicApi.GET(request())).status, 503);
+  assert.equal((await publicApi.GET(request("/api/blogs?all=true"))).status, 503);
   assert.equal((await admin.GET(request("/api/admin/blogs"))).status, 503);
   failure = false;
   posts = [];
   assert.deepEqual((await (await publicApi.GET(request())).json()).blogs, []);
+  assert.deepEqual((await (await publicApi.GET(request("/api/blogs?all=true"))).json()).blogs, []);
   console.log("PASS: public pagination, legacy/exact slugs, direct article lookup, rich HTML, admin authentication, CRUD -> fresh listing/home/detail, multipart upload, empty/error states. Backend was mocked; no live blogs changed.");
 } finally {
   if (originalSecret === undefined) delete process.env.ADMIN_SESSION_SECRET;
